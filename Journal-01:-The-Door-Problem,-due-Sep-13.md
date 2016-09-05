@@ -4,7 +4,7 @@
 - Define "game development"! what does it involve doing? What disciplines or skills do you need to practice to be a game developer? Is it easy or hard, and why?
 - How is game development different from game design?
 
-### (address all of these questions in one lucid (100-150 word) journal entry)
+### (address all of these questions in one lucid (100 word) journal entry)
 
 ***
 ADD YOUR RESPONSES BELOW HERE

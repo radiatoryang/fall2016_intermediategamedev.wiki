@@ -10,3 +10,22 @@
 3. on itch.io, create a new game; select "HTML" format; upload the ZIP file; change dimensions to 1000 x 800; click "Save" at bottom;
 4. on itch.io, click "view page" or browse to your game's actual page; verify it works
 5. ... then copy the "Secret Link" URL at the top and paste it into the wiki for homework (or, set your game to "Public")
+
+***
+HOMEWORK GOES BELOW HERE
+***
+
+
+# WEEK 1 HOMEWORK, due Sep 13
+### journal 01: "the door problem", read and write a response 
+### make a "poetic landscape"
+- using the Unity Terrain tool, make a landscape [manual](https://docs.unity3d.com/Manual/terrain-UsingTerrains.html)
+- add fog (check the bottom of the ["Lighting" tab in Unity](http://docs.unity3d.com/Manual/GlobalIllumination.html) )
+- make a custom skybox [video tutorial HERE](https://www.youtube.com/watch?v=QT-6u6NLaus)
+- add custom music (school-appropriate) [video tutorial HERE](https://www.youtube.com/watch?v=OvM5kW8PdGo)
+- import a custom font (www.dafont.com) (http://docs.unity3d.com/Manual/class-Font.html)
+- compose or paste a fitting poem or lyrics (cite the author if you didn't write it) using UI Text objects (http://docs.unity3d.com/Manual/script-Text.html)
+- static camera ONLY! no player controllers or input allowed
+***
+UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
+***

@@ -26,6 +26,7 @@ HOMEWORK GOES BELOW HERE
 - import a custom font (www.dafont.com) (http://docs.unity3d.com/Manual/class-Font.html)
 - compose or paste a fitting poem or lyrics (cite the author if you didn't write it) using UI Text objects (http://docs.unity3d.com/Manual/script-Text.html)
 - static camera ONLY! no player controllers or input allowed
+- EXAMPLE: https://avvids.itch.io/poetic-landscape
 ***
 UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 ***

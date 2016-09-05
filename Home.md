@@ -19,7 +19,7 @@ HOMEWORK GOES BELOW HERE
 # WEEK 1 HOMEWORK, due Sep 13
 ### journal 01: "the door problem", read and write a short response https://github.com/radiatoryang/fall2016_intermediategamedev/wiki/Journal-01:-The-Door-Problem,-due-Sep-13
 ### make a "poetic landscape"
-- using the Unity Terrain tool, make a landscape [manual](https://docs.unity3d.com/Manual/terrain-UsingTerrains.html)
+- using the Unity Terrain tool, make a landscape ([Unity manual + guide here](https://docs.unity3d.com/Manual/terrain-UsingTerrains.html))
 - add fog (check the bottom of the ["Lighting" tab in Unity](http://docs.unity3d.com/Manual/GlobalIllumination.html) )
 - make a custom skybox [video tutorial HERE](https://www.youtube.com/watch?v=QT-6u6NLaus)
 - add custom music (school-appropriate) [video tutorial HERE](https://www.youtube.com/watch?v=OvM5kW8PdGo)

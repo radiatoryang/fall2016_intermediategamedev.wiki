@@ -17,7 +17,7 @@ HOMEWORK GOES BELOW HERE
 
 
 # WEEK 1 HOMEWORK, due Sep 13
-### journal 01: "the door problem", read and write a response 
+### journal 01: "the door problem", read and write a short response https://github.com/radiatoryang/fall2016_intermediategamedev/wiki/Journal-01:-The-Door-Problem,-due-Sep-13
 ### make a "poetic landscape"
 - using the Unity Terrain tool, make a landscape [manual](https://docs.unity3d.com/Manual/terrain-UsingTerrains.html)
 - add fog (check the bottom of the ["Lighting" tab in Unity](http://docs.unity3d.com/Manual/GlobalIllumination.html) )

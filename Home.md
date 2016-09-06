@@ -23,6 +23,7 @@ HOMEWORK GOES BELOW HERE
 
 
 # WEEK 1 HOMEWORK, due Sep 13
+### complete handouts "Unity Interface and 3D space", "Intro to Code 4+5", "syntax and punctuation", "reading apis"
 ### journal 01: "the door problem", read and write a short response https://github.com/radiatoryang/fall2016_intermediategamedev/wiki/Journal-01:-The-Door-Problem,-due-Sep-13
 ### make a "poetic landscape"
 - using the Unity Terrain tool, make a landscape ([Unity manual + guide here](https://docs.unity3d.com/Manual/terrain-UsingTerrains.html))

@@ -1,3 +1,9 @@
+## JOIN THE CLASS SLACK https://fall2016intermediate.slack.com
+- we will use this for all class communication
+- you must make a new account even if you have an account for a different Slack
+- sign-up with your @nyu.edu e-mail
+- download and use the Desktop client https://slack.com/downloads
+
 ### RESOURCES:
 - this [Unity Cheat Sheet](http://radiatoryang.github.io/unity-cheat-sheet/) talks about the 3 most common things you'll be doing in Unity C# code
 - [Unity's free tutorials are actually not bad](https://unity3d.com/learn/tutorials) if you have no dev experience

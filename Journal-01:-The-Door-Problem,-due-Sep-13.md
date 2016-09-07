@@ -24,3 +24,6 @@ One of the stranger jobs has to be Core Engine Programmer. Before reading this p
 I think game development refers to the collaborative work that a team produces to complete a game. Whereas game design focuses on the specifics of that work. It refers to each component of a game and how they come together. Game design can refer to mechanics, sound, art, assets, etc. 
 
 ***
+
+Braden Gammon:
+Best: Project Manager. I am happiest when the people around me are working effectively. Worst: Creative Director. Creativity LOL. Weirdest: Lighter. Seriously, I figured this would be grouped with Environment Artist or something, but specialization is cool. Design vs Development: For games I suppose it means making the idea of something playable versus making something actually playable.

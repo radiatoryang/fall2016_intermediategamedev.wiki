@@ -40,3 +40,4 @@ UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 ***
 
 * (example) Robert: https://radiatoryang.itch.io/shapeshit
+* Jack: https://syndesu.itch.io/poetic-landscape?secret=Y8Pb2uTnm9eeWyWHg9ZeO3PQ

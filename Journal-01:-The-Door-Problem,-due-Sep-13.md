@@ -38,3 +38,8 @@ While none of the jobs sounded particularly bad to me, I guess the worst in my o
 The weirdest job I think is the monetization designer. While I suppose it makes sense, I never considered there was someone whose explicit and only job was to put micro-transactions into the game.
 
 Development differs from design in that design  plans look plan out big moments and the overall experience, where development needs to take into account the completely mundane, oft-overlooked aspects of the game that players will probably ignore. Like doors.
+
+*** 
+
+June Hong
+The best job for me sounds like Writer. Not all games have story, but many games are more memorable and fun with a story. The worst job sounds like QA Tester since the fun of a game is lost on you because all you do is look for bugs, and it turns playing games into a chore. The weirdest job sounds like Lighter because I found it strange that there would be a job just for lighting; I would think it would be a smaller part of a bigger job like Programmer. As for design vs development, I would use the analogy of an architect designing a blueprint (design) and showing it the construction workers (development) who take the design and make it a reality. Both jobs require lots of effort and dedication behind them and are both responsible for bringing a creation to life. 

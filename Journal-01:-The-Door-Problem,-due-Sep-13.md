@@ -27,3 +27,14 @@ I think game development refers to the collaborative work that a team produces t
 
 Braden Gammon:
 Best: Project Manager. I am happiest when the people around me are working effectively. Worst: Creative Director. Creativity LOL. Weirdest: Lighter. Seriously, I figured this would be grouped with Environment Artist or something, but specialization is cool. Design vs Development: For games I suppose it means making the idea of something playable versus making something actually playable.
+
+***
+
+Charles Yu:
+I think the best job would be that of a writer or creative director. They'd get to decide what kind of content goes into the game, but not have to deal with the mundane side of actually making things work in the design, ha ha.
+
+While none of the jobs sounded particularly bad to me, I guess the worst in my opinion would be legal - its a difficult job that has virtually no direct control over the game itself.
+
+The weirdest job I think is the monetization designer. While I suppose it makes sense, I never considered there was someone whose explicit and only job was to put micro-transactions into the game.
+
+Development differs from design in that design  plans look plan out big moments and the overall experience, where development needs to take into account the completely mundane, oft-overlooked aspects of the game that players will probably ignore. Like doors.

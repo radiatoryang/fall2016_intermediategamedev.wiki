@@ -44,3 +44,11 @@ Development differs from design in that design  plans look plan out big moments 
 June Hong:
 
 The best job for me sounds like Writer. Not all games have story, but many games are more memorable and fun with a story. The worst job sounds like QA Tester since the fun of a game is lost on you because all you do is look for bugs, and it turns playing games into a chore. The weirdest job sounds like Lighter because I found it strange that there would be a job just for lighting; I would think it would be a smaller part of a bigger job like Programmer. As for design vs development, I would use the analogy of an architect designing a blueprint (design) and showing it the construction workers (development) who take the design and make it a reality. Both jobs require lots of effort and dedication behind them and are both responsible for bringing a creation to life. 
+
+***
+
+Rahul:
+1. Concept Artist. It seems you can create a lot in very diverse styles for each task. So it seems to have a lot of freedom to experiment and have fun.
+2. Customer Support. You'll have to deal with people. They will be angry or dumb or both.
+3. Sound Designer. For sounds needed in things like UI (disconnected from objects in the real world) you'll need to pick out some abstract sound that does the job best.
+4. Design seems to be more about planning the game to be, and Development is the process of actually making it.

@@ -53,3 +53,15 @@ Rahul:
 2. Customer Support. You'll have to deal with people. They will be angry or dumb or both.
 3. Sound Designer. For sounds needed in things like UI (disconnected from objects in the real world) you'll need to pick out some abstract sound that does the job best.
 4. Design seems to be more about planning the game to be, and Development is the process of actually making it.
+
+***
+
+Michael Fegreus:
+
+The job best suited to me would probably be the position of the Animator. It's where the majority of my skillset and interests lie, and I'm passionate about playing with the intersection of game mechanics and control with movement and visual feedback. Being a designer would be fun, but it might be smarter to build a more niche, marketable skill to break into the industry first.
+
+The role of the Systems Designer would be difficult for me. When I work on a project, I'm much more involved with the big picture of how everything works together as a cohesive whole than the smaller, individual components.
+
+The Monetization Designer seems like a weird role to fill. By nature of the matter, games are going to be a more complete work when the emphasis is on creating a holistic product over an app generated to squeeze money out of users.
+
+Development is the execution of the ideas created through the ongoing design process. They have a back-and-forth relationship that comes along with the iterative process of creating games.

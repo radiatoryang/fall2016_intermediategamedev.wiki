@@ -48,6 +48,7 @@ The best job for me sounds like Writer. Not all games have story, but many games
 ***
 
 Rahul:
+
 1. Concept Artist. It seems you can create a lot in very diverse styles for each task. So it seems to have a lot of freedom to experiment and have fun.
 2. Customer Support. You'll have to deal with people. They will be angry or dumb or both.
 3. Sound Designer. For sounds needed in things like UI (disconnected from objects in the real world) you'll need to pick out some abstract sound that does the job best.

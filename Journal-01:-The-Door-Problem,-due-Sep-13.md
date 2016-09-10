@@ -65,3 +65,13 @@ The role of the Systems Designer would be difficult for me. When I work on a pro
 The Monetization Designer seems like a weird role to fill. By nature of the matter, games are going to be a more complete work when the emphasis is on creating a holistic product over an app generated to squeeze money out of users.
 
 Development is the execution of the ideas created through the ongoing design process. They have a back-and-forth relationship that comes along with the iterative process of creating games.
+
+***
+
+Jack Guo:
+
+The two jobs that I am most interested in would probably be the concept artist or the character artist, but I suppose the ‘best’ job, when taking account of hours, pay, and other aspects would have to be an art director. While programming is (at times) interesting, being a Core Engine, Network, or really any type of programmer would be an excruciatingly painful career choice for me. I don’t think any of the choices are particularly bizarre, but if I had to pick it would be the UX / Usability Researcher. It seems a little unnecessary, although I have never had the chance to work on any large game projects, so I suppose I wouldn’t know. 
+
+I feel as though game ‘design’ is a subset of the actual ‘development’ of a game. While a ‘design’ team can infinitely mull over each intricate detail or the overall feel of a game, it’s difficult to make those concepts a reality without going through a developmental phase that solidifies and translates these ideas into a tangible, working game. 
+
+***

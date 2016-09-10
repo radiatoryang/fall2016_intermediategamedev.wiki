@@ -75,3 +75,9 @@ The two jobs that I am most interested in would probably be the concept artist o
 I feel as though game ‘design’ is a subset of the actual ‘development’ of a game. While a ‘design’ team can infinitely mull over each intricate detail or the overall feel of a game, it’s difficult to make those concepts a reality without going through a developmental phase that solidifies and translates these ideas into a tangible, working game. 
 
 ***
+
+Kenrick Tse:
+
+I definitely think being a designer sounds really interesting, because it appeals to the part of me that enjoys qualifying the use of systems, as well as their potential interplay with other systems. I would personally hate to be the monetization manager, because that’s the kind of thing that some group of people will hate you for no matter how you do your job. The usability researcher was the only thing I’d never heard of before this article, so that’d probably be my pick for weirdest. 
+
+Game dev is different from game design in that you have to factor in practical limitations like deadlines, engine flaws and profitability, and also encompasses aspects of making a game other than pure design (e.g. PR, localization).

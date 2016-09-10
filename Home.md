@@ -40,5 +40,6 @@ UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 ***
 
 * (example) Robert: https://radiatoryang.itch.io/shapeshit
+* Kenrick: https://haemofeliac.itch.io/int-game-dev-poetic-landscape
 * Jack: https://syndesu.itch.io/poetic-landscape?secret=Y8Pb2uTnm9eeWyWHg9ZeO3PQ
 * Rahul: https://rahuljoshi.itch.io/screensaverthingmuybien?secret=06Og8UTAHoDMh6RfmOmWEtxkc

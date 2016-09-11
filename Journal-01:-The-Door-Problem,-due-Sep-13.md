@@ -81,3 +81,11 @@ Kenrick Tse:
 I definitely think being a designer sounds really interesting, because it appeals to the part of me that enjoys qualifying the use of systems, as well as their potential interplay with other systems. I would personally hate to be the monetization manager, because that’s the kind of thing that some group of people will hate you for no matter how you do your job. The usability researcher was the only thing I’d never heard of before this article, so that’d probably be my pick for weirdest. 
 
 Game dev is different from game design in that you have to factor in practical limitations like deadlines, engine flaws and profitability, and also encompasses aspects of making a game other than pure design (e.g. PR, localization).
+
+***
+
+Michael Dellapi:
+
+I think the best job out of the one's listed would be that of writer. Aside from the fact that it is the job that best aligns with my skillsets, the writing of a game is allowed to play with the boundaries set by the game and further establish its tone. I think I would crack under the pressure of being a community manager mainly because I find that for a lot of game communities the player base assumes that it is just the community manager responsible for the decisions being made. Even though that isn't the case, I don't think I would be well suited for the position by any stretch of the imagination. The weirdest job to me was that of the monetization designer, because I had previously thought that assigning microtransactions to games was the job of multiple different divisions involving the CEO. 
+
+Game dev is different from game design because game dev incorporates all of the jobs listed in "The Door Problem" whereas game design is concerned with the many hypothetical scenarios that are centered around each decision. Game design is like the skeleton of the game, with game dev filling in the spaces allowed by its design. 

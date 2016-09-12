@@ -103,3 +103,8 @@ Weirdly enough, CEO sounds the weirdest to me. Most of my favorite games were cr
 Game design is the process of understanding and determining what a game will include. Game development is the process of creating the game once a game’s design is set. No Man’s Sky was bad game design while Sonic 06’ was bad game dev. 
 
 ***
+Loren
+
+I think the best job would be the combat designer, because you're allowed a lot of creative freedom. I would detest being the core engine programmer because it feels like atlas holding up the entire game. The weirdest to me is Monetization Designer, because I don't like skinner boxes. I think the difference between designer and developer is based on how they're applying their knowledge: the designer to the abstract, and the developer to the concrete.  
+
+***

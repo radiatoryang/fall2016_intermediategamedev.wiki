@@ -89,3 +89,17 @@ Michael Dellapi:
 I think the best job out of the one's listed would be that of writer. Aside from the fact that it is the job that best aligns with my skillsets, the writing of a game is allowed to play with the boundaries set by the game and further establish its tone. I think I would crack under the pressure of being a community manager mainly because I find that for a lot of game communities the player base assumes that it is just the community manager responsible for the decisions being made. Even though that isn't the case, I don't think I would be well suited for the position by any stretch of the imagination. The weirdest job to me was that of the monetization designer, because I had previously thought that assigning microtransactions to games was the job of multiple different divisions involving the CEO. 
 
 Game dev is different from game design because game dev incorporates all of the jobs listed in "The Door Problem" whereas game design is concerned with the many hypothetical scenarios that are centered around each decision. Game design is like the skeleton of the game, with game dev filling in the spaces allowed by its design. 
+
+*** 
+
+Justin Ha: 
+
+The two jobs that I feel resonate with me the most are designer and writer. While I haven’t played that many games within my life, the games that made me want to be a game designer had a very strong narrative presence that was created with story and mechanics that were unified. 
+
+The most beautiful part of games to me is being able to create some sort of message or meaning behind them. If my job was to explain someone else’s message to a player, I would probably get frustrated. So customer support isn’t for me. 
+
+Weirdly enough, CEO sounds the weirdest to me. Most of my favorite games were created by teams where the CEO is also a part of the design team. So to just be the CEO sounds strange to me in a department where creating is core.
+
+Game design is the process of understanding and determining what a game will include. Game development is the process of creating the game once a game’s design is set. No Man’s Sky was bad game design while Sonic 06’ was bad game dev. 
+
+***

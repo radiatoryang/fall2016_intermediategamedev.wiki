@@ -49,3 +49,4 @@ UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 * Justin: https://sensitivegameboy.itch.io/vapor-wave-terrain
 * June: https://idesofjune.itch.io/terrain-project
 * Braden: https://bgammon.itch.io/poetic-landscape
+* Evan: https://evanschm1dt.itch.io/poetic-landscape

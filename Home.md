@@ -50,3 +50,4 @@ UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 * June: https://idesofjune.itch.io/terrain-project
 * Braden: https://bgammon.itch.io/poetic-landscape
 * Evan: https://evanschm1dt.itch.io/poetic-landscape
+* Mike F.: https://michaelfegreus.itch.io/week01-landscape

@@ -51,3 +51,4 @@ UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 * Braden: https://bgammon.itch.io/poetic-landscape
 * Evan: https://evanschm1dt.itch.io/poetic-landscape
 * Mike F.: https://michaelfegreus.itch.io/week01-landscape
+* Max: https://anonm.itch.io/poetic-landscape

@@ -108,3 +108,9 @@ Loren
 I think the best job would be the combat designer, because you're allowed a lot of creative freedom. I would detest being the core engine programmer because it feels like atlas holding up the entire game. The weirdest to me is Monetization Designer, because I don't like skinner boxes. I think the difference between designer and developer is based on how they're applying their knowledge: the designer to the abstract, and the developer to the concrete.  
 
 ***
+
+Evan
+
+I think the most appealing jobs to me are those of the creative director and the designer, as they provide the most overall control over the game's creation and vision.  Least appealing might be legal, as I have absolutely no qualifications to deal with something so potentially touchy.  Weirdest is probably the monetization designer; I never really thought about it, but I didn't realize there was a job dedicated solely to that.  I think the difference between design and development is that design is the more abstract part of creating a game: conceptualizing it, figuring out the rules, putting it all together on paper.  Development refers to the process of actually turning that design into a functioning game.
+
+***

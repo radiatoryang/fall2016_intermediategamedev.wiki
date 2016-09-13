@@ -120,3 +120,7 @@ Max McHarris:
 “AI programmer” interests me: creating the illusion of distinct beings based on how they react/interact with events or objects sounds rewarding. Network programmer is the least intriguing, as it sounds very intricate, and I am not that interested in the outcome.  I'm still not 100% sure what the release engineer, but from England's article, I am assuming that they "enforce" the schedule. This seems useful, but strange, as it is highly specific, and seems like a job that the project manager could take on as well. 
 
 Game “Design” involves making choices (animation and sound design) that has a more direct impact on the way that a player interacts with a game. Game Development, I think, is more concerned with the overall process of creating a game, which may includes making decisions that affect the designers more-so than the game directly (ex: managing budget, and setting/reaching deadlines).
+
+
+Varsha Prem: I really can't say what the best job is, because I am interested in so many things. From a "wow, that's cool" perspective, I would say designer is the best. I also think the lighting designer has a cool job. The worst is certainly the QA tester, that seems very thankless. The weirdest would probably be the monetization designer, I thought that would be taken care of by marketing. 
+I think that Game design is theoretical, while game development is the physical implementation of the design. 

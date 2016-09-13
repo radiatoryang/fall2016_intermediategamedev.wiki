@@ -52,3 +52,4 @@ UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 * Evan: https://evanschm1dt.itch.io/poetic-landscape
 * Mike F.: https://michaelfegreus.itch.io/week01-landscape
 * Max: https://anonm.itch.io/poetic-landscape
+* Loren: https://cuteandscary13.itch.io/poeticlandscape?secret=aL85L6ZLScrvMocN3nYT28C16eM

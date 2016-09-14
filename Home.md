@@ -54,3 +54,4 @@ UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 * Max: https://anonm.itch.io/poetic-landscape?secret=DyTLHVCW4Q6aab7tR2iA88yKjk
 * Loren: https://cuteandscary13.itch.io/poeticlandscape?secret=aL85L6ZLScrvMocN3nYT28C16eM
 * Varsha: https://ksai.itch.io/random-tree?secret=64FP0buEBWKI1gAXFd5KmbY
+* Spencer: https://rpgbuzzword.itch.io/poetic-landscape?secret=kaMlKMF0Jj6QwFQ6QiX9Y2UuhtA

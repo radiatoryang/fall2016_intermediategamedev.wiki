@@ -31,6 +31,7 @@ HOMEWORK GOES BELOW HERE
 ### journal 02: 10PRINT ch. 10 https://github.com/radiatoryang/fall2016_intermediategamedev/wiki/Journal-02:-10PRINT-ch.-10,-due-Sep-20
 
 ### finish treasure hunt lab
+- example from last semester: https://livicole.itch.io/treasurehunt
 
 ### from now on, you MUST upload Unity projects to a GitHub repo and link to it!
 

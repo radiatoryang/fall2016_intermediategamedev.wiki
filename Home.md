@@ -24,7 +24,23 @@
 HOMEWORK GOES BELOW HERE
 ***
 
+# WEEK 2 HOMEWORK, due Sep 20
 
+### complete vector math handout (both sides)
+
+### journal 02: 10PRINT ch. 10 https://github.com/radiatoryang/fall2016_intermediategamedev/wiki/Journal-02:-10PRINT-ch.-10,-due-Sep-20
+
+### finish treasure hunt lab
+
+***
+upload treasure hunt WebGL games below here
+***
+
+
+       
+       
+
+              
 # WEEK 1 HOMEWORK, due Sep 13
 ### complete handouts "Unity Interface and 3D space", "Intro to Code 4+5", "syntax and punctuation", "reading apis"
 ### journal 01: "the door problem", read and write a short response https://github.com/radiatoryang/fall2016_intermediategamedev/wiki/Journal-01:-The-Door-Problem,-due-Sep-13

@@ -32,7 +32,7 @@ HOMEWORK GOES BELOW HERE
 
 ### finish treasure hunt lab
 
-### from now on, you need to upload homework to a GitHub repo and link to it!
+### from now on, you MUST upload Unity projects to a GitHub repo and link to it!
 
 ***
 upload treasure hunt WebGL games below here + link to your github repo

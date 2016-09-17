@@ -14,3 +14,11 @@ Rahul:
 3. SS=studying a process and cultural context, more abstract than a specific code. PS=studies the hardware/OS/virtual machine that a code runs on. Relevance?Not sure until I read more, but it's always nice to know where what I'm doing comes from. Good perspective.
 
 ***
+
+Kenrick:
+
+1. The 10 indicates the line number of the program, and it is convention in BASIC for the first line to be labelled 10. Because we now have access to scrolling full-screen editors, this notation is no longer needed.
+
+2. 10PRINT generates a maze using the slash and backslash characters, whose numerical representations are 205 and 206. RND adds a number between 0 and 1 to 205.5, which gives the program a 50% chance to produce either / or \.
+
+3. Software studies employs a macro view of code, including its form and cultural contexts, and looks at code in general rather than specific programs. Platform studies are more of a microanalysis of lower-level computation and the platforms on which code is run. I think game development generally focuses more on higher level programming, so software studies may be somewhat relevant but platform studies seems to be less so.

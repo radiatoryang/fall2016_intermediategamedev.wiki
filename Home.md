@@ -39,6 +39,8 @@ HOMEWORK GOES BELOW HERE
 upload treasure hunt WebGL games below here + link to your github repo
 ***
 
+* Rahul: https://rahuljoshi.itch.io/tom?secret=JwBItZEEFQRrDKFaKGcAz4oU https://github.com/RahulJoshi1997/Week-2-TreasureHunt
+
 
        
        

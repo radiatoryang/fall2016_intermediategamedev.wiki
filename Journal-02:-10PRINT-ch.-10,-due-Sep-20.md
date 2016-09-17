@@ -7,3 +7,10 @@
 ***
 add your ~100 word response below; don't forget to SIGN YOUR NAME
 ***
+
+Rahul:
+1. It is the line number that allows people to have the code go back to a specific line and to edit the code once its off screen. Not needed now because of scrolling and attaching labels to a specific line.
+2. It generates a random number between 0 and 1 which is added to 205.5. Resultant float becomes either 205 or 206 in int, which makes PRINT output slashes. This is looped.
+3. SS=studying a process and cultural context, more abstract than a specific code. PS=studies the hardware/OS/virtual machine that a code runs on. Relevance?Not sure until I read more, but it's always nice to know where what I'm doing comes from. Good perspective.
+
+***

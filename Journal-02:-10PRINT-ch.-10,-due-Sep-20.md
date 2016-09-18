@@ -22,3 +22,14 @@ Kenrick:
 2. 10PRINT generates a maze using the slash and backslash characters, whose numerical representations are 205 and 206. RND adds a number between 0 and 1 to 205.5, which gives the program a 50% chance to produce either / or \.
 
 3. Software studies employs a macro view of code, including its form and cultural contexts, and looks at code in general rather than specific programs. Platform studies are more of a microanalysis of lower-level computation and the platforms on which code is run. I think game development generally focuses more on higher level programming, so software studies may be somewhat relevant but platform studies seems to be less so.
+
+***
+
+Aleksei: The function of the “10” is the 10Print code is to indicate the line number in which we are currently writing code. This practice is used to reference and access information in specific lines. It was particularly useful when wanting to edit a program in conjunction with a line editor. However now that we have access to scrolling full-screen editors, these conventions are no longer required.
+
+The 10Print line of code will add to the number 205.5 a random number between 0 and 1. That number will then be converted in an integer thus becoming either 205 or 206. In the character set these numbers represent are: \ or / respectively. These characters would be displayed and the code would be repeated indefinitely. The final result would be a maze like structure.
+
+Software studies will focus more on the code written and its purpose. We want to understand the reasons behind the specific choices made regarding how the code was written and what problems it solves for the user. Understanding the code can be helpful for game development as it can give us a better understanding of the tools we are using and what language could be best suited to solve our particular problems.
+Platform studies will be more centered towards hardware. We would want to understand the limits of the hardware and, once again, the choices made when defining its purpose. This can be important when trying to determine to what extent we can push the system (with our games).
+
+***

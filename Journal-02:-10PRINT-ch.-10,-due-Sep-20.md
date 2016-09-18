@@ -46,13 +46,10 @@ Junege
 
 Jack:
 
-1.
-The “10” is a conventional starting line number in BASIC. Rather than numbering it in increments of 1, doing it in 10 allows for additional lines to be added in the future. However, since we now have scrolling, full-screen editors, this notation has been deemed unnecessary. 
+1. The “10” is a conventional starting line number in BASIC. Rather than numbering it in increments of 1, doing it in 10 allows for additional lines to be added in the future. However, since we now have scrolling, full-screen editors, this notation has been deemed unnecessary. 
 
-2.
-The code works by adding a random number, between 0 and 1, to 205.5. Since the numbers 205 and 206 represent the slash and backslash characters, the random number generator will have a 50/50 chance of producing either character, creating an infinite, maze-like pattern until otherwise stopped.
+2. The code works by adding a random number, between 0 and 1, to 205.5. Since the numbers 205 and 206 represent the slash and backslash characters, the random number generator will have a 50/50 chance of producing either character, creating an infinite, maze-like pattern until otherwise stopped.
 
-3.
-While software studies tend to focus on the ‘big picture’, emphasizing in the abstract processing, form and context of code, platform studies narrow it down to the specifics of hardware and operating systems on which code actually runs. I believe that both are equally important in the realm of game development. While designers may focus on software studies, development teams should also seek to understand and optimize the “lower computational levels” of the platforms. 
+3. While software studies tend to focus on the ‘big picture’, emphasizing in the abstract processing, form and context of code, platform studies narrow it down to the specifics of hardware and operating systems on which code actually runs. I believe that both are equally important in the realm of game development. While designers may focus on software studies, development teams should also seek to understand and optimize the “lower computational levels” of the platforms. 
 
 ***

@@ -44,6 +44,9 @@ upload treasure hunt WebGL games below here + link to your github repo
 * Kenrick: https://haemofeliac.itch.io/treasure-hunt?secret=P954Mk3LxEyFnJJajijXoB5Eqk
 https://github.com/tsekenrick/treasureHunt
 
+*Jack: https://syndesu.itch.io/treasure-hunt?secret=cNQ0oZrkhUoZJyerWFaRyT7qa54
+https://github.com/JakofAllSpaydes/TreasureHunt
+
 
        
        

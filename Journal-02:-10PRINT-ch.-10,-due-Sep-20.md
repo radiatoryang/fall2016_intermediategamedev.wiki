@@ -33,3 +33,11 @@ Software studies will focus more on the code written and its purpose. We want to
 Platform studies will be more centered towards hardware. We would want to understand the limits of the hardware and, once again, the choices made when defining its purpose. This can be important when trying to determine to what extent we can push the system (with our games).
 
 ***
+
+Junege
+
+1. The 10 in this line of code refers to the line number. The GOTO command refers to the number labeled 10, and doing this allows users to go back to an earlier line of code and add/edit as needed. We do not need line numbers in modern day coding as we can now access any line by just clicking on the interface. In this case GOTO 10 would repeat the line that was just executed. 
+
+2. The 10 PRINT line of code generates a bunch of / or \ symbols to generate a maze. The random symbol is to generate a number between 1 and 0 which is added to 205.5. The .5 will either become 205 or 206 which corresponds to \ or /. PRINT is to print the characters, obviously. The line of code is then looped endlessly. 
+
+3. Software studies seems to be a holistic understanding of how code works and outlines what kinds of problems code can solve for the user, and it seems to be a more complex and have a 'higher abstract level' of understanding, as well as investigating how code acts in our culture. Platform studies seems to focus on hardware and what it can achieve in relation to code as well as the systems' capabilities. It seems lower level. Both seem important to game development as we must understand both the limitations of our systems and how it affects our coding. 

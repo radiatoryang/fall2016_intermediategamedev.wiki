@@ -50,6 +50,8 @@ https://github.com/JakofAllSpaydes/TreasureHunt
 * Aleksei: https://pendrill.itch.io/treasure-hunt-dreams
 https://github.com/Pendrill/TreasureHunt3D
 
+* Charles: https://speedboosttorchic.itch.io/treasure-hunt-project?secret=iptwCXzUPQOtPBLkEHfPu4Xw6k
+https://github.com/SpeedBoostTorchic/TreasureHunt
 
        
        

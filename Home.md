@@ -47,6 +47,9 @@ https://github.com/tsekenrick/treasureHunt
 * Jack: https://syndesu.itch.io/treasure-hunt?secret=cNQ0oZrkhUoZJyerWFaRyT7qa54
 https://github.com/JakofAllSpaydes/TreasureHunt
 
+* Aleksei: https://pendrill.itch.io/treasure-hunt-dreams
+https://github.com/Pendrill/TreasureHunt3D
+
 
        
        

@@ -60,3 +60,13 @@ Jack:
 3. While software studies tend to focus on the ‘big picture’, emphasizing in the abstract processing, form and context of code, platform studies narrow it down to the specifics of hardware and operating systems on which code actually runs. I believe that both are equally important in the realm of game development. While designers may focus on software studies, development teams should also seek to understand and optimize the “lower computational levels” of the platforms. 
 
 ***
+
+Justin:
+
+1. The number 10 refers to the line number in which the code was most conventional in terms of editing the code later. This code is no longer necessary because of the use of full-screen scrolling in editors. 
+
+2. 10PRINT randomly chose a number between 0 and 1 and added that value to 205.5. This final number would then determine whether the code generated a slash or backslash character and the end result of this running multiple times was a maze-like structure. 
+
+3. Software studies focus more on the general impact of coding and how it helps societally and culturally. Platform studies delve into the specific hardware and OS that the code will run on. Both of these are equally as important in game development. In the design process, it is important to know what the code will do to the audience and how to make it better making software studies important. Making the game much more efficient and feel better is in the work of platform studies. 
+
+***

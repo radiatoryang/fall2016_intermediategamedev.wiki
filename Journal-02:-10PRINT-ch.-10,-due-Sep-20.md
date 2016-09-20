@@ -7,6 +7,13 @@
 ***
 add your ~100 word response below; don't forget to SIGN YOUR NAME
 ***
+Spencer:
+
+1. The number 10 indicates the line number that will later be used by the GOTO function. It comes from BASIC where editing and reassigning line numbers was more difficult, so numbers were created in increments of 10.
+
+2. 10PRINT randomly chooses either the number 205 or 206 and converts it into its character representation, either a forward slash or backslash. The program ends with GOTO 10, causing it to endlessly repeat and create an interesting pattern that takes up the whole screen.
+
+3. Whereas platform studies concerns the physical hardware or the OS that code will run on, software studies examines code in a much broader context, considering its cultural and societal implications as well as its empirical function.
 
 Rahul:
 1. It is the line number that allows people to have the code go back to a specific line and to edit the code once its off screen. Not needed now because of scrolling and attaching labels to a specific line.
@@ -53,22 +60,3 @@ Jack:
 3. While software studies tend to focus on the ‘big picture’, emphasizing in the abstract processing, form and context of code, platform studies narrow it down to the specifics of hardware and operating systems on which code actually runs. I believe that both are equally important in the realm of game development. While designers may focus on software studies, development teams should also seek to understand and optimize the “lower computational levels” of the platforms. 
 
 ***
-
-Evan:
-
-In BASIC, 10 is the first line.  This is so that if more code must be added between lines, there's space for it.  We don't use this anymore because technology has moved forward, and we can simply add new lines if we need to edit in more code.
-
-10PRINT takes the number 205.5 and adds a random number between 1 and 0 to it.  The end result of this is a maze made out of / and \ characters which continues to generate infinitely (as the line of code loops back to its start after finishing).
-
-The primary difference is that software studies focus more on programs written for various hardware, while platform studies focus on the hardware itself.  While these both involve the study of code, the nature of that code changes.  I think how relevant platform studies are to game development really depends on the developer's area of focus.  Certainly, there's value in understanding how a platform works; that said, it's certainly not essential.  I can make a game just fine using Unity without understanding how Unity itself was coded.
-
-***
-
-Braden:
-
-The first "10" names the line number so it can be referenced by the GOTO statement to create the program's loop. Apparently someone wasn't fond of this freedom of control flow, so today we use languages with more rigid control structures such as while loops.
-
-The program is one line, line 10. Line 10 prints either character 205 or 206, each with 50% probability, and then runs line 10 again. The random function generates a float between 0 and 1. Any value between 205.0 and 205.99.. will round to 205, and any value between 206.0 and 206.99.. will round to 206. Thus 205.5 is chosen to give the two characters equal probability of being printed.
-
-Software study: focuses on the implications of what code is doing in the real world. Platform study: focuses on how a platform shapes the kind of software that can run on it. Both are important. The content of your game is what the player experiences, and the platform determines how they experience it.
-

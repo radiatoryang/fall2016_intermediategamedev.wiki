@@ -84,3 +84,12 @@ The “10” in 10PRINT serves as a line number. When programming BASIC on the C
 10PRINT converts the sum of 205.5 and a randomly-generated number between 0 and 1 into an integer by rounding up or down, subsequently displaying a character corresponding to either 205 (sum<206) or 206 (sum>206). This process is then repeated, forming a pattern.
 
 Software studies investigates processes such as function or even cultural contexts of code, while platform studies examines how platforms embody specific ideas about computation, and the implications that this has on code. Both are relevant to development, as both the implications of our work and the way our work is touched and shaped by our tools is integral to the identity of our work and the ideas that are communicated through our games.
+
+***
+Mike F.:
+
+1. The function of the "10" is to allow the coder to have leave open lines for code to be slipped in later on. BASIC was incapable of shifting the lines of code up or down, unlike modern scripting tools that perform this task easily. The ten lines ensured that the coder could come back and fix an issue without overwriting other important lines.
+
+2. The code takes the number 205.5 and adds a randomly selected value between 0 and 1 to that number; the new number then gets truncated down to 205 or 206, depending on what value was added. The 205 and the 206 get represented by "/" and "\," thus giving a 1/2 chance for either a / or a \ to appear onscreen to create a procedurally generated digital mural.
+
+3. Platform studies places a focus on hardware and code performing tasks and functions (like the role of the game engine engineer), while software studies takes a sociological and cultural approach to the implications and context that code language resides in. I think the two are relevant to game development in the way they mirror the duality of the vastly technical, multidisciplinary side of game development, and the abstract and conceptual side of game design.

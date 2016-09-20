@@ -61,3 +61,14 @@ In BASIC, 10 is the first line.  This is so that if more code must be added betw
 10PRINT takes the number 205.5 and adds a random number between 1 and 0 to it.  The end result of this is a maze made out of / and \ characters which continues to generate infinitely (as the line of code loops back to its start after finishing).
 
 The primary difference is that software studies focus more on programs written for various hardware, while platform studies focus on the hardware itself.  While these both involve the study of code, the nature of that code changes.  I think how relevant platform studies are to game development really depends on the developer's area of focus.  Certainly, there's value in understanding how a platform works; that said, it's certainly not essential.  I can make a game just fine using Unity without understanding how Unity itself was coded.
+
+***
+
+Braden:
+
+The first "10" names the line number so it can be referenced by the GOTO statement to create the program's loop. Apparently someone wasn't fond of this assembly-like freedom of control flow, so today we use languages with built-in looping control structures.
+
+The program is one line, line 10. Line 10 prints either character 205 or 206, each with 50% probability, and then runs line 10 again. The random function generates a float between 0 and 1. Any value between 205.0 and 205.99.. will round to 205, and any value between 206.0 and 206.99.. will round to 206. Thus 205.5 is chosen to give the two characters equal probability of being printed.
+
+Software study: focuses on the implications of what code is doing in the real world. Platform study: focuses on how a platform shapes the kind of software that can run on it. Both are important. The content of your game is what the player experiences, and the platform determines how they experience it.
+

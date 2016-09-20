@@ -76,6 +76,10 @@ https://github.com/anondotm/Treasure-Hunt
 https://cuteandscary13.itch.io/25d-adventure?secret=yh2gN8yfvmC8JxiF1aPonaZLu0
 https://github.com/CuteandScary13/2.5D_Adventure.git
 
+* Spencer
+https://rpgbuzzword.itch.io/treasure-hunt?secret=4L0Hs0JQXwQqv8fbHdP4sL3T8g
+https://github.com/dispencer152/SharkDetective.git
+
               
 # WEEK 1 HOMEWORK, due Sep 13
 ### complete handouts "Unity Interface and 3D space", "Intro to Code 4+5", "syntax and punctuation", "reading apis"

@@ -72,6 +72,10 @@ https://github.com/devllapi/pirateadventure
 https://anonm.itch.io/treasure-hunt?secret=4M5HzRCDsdO7tjzmk6cHr2t38
 https://github.com/anondotm/Treasure-Hunt
 
+* Loren
+https://cuteandscary13.itch.io/25d-adventure?secret=yh2gN8yfvmC8JxiF1aPonaZLu0
+https://github.com/CuteandScary13/2.5D_Adventure.git
+
               
 # WEEK 1 HOMEWORK, due Sep 13
 ### complete handouts "Unity Interface and 3D space", "Intro to Code 4+5", "syntax and punctuation", "reading apis"

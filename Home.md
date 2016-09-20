@@ -68,7 +68,9 @@ https://github.com/JustinHa22/Treasure-Hunt-HW
 *Michael: https://devllapi.itch.io/treasure-hunt
 https://github.com/devllapi/pirateadventure
        
-       
+* Max: 
+https://anonm.itch.io/treasure-hunt?secret=4M5HzRCDsdO7tjzmk6cHr2t38
+https://github.com/anondotm/Treasure-Hunt
 
               
 # WEEK 1 HOMEWORK, due Sep 13

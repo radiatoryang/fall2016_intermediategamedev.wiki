@@ -58,6 +58,9 @@ https://github.com/evanschm1dt/treasureHunt
 
 * June: 
 https://github.com/IdesOfJune/HoboPool
+
+* Mike: https://michaelfegreus.itch.io/treasure-hunt?secret=poHUby1r4npbd2qjYL7hsO5CRFk
+https://github.com/michaelfegreus/week02_treasurehunt
        
        
 

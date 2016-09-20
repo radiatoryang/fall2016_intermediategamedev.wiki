@@ -53,6 +53,9 @@ https://github.com/Pendrill/TreasureHunt3D
 * Charles: https://speedboosttorchic.itch.io/treasure-hunt-project?secret=iptwCXzUPQOtPBLkEHfPu4Xw6k
 https://github.com/SpeedBoostTorchic/TreasureHunt
 
+* Evan: https://evanschm1dt.itch.io/treasure-hunt
+https://github.com/evanschm1dt/treasureHunt
+
        
        
 

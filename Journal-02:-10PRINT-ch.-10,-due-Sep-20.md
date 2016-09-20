@@ -66,7 +66,7 @@ The primary difference is that software studies focus more on programs written f
 
 Braden:
 
-The first "10" names the line number so it can be referenced by the GOTO statement to create the program's loop. Apparently someone wasn't fond of this freedom of control flow, so today we use languages with more rigid control structures such as for loops.
+The first "10" names the line number so it can be referenced by the GOTO statement to create the program's loop. Apparently someone wasn't fond of this freedom of control flow, so today we use languages with more rigid control structures such as while loops.
 
 The program is one line, line 10. Line 10 prints either character 205 or 206, each with 50% probability, and then runs line 10 again. The random function generates a float between 0 and 1. Any value between 205.0 and 205.99.. will round to 205, and any value between 206.0 and 206.99.. will round to 206. Thus 205.5 is chosen to give the two characters equal probability of being printed.
 

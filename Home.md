@@ -56,7 +56,7 @@ https://github.com/SpeedBoostTorchic/TreasureHunt
 * Evan: https://evanschm1dt.itch.io/treasure-hunt
 https://github.com/evanschm1dt/treasureHunt
 
-* June: 
+* June: https://idesofjune.itch.io/treasure-hunt
 https://github.com/IdesOfJune/HoboPool
 
 * Mike: https://michaelfegreus.itch.io/treasure-hunt?secret=poHUby1r4npbd2qjYL7hsO5CRFk

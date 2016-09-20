@@ -64,6 +64,9 @@ https://github.com/michaelfegreus/week02_treasurehunt
 
 * Justin: https://sensitivegameboy.itch.io/cloud-control-
 https://github.com/JustinHa22/Treasure-Hunt-HW
+
+*Michael: https://devllapi.itch.io/treasure-hunt
+https://github.com/devllapi/pirateadventure
        
        
 

@@ -93,3 +93,13 @@ Mike F.:
 2. The code takes the number 205.5 and adds a randomly selected value between 0 and 1 to that number; the new number then gets truncated down to 205 or 206, depending on what value was added. The 205 and the 206 get represented by "/" and "\," thus giving a 1/2 chance for either a / or a \ to appear onscreen to create a procedurally generated digital mural.
 
 3. Platform studies places a focus on hardware and code performing tasks and functions (like the role of the game engine engineer), while software studies takes a sociological and cultural approach to the implications and context that code language resides in. I think the two are relevant to game development in the way they mirror the duality of the vastly technical, multidisciplinary side of game development, and the abstract and conceptual side of game design.
+
+***
+
+Braden:
+
+The first "10" names the line number so it can be referenced by the GOTO statement to create the program's loop. Apparently someone wasn't fond of this freedom of control flow, so today we use languages with more rigid control structures such as while loops.
+
+The program is one line, line 10. Line 10 prints either character 205 or 206, each with 50% probability, and then runs line 10 again. The random function generates a float between 0 and 1. Any value between 205.0 and 205.99.. will round to 205, and any value between 206.0 and 206.99.. will round to 206. Thus 205.5 is chosen to give the two characters equal probability of being printed.
+
+Software study: focuses on the implications of what code is doing in the real world. Platform study: focuses on how a platform shapes the kind of software that can run on it. Both are important. The content of your game is what the player experiences, and the platform determines how they experience it.

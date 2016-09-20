@@ -15,6 +15,8 @@ Spencer:
 
 3. Whereas platform studies concerns the physical hardware or the OS that code will run on, software studies examines code in a much broader context, considering its cultural and societal implications as well as its empirical function.
 
+***
+
 Rahul:
 1. It is the line number that allows people to have the code go back to a specific line and to edit the code once its off screen. Not needed now because of scrolling and attaching labels to a specific line.
 2. It generates a random number between 0 and 1 which is added to 205.5. Resultant float becomes either 205 or 206 in int, which makes PRINT output slashes. This is looped.

@@ -24,6 +24,31 @@
 HOMEWORK GOES BELOW HERE
 ***
 
+# WEEK 3 HOMEWORK, due Sep 27
+
+## make a Rube Goldberg machine
+- static camera or physically-based camera is OK
+- no code allowed, code is banned
+- Terrain tool is definitely banned
+- 7 "phases" (e.g. 20 dominos = 1 phase)
+- you must model at least 3 objects in Maya and physically-simulate them (funnel, ramps, half-ramp?)
+- add school-appropriate music (Ok GO music is banned)
+- no default Unity colors (no default Unity light-gray)
+
+## read 10PRINT ch. 25, do journal 03
+
+***
+add links to Rube Goldbergs and Goldberg git repositories below here
+***
+
+
+    
+
+
+    
+
+       
+
 # WEEK 2 HOMEWORK, due Sep 20
 
 ### complete vector math handout (both sides)

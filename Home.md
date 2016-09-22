@@ -65,7 +65,7 @@ https://github.com/michaelfegreus/week02_treasurehunt
 * Justin: https://sensitivegameboy.itch.io/cloud-control-
 https://github.com/JustinHa22/Treasure-Hunt-HW
 
-*Michael: https://devllapi.itch.io/treasure-hunt
+* Michael: https://devllapi.itch.io/treasure-hunt
 https://github.com/devllapi/pirateadventure
        
 * Max: 
@@ -80,7 +80,7 @@ https://github.com/CuteandScary13/2.5D_Adventure.git
 https://rpgbuzzword.itch.io/treasure-hunt?secret=4L0Hs0JQXwQqv8fbHdP4sL3T8g
 https://github.com/dispencer152/SharkDetective.git
 
-*Varsha
+* Varsha
 https://ksai.itch.io/fairy-adventure
 
               

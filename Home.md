@@ -35,7 +35,7 @@ HOMEWORK GOES BELOW HERE
 - add school-appropriate music (Ok GO music is banned)
 - no default Unity colors (no default Unity light-gray)
 
-## read 10PRINT ch. 25, do journal 03
+## read 10PRINT ch. 25, do journal 03 https://github.com/radiatoryang/fall2016_intermediategamedev/wiki/Journal-03:-10PRINT-ch.-25
 
 ***
 add links to Rube Goldbergs and Goldberg git repositories below here

@@ -34,6 +34,7 @@ HOMEWORK GOES BELOW HERE
 - you must model at least 3 objects in Maya and physically-simulate them (funnel, ramps, half-ramp?)
 - add school-appropriate music (Ok GO music is banned)
 - no default Unity colors (no default Unity light-gray)
+- example: https://nsalaway.itch.io/rube-goldberg?secret=umkC9rXw9O5YkXbbGslLPfwmk
 
 ## read 10PRINT ch. 25, do journal 03 https://github.com/radiatoryang/fall2016_intermediategamedev/wiki/Journal-03:-10PRINT-ch.-25
 

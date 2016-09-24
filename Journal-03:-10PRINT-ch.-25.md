@@ -27,3 +27,9 @@ In the Unicode Perl port, they used Unicode characters that could mimic the PETS
 They're languages not made to be practical but more to test the boundaries of coding and to comment on the nature of programing itself.
 
 ***
+
+In game development, good ports are often expected to have a similar (or sometimes better) level of performance from the original program, even if this means sacrificing fidelity. If platforms differ in controls or interface, changes are made so that interaction is intuitive and responsive, which sometimes involves altering the design.
+
+When porting 10PRINT to the TRS-80 color computer, it is necessary to change RND(0) to RND(1), as unlike the RND on the C64 (which automatically chooses between 0 and 1, taking in a seed as an argument), the “CoCo” chooses a number between 1 and the argument “X” in this case, zero.
+
+Esoteric programming languages are “weird” languages that are not necessarily focused on pragmatic values such as efficiency, and are made to explore and express alternate values or aesthetics. 

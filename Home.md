@@ -42,11 +42,12 @@ HOMEWORK GOES BELOW HERE
 add links to Rube Goldbergs and Goldberg git repositories below here
 ***
 
+*Kenrick Tse: https://haemofeliac.itch.io/rube-goldberg-machine?secret=9xATFSrCnuQFV4RQvkOpoa1W4Yc
+https://github.com/tsekenrick/rubeGoldberg
+
 
     
 
-
-    
 
        
 

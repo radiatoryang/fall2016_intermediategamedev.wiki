@@ -34,3 +34,12 @@ In game development, good ports are often expected to have a similar (or sometim
 When porting 10PRINT to the TRS-80 color computer, it is necessary to change RND(0) to RND(1), as unlike the RND on the C64 (which automatically chooses between 0 and 1, taking in a seed as an argument), the “CoCo” chooses a number between 1 and the argument “X” in this case, zero.
 
 Esoteric programming languages are “weird” languages that are not necessarily focused on pragmatic values such as efficiency, and are made to explore and express alternate values or aesthetics. 
+
+***
+Charles:
+
+While a language "port" may indeed call for an "absolute humility toward the text," I thin the rules are inherently different for video games. Often, porting requires adaptation to completely different hardware and thus, completely different controls and user interface - like when Resident Evil: Revelations made the jump from 3DS to PC, for example. Therefore, a good port tries to preserve the underlying mechanics of a game, but everything else: UI, Controls, Art, Sound Desgin, even Level Design - everything else can, and often must, be changed to account for the change in medium.
+
+When adapting 10 PRINT to more modern languages like Perl and JavaScript, the GOTO function no longer exists. Instead, an infinite while() loop was used to approximate the effect (although "redo" would also have been an option). However, the kearning in modern fonts becomes a concern. Because of the way backslashes and forwardslashes line up, the end result no longer looks maze-like. Therefore,slashes were replaced by Unicode symbols 9585 and 9586. The port to Perl is a quintessential example of preserving the result, rather than the text.
+
+Esoteric languages are languages that are intentionally designed without "clarity" or "efficiency" in mind. Instead, like Post-modern art, they harvest weirdness for aesthetic value. 

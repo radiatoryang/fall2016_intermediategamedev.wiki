@@ -18,3 +18,12 @@ The authors of the Perl port decide to use characters 9585 and 9586 because they
 Esoteric programming languages speak to the meta qualities of programming languages themselves. Programming languages prescribe opinions about how things should be programmed. Esoteric languages exist to provide commentary and provoke thought about why those certain sets of opinions are being prescribed.
 
 ***
+
+Rahul:
+Thinking about Diablo 3 and Overwatch, a good port needs to preserve the game as much as it can but should take into account things like different control schemes and account for them to make sure the game is enjoyable for all platforms.
+
+In the Unicode Perl port, they used Unicode characters that could mimic the PETSCII characters by connecting to each other to form a maze, and they had to add utf8 to avoid errors.
+
+They're languages not made to be practical but more to test the boundaries of coding and to comment on the nature of programing itself.
+
+***

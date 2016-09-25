@@ -63,3 +63,8 @@ One of the key changes made to port 10Print to the Apple II was to have the ‘/
 An esoteric programming language is a non-efficient way of writing code. These programming languages are used to comment on our current languages and see if there is not a possibility for change.
 
 ***
+Michael: I feel that a good port in game development is one that maintains the core design philosophies of the original product while still adapting to the needs of the new hardware. For me personally, a port is made or broken based on the way that control schemes are transferred over. Although control schemes can easily be altered in a different menu to be more comfortable, the port should still recognize the priority of actions the player will be taking. Obtuse methods of doing a task that would otherwise be simple on an earlier version would make the port a bad port for example. 
+
+One of the changes that authors made in the Perl port of 10print is using two backlashes instead of one when running the line of code itself. Although the Perl port is still able to recognize what is a slash or backslash based on the random number generated, the code is restructured so that the slashes are actually replaced with two slashes. The reasoning behind this change was that Perl's graphical system had an awkward method of kerning the letters when printed. When 10print would run, the slashes would match up in different ways. 
+
+An esoteric programming language is one that finds a unique yet often inefficient way of writing code. The purpose of these languages is likewise not to promote conciseness or efficiency, but to make a statement about the ways in which code is already written in a traditional setting. 

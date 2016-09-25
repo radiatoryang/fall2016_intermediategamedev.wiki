@@ -43,3 +43,13 @@ While a language "port" may indeed call for an "absolute humility toward the tex
 When adapting 10 PRINT to more modern languages like Perl and JavaScript, the GOTO function no longer exists. Instead, an infinite while() loop was used to approximate the effect (although "redo" would also have been an option). However, the kearning in modern fonts becomes a concern. Because of the way backslashes and forwardslashes line up, the end result no longer looks maze-like. Therefore,slashes were replaced by Unicode symbols 9585 and 9586. The port to Perl is a quintessential example of preserving the result, rather than the text.
 
 Esoteric languages are languages that are intentionally designed without "clarity" or "efficiency" in mind. Instead, like Post-modern art, they harvest weirdness for aesthetic value. 
+
+***
+
+June: 
+
+A good port in game design strives to keep the essence of a game intact as possible, while optimizing the game's options and other elements such as controls and UI to best suit another platform. You must also keep in mind hardware such as screen resolution, power of a system, and account for variation in platforms such as PC. You don't want the game to 'feel' like it was meant to be played differently. 
+
+When 10PRINT was used on the PERL port, the \ and / characters looked different and thus could not reproduce the glyphs similar to the PETSCII ones, resulting in no maze-like pattern. Instead, the PERL port opted to use Unicode symbols 9585 and 9586 to accurately reproduce the desired effect of having a connected maze without gaps. 
+
+Esoteric program languages seem very non-intuitive and complicated and probably don't have a practical use over more modern languages designed so humans could read, but probably have value in examining code in an aethestic or artistic sense, from what I assume. They are for experimenting and testing the boundaries of code.

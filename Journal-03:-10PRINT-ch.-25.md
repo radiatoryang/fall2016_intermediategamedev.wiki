@@ -53,3 +53,13 @@ A good port in game design strives to keep the essence of a game intact as possi
 When 10PRINT was used on the PERL port, the \ and / characters looked different and thus could not reproduce the glyphs similar to the PETSCII ones, resulting in no maze-like pattern. Instead, the PERL port opted to use Unicode symbols 9585 and 9586 to accurately reproduce the desired effect of having a connected maze without gaps. 
 
 Esoteric program languages seem very non-intuitive and complicated and probably don't have a practical use over more modern languages designed so humans could read, but probably have value in examining code in an aethestic or artistic sense, from what I assume. They are for experimenting and testing the boundaries of code.
+
+***
+
+Aleksei: A good port in game development is usually a port that is taking advantage of all the extra power and capabilities of the new hardware. Console ports to PC are usually expected to have a larger set of options regarding Anti-Aliasing, FOV, FPS and other such things while also offering the ability to rebind keys. The port is expected to perform as well or even better than its original counterpart. 
+
+One of the key changes made to port 10Print to the Apple II was to have the ‘/’ ‘\’ be the walls of the maze since the PESCII diagonal lines “were not available”. The code now needed to find the two non-adjacent numbers that corresponded to forward and backward slash. They got a random number between 0 and 2, truncated it, multiplied it by 45, and then added 47.
+
+An esoteric programming language is a non-efficient way of writing code. These programming languages are used to comment on our current languages and see if there is not a possibility for change.
+
+***

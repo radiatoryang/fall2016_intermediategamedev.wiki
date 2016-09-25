@@ -47,10 +47,6 @@ https://github.com/tsekenrick/rubeGoldberg
 
 * Rahul Joshi: https://github.com/RahulJoshi1997/Week-3-RubeGoldberg
 
-* Jack Guo:
-https://syndesu.itch.io/rube-goldberg?secret=ac19u7nLqaRkcGTx3ZBQzTOI
-https://github.com/JakofAllSpaydes/RubeGoldberg
-
 
        
 

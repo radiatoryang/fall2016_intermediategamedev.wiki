@@ -68,3 +68,12 @@ Michael: I feel that a good port in game development is one that maintains the c
 One of the changes that authors made in the Perl port of 10print is using two backlashes instead of one when running the line of code itself. Although the Perl port is still able to recognize what is a slash or backslash based on the random number generated, the code is restructured so that the slashes are actually replaced with two slashes. The reasoning behind this change was that Perl's graphical system had an awkward method of kerning the letters when printed. When 10print would run, the slashes would match up in different ways. 
 
 An esoteric programming language is one that finds a unique yet often inefficient way of writing code. The purpose of these languages is likewise not to promote conciseness or efficiency, but to make a statement about the ways in which code is already written in a traditional setting. 
+
+***
+Kenrick:
+
+In game development, I believe a good port is one that preserves the core gameplay and philosophy of the original game, but optimizes for the merits/demerits of each medium. For example, a good PC port would take advantage of the PC’s superior processing power by providing higher fidelity graphics, and a console port might reinvent its UI/HUD with more wheel selection elements, which make more intuitive sense with an analog stick control scheme.
+
+In the Applesoft BASIC port, PETSCII diagonal-line characters don’t exist, and therefore \ and / have to be used to form maze walls instead. The arithmetic involved to generate the 50/50 between a \ or / is also more complex, because the ASCII values are not adjacent.
+
+Esoteric programming languages employ unique and often inefficient methods of writing code. These languages are generally not designed for utilitarian purposes, but are rather a study on the aesthetics of code and experimenting with the boundaries of its capabilities.

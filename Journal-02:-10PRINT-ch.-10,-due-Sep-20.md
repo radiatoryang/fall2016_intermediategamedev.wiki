@@ -115,3 +115,9 @@ In BASIC, 10 is the first line. This is so that if more code must be added betwe
 10PRINT takes the number 205.5 and adds a random number between 1 and 0 to it. The end result of this is a maze made out of / and \ characters which continues to generate infinitely (as the line of code loops back to its start after finishing).
 
 The primary difference is that software studies focus more on programs written for various hardware, while platform studies focus on the hardware itself. While these both involve the study of code, the nature of that code changes. I think how relevant platform studies are to game development really depends on the developer's area of focus. Certainly, there's value in understanding how a platform works; that said, it's certainly not essential. I can make a game just fine using Unity without understanding how Unity itself was coded.
+
+***
+Loren:
+<p>1. the 10 stands for the line number so it can refered to other places in the code, and we don't do this anymore because our editors(?) do it for us.</p>
+<p>2. Randomly generates one of diagonal line by using their ASCII number, where the option is either 205 or 206. the range of the random number generator is 0<=x<1, which provides a decimal that is added to the 205.5, which all get truncated later leaving either 205 or 206.</p>
+<p>3. Software Studies focuses on how coding is influenced by culture, while platform studies is more about the operating system and other less removed aspects of a computer. I think this relevent to game development, because it's forcing us to look at how our code works not just inside Unity. </p>

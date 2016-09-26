@@ -77,3 +77,11 @@ In game development, I believe a good port is one that preserves the core gamepl
 In the Applesoft BASIC port, PETSCII diagonal-line characters don’t exist, and therefore \ and / have to be used to form maze walls instead. The arithmetic involved to generate the 50/50 between a \ or / is also more complex, because the ASCII values are not adjacent.
 
 Esoteric programming languages employ unique and often inefficient methods of writing code. These languages are generally not designed for utilitarian purposes, but are rather a study on the aesthetics of code and experimenting with the boundaries of its capabilities.
+
+***
+Loren:
+1. This is hard, because you're essentially asking "what's the most important part of a game?" Simplistically, gameplay is the most important, with an emphesis on mechanics.
+2. In coco, the numbers for the sides of the maze were not one apart, so they had to make the math 45*(1/0)+47.
+3. Esoteric langauges are ones that are made with the idea of challenging our understanding of how coding languages function/could function.
+
+***

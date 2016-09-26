@@ -80,8 +80,8 @@ Esoteric programming languages employ unique and often inefficient methods of wr
 
 ***
 Loren:
-1. This is hard, because you're essentially asking "what's the most important part of a game?" Simplistically, gameplay is the most important, with an emphesis on mechanics.
-2. In coco, the numbers for the sides of the maze were not one apart, so they had to make the math 45*(1/0)+47.
-3. Esoteric langauges are ones that are made with the idea of challenging our understanding of how coding languages function/could function.
+<p>1. This is hard, because you're essentially asking "what's the most important part of a game?" Simplistically, gameplay is the most important, with an emphasis on mechanics.</p>
+<p>2. In coco, the numbers for the sides of the maze were not one apart, so they had to make the math 45*(1/0)+47.</p>
+<p>3. Esoteric languages are ones that are made with the idea of challenging our understanding of how coding languages function/could function.</p>
 
 ***

@@ -50,6 +50,10 @@ https://github.com/tsekenrick/rubeGoldberg
 * Jack Guo:
 https://syndesu.itch.io/rube-goldberg?secret=ac19u7nLqaRkcGTx3ZBQzTOI
 https://github.com/JakofAllSpaydes/RubeGoldberg
+
+* Aleksei Waddington:
+https://pendrill.itch.io/rubes-elevator
+https://github.com/Pendrill/RubeGoldbergMachine
        
 
 # WEEK 2 HOMEWORK, due Sep 20

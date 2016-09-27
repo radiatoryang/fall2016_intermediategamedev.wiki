@@ -71,7 +71,7 @@ https://github.com/michaelfegreus/week03_rubegoldberg
 https://sensitivegameboy.itch.io/rube-goldberg-machine-
 https://github.com/JustinHa22/Rube-Goldberg
 
-*Evan:
+* Evan:
 https://evanschm1dt.itch.io/rube-goldberg-machine
 https://github.com/evanschm1dt/rubeGoldberg
        

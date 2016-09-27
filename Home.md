@@ -67,7 +67,7 @@ https://github.com/SpeedBoostTorchic/Rube-Goldberg-Machine
 https://michaelfegreus.itch.io/miniature-golf-rube-goldberg?secret=apAFqhxHsmdYKm9kfnWwERt0H8Q
 https://github.com/michaelfegreus/week03_rubegoldberg
 
-*Justin: 
+* Justin: 
 https://sensitivegameboy.itch.io/rube-goldberg-machine-
 https://github.com/JustinHa22/Rube-Goldberg
 
@@ -75,9 +75,13 @@ https://github.com/JustinHa22/Rube-Goldberg
 https://evanschm1dt.itch.io/rube-goldberg-machine
 https://github.com/evanschm1dt/rubeGoldberg
 
-Michael:
+* Michael:
 https://devllapi.itch.io/rube-goldberg
 https://github.com/devllapi/goldberg
+
+* Max:
+https://anonm.itch.io/rube-goldberg?secret=zDFgeNbkiBKfwY9EA4nmFTclfM
+https://github.com/anondotm/Rube-Goldberg
        
 # WEEK 2 HOMEWORK, due Sep 20
 

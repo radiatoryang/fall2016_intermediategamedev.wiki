@@ -79,6 +79,15 @@ In the Applesoft BASIC port, PETSCII diagonal-line characters don’t exist, and
 Esoteric programming languages employ unique and often inefficient methods of writing code. These languages are generally not designed for utilitarian purposes, but are rather a study on the aesthetics of code and experimenting with the boundaries of its capabilities.
 
 ***
+Jack:
+
+In my opinion, a ‘good’ port should retain the essence of the original game. For artistic games that strive to deliver a cinematic or narrative experience to its players, the control scheme may not be as important, and should be adapted to better fit the platform. However, games in other genres may have been designed to deliver different philosophies and experiences to the player. I believe that it is rather subjective, but it should strive to ultimately deliver similar emotional experiences as opposed to physical ones.
+ 
+When porting 10PRINT to the Apple II, they had to change the way that the code selected the “/” and “\” characters due to the differing ASCII values of these characters. Since they are no long adjacent (having instead the vales of 47 and 92), the code must select a random number (between 0 and 2), truncate it to either 0 or 1, then having it multiply by 45 then adding 47, resulting in either 47 or 92. 
+
+An esoteric programming language is one that does not focus on the utility or efficiency of its language. Rather, it serves as a means to experiment with the limitations and aesthetic design of code in itself. 
+
+***
 Loren:
 <p>1. This is hard, because you're essentially asking "what's the most important part of a game?" Simplistically, gameplay is the most important, with an emphasis on mechanics.</p>
 <p>2. In coco, the numbers for the sides of the maze were not one apart, so they had to make the math 45*(1/0)+47.</p>

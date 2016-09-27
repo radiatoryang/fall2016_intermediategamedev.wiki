@@ -70,6 +70,10 @@ https://github.com/michaelfegreus/week03_rubegoldberg
 *Justin: 
 https://sensitivegameboy.itch.io/rube-goldberg-machine-
 https://github.com/JustinHa22/Rube-Goldberg
+
+*Evan:
+https://evanschm1dt.itch.io/rube-goldberg-machine
+https://github.com/evanschm1dt/rubeGoldberg
        
 # WEEK 2 HOMEWORK, due Sep 20
 

@@ -14,6 +14,9 @@ Spencer: A good port must adhere to the purpose for which it is needed. Most tim
 In the port from the Commodore 64 to the TRS-80, the authors had to manipulate the RND function, since it operated differently in Color BASIC. Instead of choosing a random number between 0 and argument X, this version of RND starts with 1, so RND(1) would only produce 1. Therefore, the authors had to change the function to RND(0) in this port.
 
 Esoteric languages are programming languages created to study the aesthetic complexities of code itself, and aren't use for functional means.
+
+***
+
 Braden:
 This must be an opinion question. My opinion is that a good port preserves underlying platform-agnostic elements of the game, and compensates for the weakened elements that were strong on the original platform by making nuanced changes to the game to accentuate what is strong about the port platform.
 

@@ -66,8 +66,11 @@ https://github.com/SpeedBoostTorchic/Rube-Goldberg-Machine
 * Mike:
 https://michaelfegreus.itch.io/miniature-golf-rube-goldberg?secret=apAFqhxHsmdYKm9kfnWwERt0H8Q
 https://github.com/michaelfegreus/week03_rubegoldberg
-       
 
+*Justin: 
+https://sensitivegameboy.itch.io/rube-goldberg-machine-
+https://github.com/JustinHa22/Rube-Goldberg
+       
 # WEEK 2 HOMEWORK, due Sep 20
 
 ### complete vector math handout (both sides)

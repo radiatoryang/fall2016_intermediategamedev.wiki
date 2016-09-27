@@ -107,4 +107,11 @@ I believe a good port has two qualities. The ported game’s system and logical 
 While using Perl and Javascript, the authors realized that the kerning, space between the character, varied between different combinations of backslash and slash. They found that the characters valued at 9585 and 9586 could be used to make the maze instead. 
 
 Esoteric programming languages are not used for efficiency or actual coding, rather they help explore new coding methods and help discuss the idea of coding itself. 
+
 ***
+Mike:
+What makes a port considered "good" is a strictly non-binary matter. Depending on the perspective and approach, a variety of different ideologies and methodologies might be considered as the right way to port. Ports might have a number of different, equally valuable approaches, including: to carry over the code in a way that is closest to the original format as possible; to reinterpret the code as one reinterprets a language in translation; to recreate the code in a more efficient or practical manner.
+
+When porting to the Perl language, the authors swapped the traditional ASCII backslash and slash characters with the Unicode 9585 and 9586 characters (which are represented as extended forwards and backwards diagonal lines). The classic backslash and slash did not extend to the corners of their allotted character space on-screen, leaving unappealing spacing between the lines in the mural. The port's 9585 and 9586 characters, on the other hand, extend to connect with one another. This change was made to give a closer simulation of the original Commodore 64 printing of the line.
+
+An esoteric programming language is one considered outdated or less efficient. Modern and more efficient languages have come to eclipse these older formats. The authors describe esoteric languages as having a unique capability of providing a foil for contemporary languages, revealing a perspective, cultural context, and alternative way of thinking about code as a whole.

@@ -58,6 +58,10 @@ https://github.com/Pendrill/RubeGoldbergMachine
 * June: 
 https://github.com/IdesOfJune/RubeGold.git
 https://idesofjune.itch.io/goldberg
+
+*Charles:
+https://speedboosttorchic.itch.io/rube-goldberg-machine?secret=OHP83V8y10ZNyWvzbsA6LTgvQIY
+https://github.com/SpeedBoostTorchic/Rube-Goldberg-Machine
        
 
 # WEEK 2 HOMEWORK, due Sep 20

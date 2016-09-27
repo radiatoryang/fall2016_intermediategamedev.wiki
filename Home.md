@@ -59,7 +59,7 @@ https://github.com/Pendrill/RubeGoldbergMachine
 https://github.com/IdesOfJune/RubeGold.git
 https://idesofjune.itch.io/goldberg
 
-*Charles:
+* Charles:
 https://speedboosttorchic.itch.io/rube-goldberg-machine?secret=OHP83V8y10ZNyWvzbsA6LTgvQIY
 https://github.com/SpeedBoostTorchic/Rube-Goldberg-Machine
 
@@ -82,6 +82,9 @@ https://github.com/devllapi/goldberg
 * Max:
 https://anonm.itch.io/rube-goldberg?secret=zDFgeNbkiBKfwY9EA4nmFTclfM
 https://github.com/anondotm/Rube-Goldberg
+
+* Braden:
+https://github.com/bradengammon/rube-goldberg-machine
        
 # WEEK 2 HOMEWORK, due Sep 20
 

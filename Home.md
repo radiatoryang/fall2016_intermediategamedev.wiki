@@ -54,6 +54,9 @@ https://github.com/JakofAllSpaydes/RubeGoldberg
 * Aleksei Waddington:
 https://pendrill.itch.io/rubes-elevator
 https://github.com/Pendrill/RubeGoldbergMachine
+
+* June: 
+https://github.com/IdesOfJune/RubeGold.git
        
 
 # WEEK 2 HOMEWORK, due Sep 20

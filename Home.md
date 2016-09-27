@@ -55,7 +55,8 @@ https://github.com/JakofAllSpaydes/RubeGoldberg
 https://pendrill.itch.io/rubes-elevator
 https://github.com/Pendrill/RubeGoldbergMachine
 
-* June: https://github.com/IdesOfJune/RubeGold.git
+* June: 
+https://github.com/IdesOfJune/RubeGold.git
 https://idesofjune.itch.io/goldberg
 
 * Charles:

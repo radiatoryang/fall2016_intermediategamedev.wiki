@@ -94,3 +94,10 @@ Loren:
 <p>3. Esoteric languages are ones that are made with the idea of challenging our understanding of how coding languages function/could function.</p>
 
 ***
+Justin:
+I believe a good port has two qualities. The ported game’s system and logical process is simple enough to bring into a new program. And the new programs constraints and tools can help imitate and simplify the original code. 
+
+While using Perl and Javascript, the authors realized that the kerning, space between the character, varied between different combinations of backslash and slash. They found that the characters valued at 9585 and 9586 could be used to make the maze instead. 
+
+Esoteric programming languages are not used for efficiency or actual coding, rather they help explore new coding methods and help discuss the idea of coding itself. 
+***

@@ -24,6 +24,38 @@
 HOMEWORK GOES BELOW HERE
 ***
 
+## journal 04: write "user stories" for your midterm project
+
+## start prototyping in Unity
+- prototype a player controller / camera angle
+- try to prototype your unique mechanic
+- prototype a simple test level to test the mechanic
+
+***
+full midterm details below
+***
+
+# midterm project: AUTOBIOGRAPHICAL GAME
+
+- make a 1-5 minute single player game about something that happened / something you did in real-life
+
+- keep the concept simple... examples from past semesters: 
+helping someone move, snowboarding, cooking pasta, finding your phone, learning how to skate, getting out of bed, running to catch the bus, standing alone at a boring party, being depressed and doing chores, visiting your mom's 1st grade class, running through airport security to catch a flight, going to a Drake concert with vomiting friends, doing yoga, getting lost in the mall
+
+- keep the concept SCHOOL-APPROPRIATE and NOT CREEPY
+- must be character-based (first person or third person)
+- must be playable using keyboard and/or mouse
+- you must model at least 1 character and 1 collectible or powerup in Maya (no character animation)
+- code at least 1 "mechanic" other than basic movement (picking things up, throwing things, pressing buttons)... try to avoid jumping platformers
+
+# midterm deliverable: due Thursday, October 20 (in ~2-3 weeks)
+- WebGL player (publicly accessible)
+- GitHub repo
+- "public release": share to social media, send it to friends / family, maybe even make Frank Lantz play it
+- 3 paragraph writeup: (1) description of your game, (2) development story / log / process, (3) how your public debut playtest went
+
+***
+
 # WEEK 3 HOMEWORK, due Sep 27
 
 ## make a Rube Goldberg machine

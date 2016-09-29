@@ -26,27 +26,27 @@ add your stories below here
 ***
 
 Mike:
-“As the player, I want to have accurate controls that are accurate, but not overwhelmingly.”
 
-Restrict mouse movement to two dimensions (x, y axis, even though the game will be presented in a three dimensional space)
-Present the shot mostly straight on (Wes Anderson), so that the cursor avatar moves naturally along an XY plane, to avoid confusion.
-Try showing the action at a slight angle to not lose dimensionality.
+“As the player, I want to have accurate controls that are accurate, but not overwhelmingly.”
+- Restrict mouse movement to two dimensions (x, y axis, even though the game will be presented in a three dimensional space)
+- Present the shot mostly straight on (Wes Anderson), so that the cursor avatar moves naturally along an XY plane, to avoid confusion.
+- Try showing the action at a slight angle to not lose dimensionality.
 
 Left Mouse Button is the only button control
 
 "As a player, I want to pick up and move around the terrarium ingrediants."
-Give the player an object to represent their cursor. A hand is too complicated to rig and animate - make tweezers.
-LMB to pick up objects. LMB again to drop. (Test to see if holding is holding down the LMB and letting go is more satisfying.)
-Test need pickup / dropping sounds
-Play with and tune the gravity scale to see what is most responsive and best suited to the game’s pace.
+- Give the player an object to represent their cursor. A hand is too complicated to rig and animate - make tweezers.
+- LMB to pick up objects. LMB again to drop. (Test to see if holding is holding down the LMB and letting go is more satisfying.)
+- Test need pickup / dropping sounds
+- Play with and tune the gravity scale to see what is most responsive and best suited to the game’s pace.
 
 “As the player, I want to have some overarching goal within the game.”
-Give the player a checklist of basic actions that need to be taken to grow a terrarium, and all the ingredients readily available 
-Don’t tell what the proper proportions and are (ie how much water should you put in? Underwater, it dries up, overwater, it drowns)
-Create a trial and error mechanic where player must watch and see their terrariums’ growths play out when he or she inserts the ingredients and closes the lid.
-Affirm that the terrarium survives at the end of the growing phase - maybe flowers grow from it?
+- Give the player a checklist of basic actions that need to be taken to grow a terrarium, and all the ingredients readily available 
+- Don’t tell what the proper proportions and are (ie how much water should you put in? Underwater, it dries up, overwater, it drowns)
+- Create a trial and error mechanic where player must watch and see their terrariums’ growths play out when he or she inserts the ingredients and closes the lid.
+- Affirm that the terrarium survives at the end of the growing phase - maybe flowers grow from it?
 
 "As a player, I want to see my creations after I finish terrariums."
-Record the most recent terrariums as existing game objects in the scene. (To avoid having too many and bogging down WebGL, what about just saving the past ten in an array?)
-Model and texture shelf for all the completed terrariums.
-How will the player get from the game screen to the viewing screen for the terrariums? Mouse over to it organically? Or click a menu button, or press a key?
+- Record the most recent terrariums as existing game objects in the scene. (To avoid having too many and bogging down WebGL, what about just saving the past ten in an array?)
+- Model and texture shelf for all the completed terrariums.
+- How will the player get from the game screen to the viewing screen for the terrariums? Mouse over to it organically? Or click a menu button, or press a key?

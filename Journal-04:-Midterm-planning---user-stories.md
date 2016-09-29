@@ -27,8 +27,11 @@ add your stories below here
 
 Mike:
 “As the player, I want to have accurate controls that are accurate, but not overwhelmingly.”
+
 Restrict mouse movement to two dimensions (x, y axis, even though the game will be presented in a three dimensional space)
-Present the shot mostly straight on (Wes Anderson), so that the cursor avatar moves naturally along an XY plane, to avoid confusion. Try showing the action at a slight angle to not lose dimensionality.
+Present the shot mostly straight on (Wes Anderson), so that the cursor avatar moves naturally along an XY plane, to avoid confusion.
+Try showing the action at a slight angle to not lose dimensionality.
+
 Left Mouse Button is the only button control
 
 "As a player, I want to pick up and move around the terrarium ingrediants."

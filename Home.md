@@ -24,12 +24,14 @@
 HOMEWORK GOES BELOW HERE
 ***
 
-## journal 04: write "user stories" for your midterm project
+# WEEK 04 homework, due Oct 4
+
+## journal 04: write "user stories" for your midterm project https://github.com/radiatoryang/fall2016_intermediategamedev/wiki/Journal-04:-Midterm-planning---user-stories
 
 ## start prototyping in Unity
-- prototype a player controller / camera angle
-- try to prototype your unique mechanic
-- prototype a simple test level to test the mechanic
+- prototype a player controller / camera angle... remember we did character controllers 3 ways on Tuesday https://github.com/radiatoryang/fall2016_intermediategamedev/tree/master/week04/Assets/scripts
+- try to prototype your unique mechanic... do you know how to code it? what do you need help with? could you simplify it?
+- prototype a simple test level to test the mechanic (e.g. a world of platforms to test a jumping mechanic)
 
 ***
 full midterm details below

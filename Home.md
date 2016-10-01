@@ -35,7 +35,15 @@ HOMEWORK GOES BELOW HERE
 - prototype a simple test level to test the mechanic (e.g. a world of platforms to test a jumping mechanic)
 
 ***
-full midterm details below
+link to GitHub repos below (no need to build-out WebGL players this week)... full midterm details are further down below
+***
+
+
+
+
+
+***
+midterm details below here
 ***
 
 # midterm project: AUTOBIOGRAPHICAL GAME

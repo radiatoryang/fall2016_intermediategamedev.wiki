@@ -37,7 +37,7 @@ HOMEWORK GOES BELOW HERE
 ***
 link to GitHub repos below (no need to build-out WebGL players this week)... full midterm details are further down below
 ***
-
+Kenrick: https://github.com/tsekenrick/midtermProject
 
 
 

@@ -51,18 +51,19 @@ Mike:
 - How will the player get from the game screen to the viewing screen for the terrariums? Mouse over to it organically? Or click a menu button, or press a key?
 
 ***
+Kenrick:
 
 "As a player, I want to have my stats improve after a successful run."
--Detect whether or not fatigue was activated in that stage
--Communicate to player that stats have improved if run was successful (probably through a HUD of some sort)
--Use playerprefs to translate fatigue detection across multiple scenes and adjust stats accordingly 
+* Detect whether or not fatigue was activated in that stage
+* Communicate to player that stats have improved if run was successful (probably through a HUD of some sort)
+* Use playerprefs to translate fatigue detection across multiple scenes and adjust stats accordingly 
 
 "As a player, I want there to be a tactile and immediate difference between run speeds."
--Have a jogging track with varied textures or a striped line to show change in distance.
--Implement varied HUD bob depending on run speed
--(stretch) parallax background to show relative distance.
+* Have a jogging track with varied textures or a striped line to show change in distance.
+* Implement varied HUD bob depending on run speed
+* (stretch) parallax background to show relative distance.
 
 "As a player, I want the mechanics and objective of the game to be clear to me"
--Text prompts at start of first stage to explain premise (trying to train for a long distance run)
--HUD to display values like stamina and fatigue recovery
--Text prompt for win (and maybe fail?) condition.
+* Text prompts at start of first stage to explain premise (trying to train for a long distance run)
+* HUD to display values like stamina and fatigue recovery
+* Text prompt for win (and maybe fail?) condition.

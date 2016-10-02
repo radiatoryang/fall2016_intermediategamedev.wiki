@@ -72,27 +72,27 @@ Kenrick:
 Jack :
 
 - “I want to feel like I’m actually interacting with the environment”
-     o Add invisible triggers in front of the materials
-          •  Text that pops up, eg. “Press “LMB” to pick up”
-          • Sound effect when an item is picked up
-          • Invisible “dummy” that’s already parented to the camera gets unhidden, as if you’re holding it
-          • Only allow 1 item to be picked up at a time
-     o Invisible trigger in front of the pan
-          • “LMB to add ingredient”
-          • Invisible ‘dummy’ that’s hiding above the camera will fall into the pan
-          • Sound effect
-          • Code needs to remember what has been added
+     - Add invisible triggers in front of the materials
+          -  Text that pops up, eg. “Press “LMB” to pick up”
+          - Sound effect when an item is picked up
+          - Invisible “dummy” that’s already parented to the camera gets unhidden, as if you’re holding it
+          - Only allow 1 item to be picked up at a time
+     - Invisible trigger in front of the pan
+          - “LMB to add ingredient”
+          - Invisible ‘dummy’ that’s hiding above the camera will fall into the pan
+          - Sound effect
+          - Code needs to remember what has been added
 
 - “I want my choices to feel like they matter”
-     o Text that tells the player what they’re trying to make, eg. “Pasta”
-     o Create different outcomes depending on the materials that were used
-     o Out of 6 materials, the recipe uses 4.
-          • If the player uses all 4 correctly, the result is good
-          • If 2-3, the result is average
-          • If below 2, the result is bad
-          • If the player does not select anything correctly, it is a completely failure
-          • If the player puts in more than 4 ingredients, it overflows
-     o Custom models and sound effects for each of the results
-     o Text that gives the player a rating and some comments afterwards
+     - Text that tells the player what they’re trying to make, eg. “Pasta”
+     - Create different outcomes depending on the materials that were used
+     - Out of 6 materials, the recipe uses 4.
+          - If the player uses all 4 correctly, the result is good
+          - If 2-3, the result is average
+          - If below 2, the result is bad
+          - If the player does not select anything correctly, it is a completely failure
+          - If the player puts in more than 4 ingredients, it overflows
+     - Custom models and sound effects for each of the results
+     - Text that gives the player a rating and some comments afterwards
 
 ***

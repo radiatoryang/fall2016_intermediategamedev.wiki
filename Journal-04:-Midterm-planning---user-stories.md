@@ -99,16 +99,27 @@ Jack :
 
 June: 
 
-"As a player, I want to have a sense of good control over my character despite being limited."
--Have a color overlay to display when player input it possible once more, and have it switch between two colors to indicate the status of movement
--Make sure speeds of player, obstacles and walls are fairly distributed and not too large/small so that that the player does not have to wait a long amount of time before being able to do something again
--Model everything so that direction of player in relation to everything else is clear, at least visually
+"As a player, I want to have a sense of good control over my character despite being limited."  
 
-"As a player, I want to know the goal of the game intuitively and what to do."
--Make it clear where 'start' and 'end' is, along with knowing how much progress/laps you've done (probably a HUD element involving a bar that fills up or tally marks, etc.)
--Visual indicator of a successful lap, along with positive sound effect that indicates you've done something right
--Make sure powerup/collectible (idk yet) is distinguishable from obstacles and looks desirable
+-Have a color overlay to display when player input it possible once more, and have it switch between two colors to indicate the status of movement  
 
-"As a player, I want what I'm playing to look and play closely to what it's simulating."
--Make sure friction and movement feel natural and not over/undertuned. 
--Use right colors, models, visual and audio cues so player knows immediately what kind of situation the player character is in. 
+-Make sure speeds of player, obstacles and walls are fairly distributed and not too large/small so that that the player does not have to wait a long amount of time before being able to do something again  
+
+-Model everything so that direction of player in relation to everything else is clear, at least visually.  
+
+
+"As a player, I want to know the goal of the game intuitively and what to do."    
+
+
+-Make it clear where 'start' and 'end' is, along with knowing how much progress/laps you've done (probably a HUD element involving a bar that fills up or tally marks, etc.)  
+
+-Visual indicator of a successful lap, along with positive sound effect that indicates you've done something right  
+
+-Make sure powerup/collectible (idk exactly what yet) is distinguishable from obstacles and looks desirable  
+
+
+"As a player, I want what I'm playing to look and play closely to what it's simulating."  
+
+-Make sure friction and movement feel natural and not over/undertuned.   
+
+-Use right colors, models, visual and audio cues so player knows immediately what kind of situation the player character is in.   

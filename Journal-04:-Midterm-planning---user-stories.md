@@ -123,3 +123,20 @@ June:
 -Make sure friction and movement feel natural and not over/undertuned.   
 
 -Use right colors, models, visual and audio cues so player knows immediately what kind of situation the player character is in.   
+
+* As the player I want the game to feel comically tedious
+-Have the player only have to walk between two key checkpoints
+-Put a lot of space/obstacles between the checkpoints
+-Have the input for picking up/putting down an object be the same. Have this process be repeated many times
+* As the player I want to feel rushed/panicked 
+-Lower the friction of the floor to have the player slide around more haphazardly
+-Have other characters have high bounciness properties for when they bump into them
+-Implement a multitude of random dialogue strings that are accessed each time the player completes a task 
+-Speed up music and use cheesy sound effects to maintain the slapstick 
+* As the player I want to see how close I am to completing the game
+-Implement a system that displays your current score in relation to how many correct donuts you put in the box
+-Have the score decrease when the player makes a mistake
+-Tie the player’s score to the amount of tips they receive?
+-Create dialogue strings for when the player messes up
+
+

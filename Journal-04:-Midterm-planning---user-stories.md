@@ -190,3 +190,18 @@ Aleksei:
 * Have that UI update when specific objectives are complete.
 
 ***
+
+Rahul:
+
+"As the player, I want to be able to move around with wasd and look around with the mouse"
+- Have the camera parented to the player.
+- Make the player rotate with the mouse, which will rotate the camera in turn.
+- Use the character controller to make the player move around with WASD.
+
+"As the player, I want to be able to move to different nodes and the fabilous QTEs you've made for me oh great game developer"
+- Have a canvas with a slider
+- Make the slider move up when ever the player presses the space bar.
+- Have the slider move down at a certain speed (frame independent).
+- Create the nodes with a trigger collider bigger than the node itself.
+- Have a script on the nodes that will enable the QTE canvas and pass a difficulty value to the Game Manager.
+- Make the QTEs go away when the player reaches high enough.

@@ -255,4 +255,20 @@ Justin:
 -	Mess around with movement and sensitivity values to improve movement 
 -	Allow players to move around using the mouse and WASD 
 
+***
+
+Evan
+
+"As a player I want to feel in control."
+- Fine tune movement, jumping, etc. to feel as natural as possible.
+- Find a sweet spot for player speed.
+
+"As a player I want to feel challenged in a fair way."
+- Balance the difficulty of the maze/obstacle course to be challenging, but not to a frustrating degree.
+- Create a difficulty curve, starting easier and growing harder as the game progresses.
+
+"As a player I want to be kept invested."
+- Keep the game short enough that it doesn't wear out its welcome.
+- Switch things up regularly; don't spend too long on any one challenge.
+
 

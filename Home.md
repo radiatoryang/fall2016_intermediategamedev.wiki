@@ -43,7 +43,7 @@ Jack: https://github.com/JakofAllSpaydes/MidTerm2016
 
 Aleksei: https://github.com/Pendrill/PersonalStory_M
 
-
+Rahul: https://github.com/RahulJoshi1997/Week-4to7-MidTerm
 
 ***
 midterm details below here

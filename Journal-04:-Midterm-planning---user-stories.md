@@ -307,6 +307,9 @@ Loren
 </p>
 
 Varsha
+
+
+
 as the player, I want to hide from enemies
 - make sure enemy sightlines are clearly defined
 - provide objects to hide behind
@@ -316,5 +319,10 @@ as the player, I want to know what stage of the game i'm in
 - have a clock on the wall, survive for __ long until morning
 - have environmental cues, like windows
 - have difficulty progression in the game ex, enemies get faster
+
+as the player, I want cues to enemies approaching
+- use sound? make noise louder as roomba approaches player
+- have the roombas equipped with flashing lights
+- use the stealth mechanism, have the field of view be a spotlight
 
 

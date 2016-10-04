@@ -139,4 +139,27 @@ June:
 -Tie the player’s score to the amount of tips they receive?
 -Create dialogue strings for when the player messes up
 
+***
+Max:
 
+"As a player, I want to observe the objects around me"
+* create an "observable" prefab
+* create a text UI for reading out "observations," does this UI need a text box?
+* create a script for each "observable" with a single public string variable
+* have the player raycast extract a string variable from the "observable" and display it on text UI (should time in the game stop? can I still move around? does the text stay on-screen until I press another button?)
+
+"As a player, I want to interact with NPCs"
+* create a NPC prefab
+* create a text UI for NPCs, create interface which allows players to select yes/no re: waking individuals up
+* create an NPC script which features a descriptive string variable as well as an "asleep/awake" boolean
+* should a string describe an NPC before the player wakes them up?
+* have the player raycast detect and interact with NPC prefab, extracting information and displaying it on-screen
+* how does the player navigate NPC UI, decide to wake up or not wake up their family member?
+
+"As a player, I want to "pick up" and "use" items"
+* distinguish "pick ups" from "observables" (color? lighting? on-screen prompt?)
+* create an "inventory" UI object (will this always be displayed on the screen, is it a drop down overlaying the screen?)
+* create a "pick up" prefab, with script outlining public variables (such as description, what it "unlocks", anything else?)
+* have player raycast identify, extract from, and destroy "pick up"
+* how do I store information regarding a "picked up" item and the inventory? (public array, series of pre-determined variables, etc.)
+* how does the player navigate the menu and select these items from the inventory?

@@ -51,6 +51,8 @@ Mike: https://github.com/michaelfegreus/intermediatedevelopment_midterm_terrariu
 
 Evan: https://github.com/evanschm1dt/Autobiography
 
+Max: https://github.com/anondotm/Midterm
+
 ***
 midterm details below here
 ***

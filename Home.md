@@ -59,6 +59,8 @@ June: https://github.com/IdesOfJune/midterm
 
 Loren: https://github.com/CuteandScary13/IntGameDevMidterm.git
 
+Charles: https://github.com/SpeedBoostTorchic/Midterm
+
 
 ***
 midterm details below here

@@ -56,6 +56,10 @@ Max: https://github.com/anondotm/Midterm
 Braden: https://github.com/bradengammon/bobst-library
 
 June: https://github.com/IdesOfJune/midterm
+
+Loren: https://github.com/CuteandScary13/IntGameDevMidterm.git
+
+
 ***
 midterm details below here
 ***

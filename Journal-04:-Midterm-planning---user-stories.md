@@ -205,3 +205,27 @@ Rahul:
 - Create the nodes with a trigger collider bigger than the node itself.
 - Have a script on the nodes that will enable the QTE canvas and pass a difficulty value to the Game Manager.
 - Make the QTEs go away when the player reaches high enough.
+
+***
+
+Charles:
+
+#As the player, I want to be able to hit and defeat the enemy.
+	-Need to create an enemy character model, with RigidBody
+	-Need to use Canvas Images to create the appearance of player fist
+	-Need to use a gameObject/collider to represent the fist in 3-d space
+	-Need to program a health counter for the enemy
+
+#As the player, I want to be able to take the enemy knife.
+	-Need to create knife model
+	-Need more images to represent the knife in FPS view
+	-Need to crate conditions for the Knife power-up
+	-Need additional enemies to use it on
+
+#As the player, I want mouselook and movement to feel natural
+	-Need to lock Camera-Y to avoid spinning over backwards/forwards
+	-Need to create jump ability
+	-Need to tune motion and friction to feel natural
+	-Need the player to stop quickly, but not immediately
+	-Need to player to get thrown back when hit
+

@@ -55,6 +55,7 @@ Max: https://github.com/anondotm/Midterm
 
 Braden: https://github.com/bradengammon/bobst-library
 
+June: https://github.com/IdesOfJune/midterm
 ***
 midterm details below here
 ***

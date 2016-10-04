@@ -49,6 +49,8 @@ Justin: https://github.com/JustinHa22/Midterm-Project
 
 Mike: https://github.com/michaelfegreus/intermediatedevelopment_midterm_terrarium
 
+Evan: https://github.com/evanschm1dt/Autobiography
+
 ***
 midterm details below here
 ***

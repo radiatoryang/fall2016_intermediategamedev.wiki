@@ -289,16 +289,19 @@ Braden
 
 ***
 Loren
-<p><ol>1. As the player, I want to move around the gamescape.
+<p>1. As the player, I want to move around the gamescape.
+<ul>
 <li>A player avatar for reference when movement.</li>
 <li>Move the avatar with WASD</li>
 <li>Seeing movement happen</li>
 <li>Control over the X and Y axis of the camera with the mouse</li>
 <li>The Camera to stay with player</li>
-</ol>
+</ul>
 </p>
-<p><ol> 2. As the player, I want to jump.
+<p>2. As the player, I want to jump.
+<ul> 
 <li>I want smooth ascent and descent, no teleporting up and dropping down.</li>
 <li>I want the camera to be helpful when jumping, either it moving or not depending on feedback.</li>
 <li>No infinite jumping. Can only jump from the ground.</li>
-</ol></p>
+</ul>
+</p>

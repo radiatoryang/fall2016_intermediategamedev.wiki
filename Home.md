@@ -47,6 +47,8 @@ Rahul: https://github.com/RahulJoshi1997/Week-4to7-MidTerm
 
 Justin: https://github.com/JustinHa22/Midterm-Project
 
+Mike: https://github.com/michaelfegreus/intermediatedevelopment_midterm_terrarium
+
 ***
 midterm details below here
 ***

@@ -148,6 +148,10 @@ https://github.com/anondotm/Rube-Goldberg
 
 * Braden:
 https://github.com/bradengammon/rube-goldberg-machine
+
+*Spencer:
+https://rpgbuzzword.itch.io/rubegoldberg?secret=xzH0tgI1pmsAOadXmMVxbTM4nM
+https://github.com/dispencer152/RubeGoldberg
        
 # WEEK 2 HOMEWORK, due Sep 20
 

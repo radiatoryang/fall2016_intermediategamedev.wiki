@@ -305,3 +305,16 @@ Loren
 <li>No infinite jumping. Can only jump from the ground.</li>
 </ul>
 </p>
+
+Varsha
+as the player, I want to hide from enemies
+- make sure enemy sightlines are clearly defined
+- provide objects to hide behind
+- make a crouch movement?
+
+as the player, I want to know what stage of the game i'm in
+- have a clock on the wall, survive for __ long until morning
+- have environmental cues, like windows
+- have difficulty progression in the game ex, enemies get faster
+
+

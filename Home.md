@@ -53,6 +53,8 @@ Evan: https://github.com/evanschm1dt/Autobiography
 
 Max: https://github.com/anondotm/Midterm
 
+Braden: https://github.com/bradengammon/bobst-library
+
 ***
 midterm details below here
 ***

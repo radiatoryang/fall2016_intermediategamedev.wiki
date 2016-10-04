@@ -229,3 +229,30 @@ Charles:
 	-Need the player to stop quickly, but not immediately
 	-Need to player to get thrown back when hit
 
+***
+Justin: 
+
+“As a player, I want to be able to do things when I talk to Grandma.” 
+
+-	Add different tasks during the phone call with Grandma 
+-	Change the speed or tasks as the phone call with Grandma gets more serious 
+-	Add a lot of interactive items 
+
+“As a player, I want to be able to feel the sadness my character feels.” 
+
+-	Match dialogue with gameplay 
+-	Gameplay should feel more restricted to help the feeling of a change in emotion 
+-	Research how games connect to players on an emotional level and try to implement these into your mechanic
+
+“As a player, I want the goal of the game to be easy to identify.” 
+
+-	Make the game short and sweet
+-	If the game becomes too complex somehow, it will mess with the message of the game
+-	Simple level design to help realize the object of the game 
+
+“As a player, I want moving around to feel natural.” 
+
+-	Mess around with movement and sensitivity values to improve movement 
+-	Allow players to move around using the mouse and WASD 
+
+

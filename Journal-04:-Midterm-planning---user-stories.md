@@ -24,6 +24,25 @@ EXAMPLES:
 ***
 add your stories below here
 ***
+Spencer:
+
+"As a player, I want to drive a car down a road."
+- Create scripts to make each wheel rotate and turn with button presses
+- Move whole car forward, have velocity decrease over time instead of immediate stop
+- Don't allow the car to go off the road
+- Make a road
+
+"As a player, I want to be able to see and advance dialogue, no matter what the scene."
+- Make text UI that appears in the right place
+- Create Textbox in Illustrator
+- Make text advance by button press
+
+"As a player, I want to be able to turn on the radio and have different songs play every time."
+- Make radio object that lights up by button press
+- Create list of songs that randomly shuffle
+
+
+***
 
 Mike:
 

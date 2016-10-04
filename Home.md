@@ -41,6 +41,8 @@ Kenrick: https://github.com/tsekenrick/midtermProject
 
 Jack: https://github.com/JakofAllSpaydes/MidTerm2016
 
+Aleksei: https://github.com/Pendrill/PersonalStory_M
+
 
 
 ***

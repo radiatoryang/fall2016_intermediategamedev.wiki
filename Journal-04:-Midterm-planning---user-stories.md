@@ -271,4 +271,18 @@ Evan
 - Keep the game short enough that it doesn't wear out its welcome.
 - Switch things up regularly; don't spend too long on any one challenge.
 
+***
 
+Braden
+
+"As a player, I want to choose which floor in Bobst to go to"
+- Model the Library atrium so the player can see how many floors there  are to choose from
+- Make an elevator with selectable buttons for each floor so the player can take the elevator to any floor
+
+"As a player, I want to find a seat so I can do my homework"
+- Model chairs and tables, and place some on the floor the player chooses.
+- Make some spots at the table be covered with other people's stuff.
+- Make one table empty but have no chairs
+
+"As a player, I want to have the courage to ask someone if I can borrow a chair from their table"
+- Make a collectible power-up that gives the player the courage they need to ask this hard-hitting question

@@ -163,3 +163,30 @@ Max:
 * have player raycast identify, extract from, and destroy "pick up"
 * how do I store information regarding a "picked up" item and the inventory? (public array, series of pre-determined variables, etc.)
 * how does the player navigate the menu and select these items from the inventory?
+
+***
+Aleksei:
+
+“As the player, I want to interact with a variety of objects in the game”
+* Implement a raycast and see if it collides with an object
+* Press a button to then interact with the specific object
+* Have a text box appear describing the object.
+* Player can navigate through the text.
+
+“As the player, I want to move some objects around in the game”
+* Prototype the ability for player to click on an object and thus “pick it up”
+* Have that object stay in front of the player as they are moving around
+* Have the object drop to the floor when the player clicks again
+* Prototype having the carried objects be interactable with other objects in the scene.
+
+“As the player, I want to be able to move around the world in first person, while also being able to jump in the game”
+* Prototype the player movement in the game
+* Have the camera be able to look up and down while also being locked between set angles.
+* Figure out how jumping would work using recasting.
+* Prototype player’s movement going up and down stairs (or on a surface that is not flat)
+
+“As the user I want my objectives and progression to be clearly presented in the game.”
+* Prototype a clear UI with all the player objectives.
+* Have that UI update when specific objectives are complete.
+
+***

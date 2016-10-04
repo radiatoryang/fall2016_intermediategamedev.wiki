@@ -39,6 +39,7 @@ link to GitHub repos below (no need to build-out WebGL players this week)... ful
 ***
 Kenrick: https://github.com/tsekenrick/midtermProject
 
+Jack: https://github.com/JakofAllSpaydes/MidTerm2016
 
 
 

@@ -286,3 +286,19 @@ Braden
 
 "As a player, I want to have the courage to ask someone if I can borrow a chair from their table"
 - Make a collectible power-up that gives the player the courage they need to ask this hard-hitting question
+
+***
+Loren
+<p><ol>1. As the player, I want to move around the gamescape.
+<li>A player avatar for reference when movement.</li>
+<li>Move the avatar with WASD</li>
+<li>Seeing movement happen</li>
+<li>Control over the X and Y axis of the camera with the mouse</li>
+<li>The Camera to stay with player</li>
+</ol>
+</p>
+<p><ol> 2. As the player, I want to jump.
+<li>I want smooth ascent and descent, no teleporting up and dropping down.</li>
+<li>I want the camera to be helpful when jumping, either it moving or not depending on feedback.</li>
+<li>No infinite jumping. Can only jump from the ground.</li>
+</ol></p>

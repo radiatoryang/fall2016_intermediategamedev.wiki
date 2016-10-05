@@ -24,6 +24,29 @@
 HOMEWORK GOES BELOW HERE
 ***
 
+# WEEK 05 homework, due Oct 11
+
+## october 6 (thursday) is a workshop day
+- come to lab, ask questions and get help
+- you can leave at 3pm if you want
+
+## have a playable prototype ready to test
+- the game should be playable from start to "end"
+- it's ok if it's ugly and broken, we just need the end to be within sight~!
+
+***
+add links to your WebGL players below here
+***
+
+    
+
+   
+
+    
+ 
+***
+***
+
 # WEEK 04 homework, due Oct 4
 
 ## journal 04: write "user stories" for your midterm project https://github.com/radiatoryang/fall2016_intermediategamedev/wiki/Journal-04:-Midterm-planning---user-stories

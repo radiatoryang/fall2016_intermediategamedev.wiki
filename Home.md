@@ -38,13 +38,8 @@ HOMEWORK GOES BELOW HERE
 add links to your WebGL players below here
 ***
 
-    
+* Rahul: https://rahuljoshi.itch.io/midterm?secret=H7CaX5fvj1zcF243K6ZNc8qm2SI
 
-   
-
-    
- 
-***
 ***
 
 # WEEK 04 homework, due Oct 4

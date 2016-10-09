@@ -39,6 +39,7 @@ add links to your WebGL players below here
 ***
 
 * Rahul: https://rahuljoshi.itch.io/midterm?secret=H7CaX5fvj1zcF243K6ZNc8qm2SI
+* Kenrick: https://haemofeliac.itch.io/midterm-project?secret=lXF6b3F6Owcd5KmtKuiGeSYTw
 
 ***
 ***

@@ -48,6 +48,7 @@ add links to your WebGL players below here
 * Aleksei: https://pendrill.itch.io/midterm-proto?secret=ioORP0FP0oHRLEvElo3eH6w7Vo
 * Max: https://anonm.itch.io/midterm-prototype-1?secret=RgqDAkefPs8Z7o6b3r4VVHEtNbo
 * Jack: https://github.com/JakofAllSpaydes/MidTerm2016
+* Mike: https://michaelfegreus.itch.io/terrarium-building?secret=6cSFSXJIRgJ3bf9BEPKukwOXk
 
 ***
 ***

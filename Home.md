@@ -87,6 +87,7 @@ Loren: https://github.com/CuteandScary13/IntGameDevMidterm.git
 
 Charles: https://github.com/SpeedBoostTorchic/Midterm
 
+Michael: https://github.com/devllapi/autobiography
 
 ***
 midterm details below here

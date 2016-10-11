@@ -45,6 +45,7 @@ add links to your WebGL players below here
 * Evan: https://evanschm1dt.itch.io/autobiography
 * Justin: https://sensitivegameboy.itch.io/midterm-cant-sleep-
 *Michael: https://devllapi.itch.io/autobiography-sample
+* Aleksei: https://pendrill.itch.io/midterm-proto?secret=ioORP0FP0oHRLEvElo3eH6w7Vo
 
 ***
 ***

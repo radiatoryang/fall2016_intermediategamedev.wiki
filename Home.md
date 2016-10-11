@@ -42,6 +42,7 @@ add links to your WebGL players below here
 * Kenrick: https://haemofeliac.itch.io/midterm-project?secret=lXF6b3F6Owcd5KmtKuiGeSYTw
 
 * June: https://idesofjune.itch.io/midterm-prototype
+* Evan: https://evanschm1dt.itch.io/autobiography
 
 ***
 ***

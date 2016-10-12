@@ -24,6 +24,22 @@
 HOMEWORK GOES BELOW HERE
 ***
 
+# WEEK 06 homework, due Oct 18
+
+## october 13 (thursday) is a workshop day
+- come to lab, ask questions and get help
+- you can leave at 3pm if you want
+- remember, help desk hours are listed here: http://nyugamecenter.info/helpdesks
+
+## have a playable prototype ready to test
+- the game should be playable from start to "end"
+- now is the time to start your art pass
+- include a start screen / end screen
+- CUT FEATURES!!! MAKE YOUR LIFE EASIER, PLEASE PLEASE PLEASE
+
+***
+***
+
 # WEEK 05 homework, due Oct 11
 
 ## october 6 (thursday) is a workshop day

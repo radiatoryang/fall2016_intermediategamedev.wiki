@@ -1,9 +1,3 @@
-## JOIN THE CLASS SLACK https://fall2016intermediate.slack.com
-- we will use this for all class communication
-- you must make a new account even if you have an account for a different Slack
-- sign-up with your @nyu.edu e-mail
-- download and use the Desktop client https://slack.com/downloads
-
 ## NYU GAME CENTER HELP DESK
 - outside of class, the department staffs an ART DESK and a CODE DESK to help you with projects... see schedule here http://gcinfo.tumblr.com/helpdesks
 
@@ -22,6 +16,14 @@
 
 ***
 HOMEWORK GOES BELOW HERE
+***
+
+# midterm deliverable: due Tuesday Oct 25th (in ~2-3 weeks)
+- WebGL player (publicly accessible)
+- GitHub repo
+- "public release": share to social media, send it to friends / family, maybe even make Frank Lantz play it
+- 3 paragraph writeup: (1) description of your game, (2) development story / log / process, (3) how your public debut playtest went
+
 ***
 
 # WEEK 06 homework, due Oct 18

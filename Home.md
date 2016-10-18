@@ -18,7 +18,7 @@
 HOMEWORK GOES BELOW HERE
 ***
 
-# midterm deliverable: due Tuesday Oct 25th (in ~2-3 weeks)
+# midterm deliverable: due Tuesday Oct 25th
 - WebGL player (publicly accessible)
 - GitHub repo
 - "public release": share to social media, send it to friends / family, maybe even make Frank Lantz play it

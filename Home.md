@@ -38,8 +38,8 @@ I have yet to do this part. Will update later.
 ***
 
 Jack:
-*https://syndesu.itch.io/learn-to-cook
-*https://github.com/JakofAllSpaydes/MidTerm2016
+* https://syndesu.itch.io/learn-to-cook
+* https://github.com/JakofAllSpaydes/MidTerm2016
 
 Writeup:
 

@@ -37,6 +37,12 @@ The first thing I had in the game was the movement and the QTEs. The game then w
 I have yet to do this part. Will update later.
 ***
 
+Jack:
+https://syndesu.itch.io/learn-to-cook
+https://github.com/JakofAllSpaydes/MidTerm2016
+
+Writeup:
+
 ***
 
 # WEEK 06 homework, due Oct 18

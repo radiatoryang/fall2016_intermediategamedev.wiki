@@ -45,6 +45,19 @@ Writeup:
 
 ***
 
+Kenrick:
+* https://github.com/tsekenrick/midtermProject
+* https://haemofeliac.itch.io/midterm-project
+
+Writeup:
+
+My game is a representation of my training process for a sprint. The inspiration for this came from having a particularly rigorous PE teacher, who was far more stringent about our per-term physical evaluations than any other teacher in the department. As a result of those traumatic years in his class, I wanted to create a simulation of training for the sprint test where I could feel my progress in a more palpable way, unlike my comparatively futile experience in the actual class.
+
+The process of creating this game was both educational and arduous, as it is the first “full” game I’ve ever made in 3D. Adding to the challenge was my insistence on making it a first person game, which I felt would help create a more immersive experience. Initially, I wanted the mouse look to have a full range of motion, but I found that allowing y-axis mouse movement was challenging because it had to lock it to roughly 180 degrees, since a real human obviously can’t rotate their head to see behind them. Not only that, but adding this feature really wouldn’t meaningfully impact the game, and might confuse the players, since it’s a feature that doesn’t need to exist. An almost identical situation came up for jumping – I wanted it in the game, but it was hard to implement well and ultimately unnecessary. For the most part, coding the mechanics for the game went without issue, though the most significant road block was trying to get the game to store memory for whether the player was fatigued in a previous stage, and increase stamina and recover stats accordingly. The greatest challenge in my development process was actually making the art assets, since artistic endeavors really are not my strong suit. It took me many hours in Maya to make the track and spectator models, and placing the spectators on the track (in increasing amounts per day) was incredibly laborious. If I had more time, I would have liked to turn the stamina display into a bar, which is a more intuitive method of display. It also would’ve been nice to have a short countdown timer or “click to continue” prompt between days, so that the transition between scenes isn’t as sudden.
+
+For my public debut, I sent my game to a few online friends that I knew for years, as well as a personal friend from elementary school. Generally speaking, the game was well received, and there seemed to be no confusion in terms of how the game was to be played, and what it represented. However, all of the friends I tested with were fairly “gaming literate,” so to speak, so they intuitively understood the concept of holding the Shift key to run, and WASD to move. In particular, my testers seemed to enjoy the spectator models, as well as the fact that their numbers increase later in your training, as does the volume of their cheering. This feedback made me incredibly happy, because it was probably the singular thing I spent the most time working on. My elementary friend also mentioned that the head bobbing changing speed relative to your movement speed did a lot to help convey a sense of tactility and movement. As I already mentioned previously, some of my testers mentioned that a transitional scene between days would make scene changes less jarring, and one commented that it would be nice for the fatigue mechanic to be more readily apparent prior to being fatigued for the first time.
+
+
 # WEEK 06 homework, due Oct 18
 
 ## october 13 (thursday) is a workshop day

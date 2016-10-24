@@ -28,13 +28,23 @@ HOMEWORK GOES BELOW HERE
 Rahul:
 * https://rahuljoshi.itch.io/midterm-final?secret=xMX3VUwMJvVz5uO2XpNw7nuew
 * https://github.com/RahulJoshi1997/Week-4to7-MidTerm
-* Writeup:
+
+Writeup:
 
 My game goes through my life and my moving from place to place. The player goes from one event to another. Each makes a QTE and a dialogue pop up. The player must press space fast enough to make the QTE reach the end. When they beat a QTE, the event’s props (the people and the environment) will go down and the next event’s props will pop up. Eventually the player reaches the end screen from where they can restart.
 
 The first thing I had in the game was the movement and the QTEs. The game then was about communication, but there was no hint of that (there weren’t even people to serve as the event triggers. I just had cubes). So that was confusing and a bit crap. I also learned that even after telling people the game was about communication, it didn’t feel like it. The QTE’s physical effort didn’t translate well into communicational effort. So I took into consideration what Max had said, that the QTE felt like you were swallowing something down, accepting bad news. So I made it about moving on with life. Also, I was thinking of having the environment be more literal as a map. So you go from your home to school to whatever. But that would be a lot of time and effort so I then just had people of varying heights with some object behind them to contextualize the location. After another round of play testing, I made the triggers go down and disappear instead of popping out of existence, which was jarring. My last decision was a tough one. I could customize the little text above the QTE slider so it’s specific to each location and I could add scenes to explain some elements like the radiator behind my family. I did add the customized QTE text, but it didn’t feel right. I had Max play it for me a and he said he liked the previous string better, and I did too. The contextualized text did make the communication a lot clearer as to what the QTE meant since “Go on with life” didn’t fit right with all situations. But I think the game feels more genuine to my experiences when it is just go on with life. I really like the moment when the passive message takes on a different meaning when you’re leaving India and have the “…” in the top dialogue box. In the end, I don’t think I want my feelings really externalized properly. I was a kid then and I really only dealt with this in my mind. And the kind of vagueness “Go on with life” fits too, since I’m still not sure how to feel about a lot of this. All I know is I felt different things at different times. So I want the player to feel different things internally and just keep that in their head, never really externalizing it, just going through life. So I changed back to the original text and never added the contextualization scenes because I liked the vagueness. I didn’t want everything to be concrete. Which I guess is bad game-design wise but it feels like the right thing to do.
 
-I have yet to do this part. Will update later.
+For my public release, I had my roommate, Aman, and my Creative Writing teacher play the game. Aman said he liked the story and the resistance of the QTE at specific points quite powerful. He liked how the QTEs helped communicate how, going back to India, I found the place entirely unfamiliar. He also liked the visual distinction of the sea and land where you travel to separate islands. He did have some problems in the beginning, as he was not made aware of the movement and looking aspect. Thus he was a bit hesitant to go to the different people at first. But he realized after the second QTE. He also noted, although he didn't see it exactly as a negative, that my use of the specific name made it difficult for him to embody the character. My teacher emailed me what he thought of the game, as I had emailed him the link to my game via email with the request to send me his thoughts. He said:
+"I’m very impressed! 
+
+Your central mechanic of increasing or decreasing difficulty based upon the dialogue presented is incredibly clever, and a really organic and sensible way to convey to the player the emotional state of the protagonist. Certain encounters were more or less difficult than expected, and that created a kind of revealing shock that really took me by surprise a few times. I’m a really big fan of this idea, and I think it could even carry a longer game.
+
+Your choice of sparse dialogue was also really smart (you have a few typos in there but nothing too major) since it allows us to linger on the idea as a single point of data and not just a flood of information that we have to interpret. Too much extrapolation would have hindered it. Here is the situation. Get on with it. Smart, and effective.
+
+If I have any criticism, it’s that the ending, while evocative and emotional, is just the slightest bit too sudden. If you had a way to fade to white or something before throwing the words up that would be great, although it is a nice emotional punch to have it end on such a seemingly innocuous statement coupled with a very difficult QTE, showing us how the small statements are causing the most impact.
+
+Great job, and thanks for sharing."
 ***
 
 Jack:
@@ -57,6 +67,7 @@ The process of creating this game was both educational and arduous, as it is the
 
 For my public debut, I sent my game to a few online friends that I knew for years, as well as a personal friend from elementary school. Generally speaking, the game was well received, and there seemed to be no confusion in terms of how the game was to be played, and what it represented. However, all of the friends I tested with were fairly “gaming literate,” so to speak, so they intuitively understood the concept of holding the Shift key to run, and WASD to move. In particular, my testers seemed to enjoy the spectator models, as well as the fact that their numbers increase later in your training, as does the volume of their cheering. This feedback made me incredibly happy, because it was probably the singular thing I spent the most time working on. My elementary friend also mentioned that the head bobbing changing speed relative to your movement speed did a lot to help convey a sense of tactility and movement. As I already mentioned previously, some of my testers mentioned that a transitional scene between days would make scene changes less jarring, and one commented that it would be nice for the fatigue mechanic to be more readily apparent prior to being fatigued for the first time.
 
+***
 
 # WEEK 06 homework, due Oct 18
 

@@ -66,7 +66,7 @@ During the first week, I was mostly stuck on figuring out a solid idea. I didn�
 
 *	How public debut went
 
-I asked my girlfriend (who is not in the Game Center) to playtest it, and while she thought it was a ‘cute’ game, her criticism was that the mouse sensitivity was too low. I also sent the game to a few of my friends outside of NYU, and they found it to be simple and charming, but I found that most of them did not realize that there were actually 3 endings as opposed to 2. I suppose the ‘neutral’ ending is rather ambiguous, and most people will learn to simply exclude the watermelon ingredient, leading into the ‘good’ ending. When I visit my parents, I will show this game to them, but since they are not very fluent in English or technology, I wanted to be there to help them with controls so it does not feel frustrating. 
+I asked my girlfriend (who is not in the Game Center) to playtest it, and while she thought it was a ‘cute’ game, her criticism was that the mouse sensitivity is too low. I also sent the game to a few of my friends outside of NYU, and they found it to be simple and charming, but I found that most of them did not realize that there were actually 3 endings as opposed to 2. I suppose the ‘neutral’ ending is rather ambiguous, and most people will learn to simply exclude the watermelon ingredient, leading into the ‘good’ ending. When I visit my parents, I will show this game to them, but since they are not very fluent in English or technology, I wanted to be there to help them with controls so it does not feel frustrating. 
 
 ***
 

@@ -176,6 +176,21 @@ Braden:
 * https://github.com/bradengammon/bobst-library
 
 ***
+
+Michael:
+game: https://devllapi.itch.io/donut-push-me
+github:https://github.com/devllapi/autobiography
+My game is about a summer job that I had working at a local Dunkin Donuts. Working in food service was an interesting experience to say the least and my game is meant to capture a small component of the time spent working there. The player controls a caricature of myself trying to navigate behind the counter of a busy coffee shop. The player slips and slides across the recently mopped floors as other employees race back and forth trying to get their own orders done. The player must grab six of the correct donuts that are being requested by an anonymous customer and bring them to the counter unharmed. 
+
+
+The development of my game was mostly based around fine-tuning my central mechanic and delivering on the actual sensations that I felt during my time working at the Dunkin Donuts. The main mechanic of my game involved the code recognizing what donut a player grabbed and if it matched the request of the customer. Initially I used a script that analyzed the contents of a string, but later came to understand that this would be near impossible to work with if either more donuts were added or there were any other issues in the commands. Instead, I based both the commands and the donut being grabbed on numbers in an array. Each command and each donut had its own corresponding number, so the score would likewise only increase if the numbers matched. After spending some time ensuring that the mechanic functioned properly, I looked into how to make the environment of the game feel tense, claustrophobic, fast-paced, and almost cartoonishly chaotic. The slippery floor textures worked perfectly in mirroring a sense of loss of control as well as genuinely imitating the number of times I would find myself careening towards a wall because the floors were just mopped. Adding in stationary and mobile obstacles as well as bringing the walls closer together contributed to making the working environment more hazardous and claustrophobic. I tried to make the employee movements look very mechanical to draw attention to the over-blown absurdity of the entire scenario. Finally ,I looked towards audio cues to reinforce some key concepts. Sounds of shattering glass when you hit someone, for example, are intended to make you almost wince whenever you collide with an employee to encourage you to not let it happen again. Being able to inject moments of comical ridiculousness into my game was definitely my favorite part of the process as I worked. 
+
+
+I shared my game by posting it publicly to my friends on Facebook as well as privately sending the game to other people I do not have added on there. In the Facebook post I requested people to message me any feedback that they might have about the game. I made it a point to get feedback from two of my coworkers/friends of mine that were witnesses to the events being depicted in my game. One of them stated that they liked the various audio cues in the game, as they did a good job of letting you know when you made a mistake despite nothing in the game physically changing. He also liked the background audio of people constantly yelling as he said it reminded him of some of his worst shifts. My other coworker said that he found the game hilarious and requested to “photoshop our faces onto the employees” to make the game even more personal. Additional public feedback included a commonly brought up issue that they could not tell if an object was being picked up or not. Although there was a textual cue illustrating when an object was grabbed, many people were looking for audiovisual feedback to represent this. I had several people message me stating that they could not pick up a donut for this very reason. Despite this, people seemed to enjoy the comical/stylistic elements of my game and the overall atmosphere it provided. 
+ 
+
+
+
 # WEEK 06 homework, due Oct 18
 
 ## october 13 (thursday) is a workshop day

@@ -144,6 +144,26 @@ My next step was building an obstacle course consisting mainly of a balance beam
 
 For my public showcase I posted the game on my Facebook wall, alongside showing to a few people in person.  The response I got was overall very positive; if there’s a place that I noticed the game seemed to fall short, it was the difficulty.  While I was working on the game, I became very accustomed to playing through it for playtesting purposes; by the end, I had very little difficulty getting through it because of all the practice I’d had.  I guess I forgot that someone who hadn’t had to play the game dozens of times would have a much tougher time with it, because I was surprised to see how universally difficult people found it.  I had never intended for the game to be easy per se, but I think I could’ve calibrated the challenge better in the end.  The obvious solution to this would be to have others playtest it more frequently throughout the process; had I realized how much trouble people had, I could’ve toned the difficulty down somewhat.
 
+***
+
+Aleksei
+
+ * Github: https://github.com/Pendrill/PersonalStory_M
+ * Itch: https://pendrill.itch.io/i-do-not-want-to-work
+
+My Game is about my experience when working on big projects. These projects are usually computer science related, so I decided that would be the work that needed to be done in the game. In my personal experience, I sometimes have a hard time focusing on my work. I tend to doze off and start doing some random things around the house. So, that’s what I wanted my game to be about. You as the player must finish your work and the deadline is approaching. However, you don’t want to work. So, you decide to walk around your apartment inspecting and interacting with the various objects you can find. In the end, if you continue to procrastinate, you miss the deadline for your assignment and fail. On the other hand, if you force yourself to continuously interact with your computer, you will convince yourself to start working again and finish in time.
+
+I am not going to lie; this game was tough to make. And I think that it is not necessarily due to the concepts/mechanics themselves being complicated but rather that, in the spirit of the game, I did not manage my time very well.
+The first thing I started working on was getting the first-person camera to work properly. This includes the character’s movement. This was a little tricky but I managed to figure it out. Having the camera stop at certain angles so that the player couldn’t turn their heads 360 degrees was most challenging part of this first hurdle.
+I knew that dialogue was going to be a pretty significant part of my game, so next I focused on implementing that system. For that I decided to go through the internet and look at a couple tutorials on YouTube. The initial implementation was straight forward because of that. However, I then started running into problems were the player would not be able to detect the objects. The player had a second collider box attached to it to serve as a cone of vision. I later found out that when using a character controller (which is what I was doing) only one collider can be used for the player. Thus, this made the cone of vision useless in this current iteration. I proceeded to write a new player movement script that would apply force to a rigid body to enable movement. This seemed to have solved the problem.
+Now that the player could interact with the object, I wanted the player to be able to interact with the object in multiple different ways. The player would have different actions they could perform, thus creating new dialogue based on the object. So, I wrote a new script to keep track of what action is currently being performed and then modified the dialogue scripts to consider the possibility for different types of interactions.
+Once I had that working properly, I was 90% done in terms of programming. I then moved my efforts to making assets for the game. This is where I feel like I lost the most of my time. While creating, assets was not hard per se, it was very time consuming, and at times didn’t enjoy doing it. Finally, I got all the assets done late. From there, I made sure all the collisions and dialogues for each object were triggering correctly. 
+I finally added the final touches, which included mostly color. I unfortunately didn’t have time for sound.
+Once that was done, I implemented the win and lose screens.
+In the end, I realized there were no end and win states. So, I wrote a new code that would keep track of how many objects the player interacted with. If they interacted with too many then they would lose. However, if they focused on their computer and trying to get back to work then they would win.
+Once that was implemented, I built the game and uploaded it to Itch.io.
+
+***
 
 ***
 # WEEK 06 homework, due Oct 18

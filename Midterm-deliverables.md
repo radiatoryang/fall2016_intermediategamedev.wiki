@@ -193,3 +193,18 @@ https://github.com/CuteandScary13/IntGameDevMidterm.git
 
 
 <p>3) My public debut was an interesting sense of anxiety. While having my friends play my game, there was silent anticipation on my end, waiting for a response. It was incredibly different for me, because normally when I show my work it’s a performance, where there was immediate response.</p>
+
+***
+
+Mike
+
+GitHub: https://github.com/michaelfegreus/intermediatedevelopment_midterm_terrarium
+Itch: https://michaelfegreus.itch.io/terrarium-building?secret=6cSFSXJIRgJ3bf9BEPKukwOXk
+
+
+	Terrarium Tableau is a brief game about the trial and error process of nurturing plants. The game sees the player following a printed sheet of vague instructions to assemble a terrarium that will grow and sustain if the player manages to set it up right. The player can use a pair of planting tweezers to interact a seed, watering can, bag of soil, and the terrarium cork. The player must place the seed inside the terrarium with enough space from the edges for it to grow. Then the player must plant the seed by pouring dirt from the soil bag into the jar - the player must be careful not to cover the entire plant, however. Next, the player waters the plant with the watering can for about five seconds (anything between 4 - 7 seconds will do, however). Finally, the player closes the jar and watches to see if their creation survives.
+
+	With Terrarium Tableau, I wanted to share my love for growing plants. Though doing a full scale garden would be too much to take on for the scope of the project, a terrarium is the perfect bite-sized context for a short form game. I wanted the game to reflect the patience and focus involved in growing a terrarium. Overtime, however, I found that being too vague with instruction and too strict with numbers and trigger boxes was more frustration than it was worth. In the end, I settled on giving the player a set of instructions to follow and more generous gameplay systems. I wish that I could have struct a balance better, but perhaps the game is enjoyable all the same so long as it invokes the feelings of nurturing plants. In this instance, the challenge may be less necessary to pursue than in others.
+
+	Playtesting was a generally positive experience that had a noticable positive effect on the game. When I shared the game with friends and classmates, many remarked how on how "cute" the scenario was, mentioning the bright colors, the small scale, and just having enough content without implementing too much. A regular piece of feedback I received that I wish I could have followed up on was the matter of pushing the audio and visual elements further. My playtesters thought the game would have benefitted from more tactility and feedback from the game when interacting with objects. I could have included sound design (metal clinks when picking up the watering can, squeezing when fastening on the cork, etc.), and other polishing elements like the soil turning darker when pouring water on the dirt. Additionally, they asked to see more of a "rewarding" ending - maybe a sound effect or a flower. Had I budgeted my development time better and not worked on more superficial elements, I could have perhaps got to this sooner.
+	When I playtested my game with my parents, they were shockingly able to understand it and play it moderately well. On all fronts, I can consider this a significant success - considering the fact that the last game my parents played was Backgammon several years ago.

@@ -162,6 +162,7 @@ I finally added the final touches, which included mostly color. I unfortunately 
 Once that was done, I implemented the win and lose screens.
 In the end, I realized there were no end and win states. So, I wrote a new code that would keep track of how many objects the player interacted with. If they interacted with too many then they would lose. However, if they focused on their computer and trying to get back to work then they would win.
 Once that was implemented, I built the game and uploaded it to Itch.io.
+
 Ultimately the game received a mixed response. While most people enjoyed the visual aesthetic and the design of the space, they were frustrated by the fact that the goal (or lack thereof) was not conveyed well to them. At first it felt like they were missing something and thus couldn’t enjoy the game fully. They ended up wandering around the space, not interacting with anything, but rather waiting for something to happen. I had to intervene to explain what exactly was going on, and what was expected of them as players. The fact that I had to do that affected my perception of my own game.
 After that, the play testers enjoyed finding all the different objects that could be interacted with and seeing the different responses that could be obtained.
 They were disappointed that there was no music to accompany the game, or sound effects. One person mentioned that a typing sound would have been a nice addition as to when the text is being displayed on the screen. I agree.

@@ -175,6 +175,18 @@ Braden:
 * https://bgammon.itch.io/midterm
 * https://github.com/bradengammon/bobst-library
 
+(1) description of your game
+
+This is a game about social anxiety. You are in a room full of strange people, and you must walk all over the room weaving in between these people to find what you are looking for. Audio and visual overload are both important to the experience. If you bump into too many people, the game can become seriously annoying to keep playing, and you may just want to restart.
+
+(2) development story / log / process
+
+I wanted to start with a simple one room experience, and fill that room with strange simple AI characters. From there, I wanted to create layers of events and parameters that could change to make the experience become more intense over time. I had two main ideas: when you start to bump into a lot of people, text starts to dominate the screen space, and sounds start to play more and more frequently. I then also implemented the addition of colors to the space as you go around and collect objectives, which makes the space more difficult to see properly in and navigate around. Ultimately, I feel that I created enough of these layers to make the experience feel full, but I did not the balance among these layers that I was looking for to achieve the right game feel. If I continue working on this game, I would spend a lot of time tweaking these values to try and find what works very well.
+
+(3) how your public debut playtest went
+
+My playtester immediately understood that bumping into the people was causing negative feedback. They explored the different colored boxes in the corners, and noticed how they were adding colors to the room's lighting, but found it very difficult to locate the last 2 boxes because of how the lighting changed. They provided feedback about both the audio and visuals. They said the game looked good and that they enjoyed the multicolor lighting, but suggested tweaking the pitch, volume and duration of the sound effects to make the audio experience stronger. They enjoyed being in the stage of the game where sounds were being continuously triggered because they had upset a lot of people in the room. They did not understand at first that if you continued to annoy a person, that person would be annoyed from farther away. They did draw the false conclusion that the people were also increasing in size as the environment got more busy, but I think it is interesting because it might show that they were experiencing some sensory overload as intended. They ultimately were unsatisfied that they could not leave the room.
+
 ***
 
 Michael:

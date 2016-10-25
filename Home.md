@@ -54,6 +54,20 @@ Jack:
 
 Writeup:
 
+1.	Description
+
+Keep your parents at bay (and away from your apartment) by proving to them that you know how to cook! Move around with WASD, and interact with your ingredients with [SPACE]. Adding the right combination serves a delicious meal that reassures them of your maturity, but one wrong move and they might stick around for longer than you hoped for. A cute and simple game about growing up, learning to do new things, and keeping parental figures satisfied. 
+
+
+2.	Development Story/Log/Process
+
+During the first week, I was mostly stuck on figuring out a solid idea. I didn’t want to do something that was unnecessarily complicated, but I also didn’t want to commit to something simple and uninspired. In these few months since moving into an apartment, I’ve had to spend countless hours buying, preparing then cooking food. It’s certainly a huge step from living with my parents, and an experience that I find both tiring and fascinating. During the first week, I was mostly prototyping the basic movement and controls of a first person game, things like walking and using a mouse to rotate the camera. I blocked in the basic “map”, which really is just a simple rectangular shape that represents a kitchen. In the following weeks, I worked on implementing the core mechanic, which in this case, is picking up / dropping materials and creating a final result based on the player’s selections. Instead of manipulating one concrete version of the game object, I chose to hide many ‘ghosts’, invisible objects that are parented to the camera, tables, etc. This way, I only need to hide/unhide the corresponding objects when I pick up / drop materials. After I was finished with most of the code, I began working in Maya to model out and paint all of the 3d objects. Replacing all the templates with the final Maya version turned out to be slightly annoying, as I had 3 version of each objects scattered around the map, but it wasn’t too difficult. The final step was to build the game and optimize it for webGL. Everything went rather smoothly until I realized that when I uploaded the game to itch.io, the cursor would not register when it went past the game window. This felt like a huge problem, especially when a huge part of my game was to look around and find all the proper ingredients. I finally found a fix by locking and hiding the mouse cursor, so that it does not move past the window when you are playing the game. Overall, this proved to be a very interesting experience, as I had never really worked with 3D, so having to make and paint different objects helped me better understand the capabilities of both Maya and Unity. 
+
+
+3.	How public debut went
+
+I asked my girlfriend (who is not in the Game Center) to playtest it, and while she thought it was a ‘cute’ game, her criticism was that the mouse sensitivity was too low. I also sent the game to a few of my friends outside of NYU, and they found it to be simple and charming, but I found that most of them did not realize that there were actually 3 endings as opposed to 2. I suppose the ‘neutral’ ending is rather ambiguous, and most people will learn to simply exclude the watermelon ingredient, leading into the ‘good’ ending. When I visit my parents, I will show this game to them, but since they are not very fluent in English or technology, I wanted to be there to help them with controls so it does not feel frustrating. 
+
 ***
 
 Kenrick:

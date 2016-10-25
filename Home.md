@@ -162,6 +162,11 @@ I finally added the final touches, which included mostly color. I unfortunately 
 Once that was done, I implemented the win and lose screens.
 In the end, I realized there were no end and win states. So, I wrote a new code that would keep track of how many objects the player interacted with. If they interacted with too many then they would lose. However, if they focused on their computer and trying to get back to work then they would win.
 Once that was implemented, I built the game and uploaded it to Itch.io.
+Ultimately the game received a mixed response. While most people enjoyed the visual aesthetic and the design of the space, they were frustrated by the fact that the goal (or lack thereof) was not conveyed well to them. At first it felt like they were missing something and thus couldn’t enjoy the game fully. They ended up wandering around the space, not interacting with anything, but rather waiting for something to happen. I had to intervene to explain what exactly was going on, and what was expected of them as players. The fact that I had to do that affected my perception of my own game.
+After that, the play testers enjoyed finding all the different objects that could be interacted with and seeing the different responses that could be obtained.
+They were disappointed that there was no music to accompany the game, or sound effects. One person mentioned that a typing sound would have been a nice addition as to when the text is being displayed on the screen. I agree.
+In the end, not enough information was given to the player to enable them to experience the game on their own. In the beginning, I had to guide them and explain that you were in fact just simply walking around your apartment looking at things. Furthermore, it was strange that you would get a game over for doing what the game told you to do/ what the game is about. Figuring out how to win was unintuitive and not fun. It seems while the mechanics might not have been successful, most enjoyed the design of the objects and the writing (even if there were some spelling mistakes).
+
 
 ***
 

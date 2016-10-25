@@ -134,8 +134,8 @@ For my public debut, I learned that asking for feedback from your family is a te
 
 ***
 Evan:
-https://github.com/evanschm1dt/Autobiography
-https://evanschm1dt.itch.io/autobiography
+* https://github.com/evanschm1dt/Autobiography
+* https://evanschm1dt.itch.io/autobiography
 
 My game “Buzz” is based on the fact that when I was younger, I was deathly afraid of bees.  In the game, the player must use simple WASD controls to navigate both a maze and an obstacle course in order to escape an oncoming swarm of bees.  While this is obviously not directly based on an experience I’ve had, my goal was to create the same panic and urgency in players that 8-year-old Evan felt when confronted with bees.  My greatest asset in doing so was in the game’s sound design, which in my opinion was the most crucial part of the whole thing.
 

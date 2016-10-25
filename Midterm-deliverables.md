@@ -209,6 +209,7 @@ Playtesting was a generally positive experience that had a noticable positive ef
 When I playtested my game with my parents, they were shockingly able to understand it and play it moderately well. On all fronts, I can consider this a significant success - considering the fact that the last game my parents played was Backgammon several years ago.
 
 ***
+Anan
 
 Github: https://github.com/anondotm/Midterm
 Itch: https://anonm.itch.io/conversation-piece-anan-mcharris-midterm?secret=Jnd8PDebXFGXPiBxMVbfyt5qIU

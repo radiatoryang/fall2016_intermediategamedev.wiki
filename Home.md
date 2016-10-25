@@ -165,6 +165,10 @@ Once that was implemented, I built the game and uploaded it to Itch.io.
 
 ***
 
+Braden:
+* https://bgammon.itch.io/midterm
+* https://github.com/bradengammon/bobst-library
+
 ***
 # WEEK 06 homework, due Oct 18
 

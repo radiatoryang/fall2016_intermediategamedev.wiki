@@ -86,6 +86,21 @@ My public debut consisted of me sharing my game with a Discord group of some fri
 
 ***
 
+Charles:
+Github Repo: https://github.com/SpeedBoostTorchic/Midterm
+Itch.io: https://speedboosttorchic.itch.io/midterm-prototype
+
+Writeup:
+	My game, “I heard you were in a fight,” is a first-person brawler. In it, the player is confined in a small area full of respawning enemies. Defeating an enemy causes them to drop a knife power-up which increases the damage the player deals to them – but the knife is lost if the player is ever struck. While based loosely on a real-life street fight I was in, the biographical part of the game centers around my subsequent retelling of the fight, hence why there are so many combatants and the player is invincible. The game ends after the player defeats fifteen foes.
+Because the assignment was to create an “autobiographical” game, my immediate first idea was to base the game off of the aforementioned street fight. Originally, I wanted it to be as true to life as possible, until I realized that a game based around the player getting beaten up by only three enemies wouldn’t have been much fun. So I reconceived the game to be based instead on my retellings of the event as a younger, more braggadocious child. The basic elements were easy to get together, especially since we already learned how to create a first-person perspective using a player controller in class. I was able to whip up a first prototype without too much difficulty, though it did eventually take me much longer to get the enemy to face the player and attack on its own.
+
+	However, there were a lot of ideas behind this project that were perhaps a little too ambitious. I had intended to record voice clips of me speaking that triggered in response to certain player actions (defeating a foe, picking up a knife, being struck, etc.) as well as narrative moments of me retelling the story, but I simply didn’t have the time nor the recording equipment. Additionally, I was unable to figure out how to animate the enemy models, which I wanted to appear to throw punches at the player. Finally, while I wanted the arena itself to be filled with decorations and ramps, I found that without pathfinding code, enemies would often get caught on them, so in the end I had to remove it all and leave the fighting space flat. 
+
+	Still, while I could not do all that I wanted, I saved a lot of time by re-using some old menu code from a previous project, which allowed me to add a number of extra touches that I am proud of. I was able to create multiple particle effects according to the pixel aesthetic I wanted to garner for the game. I made a number of “game feel” related additions – screen shake/color change on being struck, particle instantiation upon striking, screen-fader transitions, etc. – that I’m proud of and that I feel make the experience feel smoother. In particular, I played around quite a bit with the “head bob” the player sees during movement to make sure that it felt as natural as possible while still being exaggerated enough to recognize. Overall, I’m satisfied, if not entirely proud, of how it turned out.
+
+	I showcased my (nearly complete) game at a Sci-Fi and Fantasy club meeting on Thursday, October 20th, and it was fairly well received overall. Many of my peers were impressed by the screen-shake and transition effects, and felt that the controls felt responsive and natural. However, at the same time many felt that the gameplay felt monotonous, there was little indication when they picked up a knife power-up, and circle-strafing made it too easy to overcome the game’s enemies. With so little time left on the clock, I was not able to address that final concern, but in response to the feedback I received, I did lower the enemy count necessary for victory (to make the game shorter to avoid that sense of monotony) and I added both a visual and sound cue when the player acquires a knife.
+
+***
 # WEEK 06 homework, due Oct 18
 
 ## october 13 (thursday) is a workshop day

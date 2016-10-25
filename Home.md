@@ -24,11 +24,9 @@ HOMEWORK GOES BELOW HERE
 - "public release": share to social media, send it to friends / family, maybe even make Frank Lantz play it
 - 3 paragraph writeup: (1) description of your game, (2) development story / log / process, (3) how your public debut playtest went
 
+## turn in midterm here: https://github.com/radiatoryang/fall2016_intermediategamedev/wiki/Midterm-deliverables
+
 ***
-
- 
-
-
 
 # WEEK 06 homework, due Oct 18
 

@@ -100,6 +100,14 @@ Still, while I could not do all that I wanted, I saved a lot of time by re-using
 
 I showcased my (nearly complete) game at a Sci-Fi and Fantasy club meeting on Thursday, October 20th, and it was fairly well received overall. Many of my peers were impressed by the screen-shake and transition effects, and felt that the controls felt responsive and natural. However, at the same time many felt that the gameplay felt monotonous, there was little indication when they picked up a knife power-up, and circle-strafing made it too easy to overcome the game’s enemies. With so little time left on the clock, I was not able to address that final concern, but in response to the feedback I received, I did lower the enemy count necessary for victory (to make the game shorter to avoid that sense of monotony) and I added both a visual and sound cue when the player acquires a knife.
 
+
+
+*** 
+Justin Ha 
+
+WebGL: https://sensitivegameboy.itch.io/sleep-simulator-
+Github: https://github.com/JustinHa22/Midterm-Project
+
 ***
 # WEEK 06 homework, due Oct 18
 

@@ -71,7 +71,10 @@ For my public debut, I sent my game to a few online friends that I knew for year
 ***
 June  
 WebGL: https://idesofjune.itch.io/on-thin-ice  
+  
 Github: https://github.com/IdesOfJune/midterm  
+
+
 Writeup: My game is based on my first experience ice skating, with a couple of changes and exaggerations to make the memory more suitable to transition into a playable and fun game. After a quick introduction ‘cut-scene’ contextualizing the scene, the player gains control of the character. You press W to move the character forward in the ice skating rink, and use A and D to rotate the character in place. Upon going forward, the player loses all control of the character until you bump into a wall, cone, or another skater, whereupon you can use A and D to rotate yourself once more. This is based off of inexperienced ice skaters who do not have much control over their movement on ice, limiting them to pushing themselves off other objects to go the direction they want. The player has 60 seconds in the ice skating rink at a time.There is a counter that explains how many non-wall objects you have bumped into, and you must try to bump into as many things as possible. 
 
 

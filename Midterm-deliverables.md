@@ -212,6 +212,7 @@ When I playtested my game with my parents, they were shockingly able to understa
 Anan (Max) McHarris
 
 Github: https://github.com/anondotm/Midterm
+
 Itch: https://anonm.itch.io/conversation-piece-anan-mcharris-midterm?secret=Jnd8PDebXFGXPiBxMVbfyt5qIU
 
 My game is about an individual staying in a relative’s house who must interact with his relatively unknown cousin. The individual looks around the house, stalling the encounter out of fear of awkwardness, looking for possible “conversation pieces” to bring up during the interaction. Players control the character using Resident Evil tank-style controls from the perspective of fixed cameras, navigating around three rooms in the house looking for three objects/subjects which would best sustain a conversation. Once the player has decided upon three objects, they may leave this section of the house, they are then “graded” on their conversation (“it was awkward,” “it was okay,” “it was pretty good”) based on the average “conversation value” of the selected objects/subjects.

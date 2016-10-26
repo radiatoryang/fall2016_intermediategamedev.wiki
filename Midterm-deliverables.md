@@ -8,6 +8,16 @@
 add deliverable below here
 ***
 
+Spencer:
+*https://rpgbuzzword.itch.io/onelastride?secret=xkpCH3oT1wmWNtLU9XJ3rHcyM
+*https://github.com/dispencer152/GameDevMidterm.git
+
+My game, titled One Last Ride, is a recreation of a drive I took to one of the last gathering of my high school friends before going off to college. The player controls a car as they drive through a track I've built for them, during which they can read dialogue (my thoughts) as they're displayed on screen, and turn on the radio to listen to pop hits from 2013 before it changes automatically to The Only Ones Who Know by the Arctic Monkeys. The game ends when the player reaches the end of the track, after which they are shown a final screen that says "thank you for playing".
+
+The development of this game was underscoped and grandiose in the beginning, resulting in a hurried and perhaps botched conclusion, as I'm sure you can tell. While the drive is realized exactly how I planned it, I wanted to also include a second scene where I'm at said party, weaving through crowds of faceless people before ending up swimming in the lake and looking at fireworks. As for the actual development that I did complete, I was able to model the car, radio, road segments, and trees in Maya, making good use of the 3d paint tool. I was especially proud of how well I got the radio to look, as well as the functionality (turning on the light, making it play a particular song after time has elapsed). I was also proud of how the timing of the radio with the dialogue works, provided the game runs smoothly on itch.io. Scripting and physics were perhaps the most troublesome components of this work, since the car has very precarious physics and has been known to randomly rotate due to the nature of the road and all the colliders.
+
+My public release is still ongoing, but the few people I did share it with (some whom I'm hurrying to meet in the game), were quick to point out the little flaws in the car controls and sometimes not being able to play the music at the right time. However, they praised my ability to convey my mindset at this moment in time, and felt that the atmosphere I constructed was effective.
+
 Rahul:
 * https://rahuljoshi.itch.io/midterm-final?secret=xMX3VUwMJvVz5uO2XpNw7nuew
 * https://github.com/RahulJoshi1997/Week-4to7-MidTerm

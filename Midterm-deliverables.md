@@ -18,6 +18,8 @@ The development of this game was underscoped and grandiose in the beginning, res
 
 My public release is still ongoing, but the few people I did share it with (some whom I'm hurrying to meet in the game), were quick to point out the little flaws in the car controls and sometimes not being able to play the music at the right time. However, they praised my ability to convey my mindset at this moment in time, and felt that the atmosphere I constructed was effective.
 
+***
+
 Rahul:
 * https://rahuljoshi.itch.io/midterm-final?secret=xMX3VUwMJvVz5uO2XpNw7nuew
 * https://github.com/RahulJoshi1997/Week-4to7-MidTerm

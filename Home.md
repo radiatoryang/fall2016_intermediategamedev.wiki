@@ -18,7 +18,27 @@
 HOMEWORK GOES BELOW HERE
 ***
 
-# midterm deliverable: due Tuesday Oct 25th
+# WEEK 08: intro to proc gen, due Tuesday Nov 1
+
+### complete the proc gen lab: https://github.com/radiatoryang/fall2016_intermediategamedev/wiki/Week-08:-Intro-to-Proc-Gen-Lab,-Vlambeer-style
+
+### journal 08: https://github.com/radiatoryang/fall2016_intermediategamedev/wiki/Journal-08:-The-Nebraska-Problem'
+
+***
+add links to WebGL player / GitHub repo below here
+***
+
+
+
+
+
+
+
+
+***
+***
+
+# WEEK 07: midterm deliverable: due Tuesday Oct 25th
 - WebGL player (publicly accessible)
 - GitHub repo
 - "public release": share to social media, send it to friends / family, maybe even make Frank Lantz play it

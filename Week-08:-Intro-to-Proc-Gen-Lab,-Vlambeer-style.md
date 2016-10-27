@@ -55,7 +55,10 @@ Else:
 - how long should a pathmaker live? etc.
 - how would you tune the probabilities to generate lots of long hallways?
 - tweak all the probabilities that you want... what % chance is there for a pathmaker to make a pathmaker? is that too high or too low?
+
+# STEP 5B) randomize it even more
 - randomize 2 more variables in Pathmaker.cs for each different Pathmaker... you would do this in Start()
+- maybe randomize each pathmaker's lifetime? maybe randomize the probability it will turn right? etc. if there's a number in your code, you can randomize it
 
 # STEP 6) art pass, usability pass
 - move the game camera to a position high in the world, and then point it down, so we can see your world get generated

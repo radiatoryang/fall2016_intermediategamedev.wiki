@@ -52,8 +52,9 @@ Else:
 - code it so that all the Pathmakers can only spawn a grand total of 500 tiles in the entire world; how would you do that? (hint: declare a "public static integer" and have each Pathmaker check it, somewhere in your code)... (hint2: don't forget to reset the public static integer back to 0 in Start... (why is this necessary?) )
 
 # STEP 5) tune it
+- how long should a pathmaker live? etc.
 - tweak all the probabilities that you want... what % chance is there for a pathmaker to make a pathmaker? is that too high or too low?
-- randomize 2 more variables in Pathmaker.cs, probably in "Start()" ?
+- randomize 2 more variables in Pathmaker.cs for each different Pathmaker... you would do this in Start()
 
 # STEP 6) art pass, usability pass
 - move the game camera to a position high in the world, and then point it down, so we can see your world get generated

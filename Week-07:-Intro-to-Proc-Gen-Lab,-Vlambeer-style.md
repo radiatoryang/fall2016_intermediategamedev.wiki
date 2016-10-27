@@ -9,6 +9,8 @@
 ### Make a floor module (5x1x5 flat cube)
 - place pivot in the center of the flat floor cube (hint: use Modify > Center Pivot)
 
+### we will come back to Maya later, but for now, we just want to make a placeholder "template" to prototype with
+
 # STEP 2) make modules into prefabs in Unity
 
 In Unity, instance the floor object into a scene (drag the model from Project > Scene tab) then make it into a prefab by dragging it back into the Project tab. The object names should now appear in blue in the Hierarchy tab. Prefabs are GameObjects that live outside of scenes. More info on Prefabs: http://docs.unity3d.com/Manual/Prefabs.html // short video tutorial: https://unity3d.com/learn/tutorials/modules/beginner/editor/prefabs-concept-usage

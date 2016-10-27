@@ -12,7 +12,8 @@ add responses below here
 ***
 
 Charles:
--Muratori's algorithm was developed with the purpose of planting grass in such a way that it looked full to a player. The Nebraska Problem, as he describes it, is when the grass forms visible cornrow gaps at certain angles, much like looking at a cornfield while driving down a highway in Nebraska.
+
+-Muratori's algorithm was developed with the purpose of planting grass in such a way that it looked full to a player. The "Nebraska Problem," as he describes it, is when the grass forms visible cornrow gaps at certain angles, much like looking at a cornfield while driving down a highway in Nebraska.
 
 -Given Moratori's obsession with the optimization of points, he very well might be a Tools or Engine programmer. However, his concern with the appearance of the grass from a player's perspective is actually more akin to an Environment artists's role.
 

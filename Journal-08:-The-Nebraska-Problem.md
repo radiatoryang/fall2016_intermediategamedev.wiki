@@ -35,3 +35,17 @@ He would display the grass as concentric rings. However, every three rings, he w
 The fact that he managed to find a better solution as to how to present grass in the world of The Witness indicates to me that he did not waste his time. It’s hard to say whether he spent too much time or not. What is important is that he found a better solution when he knew a better one existed. (It would also depend how close the project is to its release date, and whether there is enough there to insinuate that there is a better solution out there).
 
 ***
+
+Braden:
+
+- Why does Muratori call it "The Nebraska Problem"?
+He was driving through Nebraska and noticed a feature of the distribution of corn plants in corn fields.
+
+- What do you think Muratori's AAA job title would be? (see week 1 reading, "The Door Problem")
+Environment Artist.
+
+- In the end, what implementation does Muratori use, and why?
+Muratori chose to use a staggered concentric intersection. He was satisfied with the visual results he could achieve with a sufficiently low number of points.
+
+- In your opinion, did Muratori spend too much time on this problem, or the right amount of time? Why?
+I have no real judgement to make here. Muratori spent time on this problem until he was satisfied with his solution. If personal satisfaction is important, then he spent the required, or "right", amount of time.

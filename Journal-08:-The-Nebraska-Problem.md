@@ -38,14 +38,10 @@ The fact that he managed to find a better solution as to how to present grass in
 
 Braden:
 
-- Why does Muratori call it "The Nebraska Problem"?
-He was driving through Nebraska and noticed a feature of the distribution of corn plants in corn fields.
+- He was driving through Nebraska and noticed a feature of the distribution of corn plants in corn fields.
 
-- What do you think Muratori's AAA job title would be? (see week 1 reading, "The Door Problem")
-Environment Artist.
+- Environment Artist.
 
-- In the end, what implementation does Muratori use, and why?
-Muratori chose to use a staggered concentric intersection. He was satisfied with the visual results he could achieve with a sufficiently low number of points.
+- Muratori chose to use a staggered concentric intersection. He was satisfied with the visual results he could achieve with a sufficiently low number of points.
 
-- In your opinion, did Muratori spend too much time on this problem, or the right amount of time? Why?
-I have no real judgement to make here. Muratori spent time on this problem until he was satisfied with his solution. If personal satisfaction is important, then he spent the required, or "right", amount of time.
+- I have no real judgement to make here. Muratori spent time on this problem until he was satisfied with his solution. If personal satisfaction is important, then he spent the required, or "right", amount of time.

@@ -10,3 +10,14 @@
 ***
 add responses below here
 ***
+
+Charles:
+-Muratori's algorithm was developed with the purpose of planting grass in such a way that it looked full to a player. The Nebraska Problem, as he describes it, is when the grass forms visible cornrow gaps at certain angles, much like looking at a cornfield while driving down a highway in Nebraska.
+
+-Given Moratori's obsession with the optimization of points, he very well might be a Tools or Engine programmer. However, his concern with the appearance of the grass from a player's perspective is actually more akin to an Environment artists's role.
+
+-Moratori decides to abandon random generation entirely and goes with algorithmic procedural generation. Random Generation on a sufficiently large scale will pretty much always produce at least a few problem areas: if you want to guarantee best possible optimization, you need manual control.
+
+-I do feel Moratori spent the right amount of time on this problem. Like he said, he may not use it for the Witness, but knowing what he knows now about optimization will speed later development projects, and most importantly, the knowledge he shared with us will give us greater development insight as well.
+
+***

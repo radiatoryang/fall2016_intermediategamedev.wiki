@@ -53,6 +53,7 @@ Else:
 
 # STEP 5) tune it
 - how long should a pathmaker live? etc.
+- how would you tune the probabilities to generate lots of long hallways?
 - tweak all the probabilities that you want... what % chance is there for a pathmaker to make a pathmaker? is that too high or too low?
 - randomize 2 more variables in Pathmaker.cs for each different Pathmaker... you would do this in Start()
 

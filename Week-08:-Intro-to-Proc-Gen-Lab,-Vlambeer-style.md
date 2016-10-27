@@ -49,7 +49,7 @@ Else:
 
 # STEP 4) implement it, test it, stabilize it
 - put pathmaker.cs on a sphere, configure all the prefabs in the Inspector, and test it to make sure it works
-- code it so that all the Pathmakers can only spawn a grand total of 500 tiles in the entire world; how would you do that? (hint: declare a "public static integer" and have each Pathmaker check it, somewhere in your code)... (hint2: don't forget to reset the public static integer back to 0 in Start... (why is this necessary?) )
+- code it so that all the Pathmakers can only spawn a grand total of 500 tiles in the entire world; how would you do that? (hint: declare a "public static integer" and have each Pathmaker check it, somewhere in your code)...
 
 # STEP 5) tune it
 - how long should a pathmaker live? etc.

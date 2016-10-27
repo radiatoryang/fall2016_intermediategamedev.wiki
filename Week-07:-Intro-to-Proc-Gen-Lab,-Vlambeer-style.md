@@ -13,7 +13,11 @@
 
 # STEP 2) make modules into prefabs in Unity
 
-In Unity, instance the floor object into a scene (drag the model from Project > Scene tab) then make it into a prefab by dragging it back into the Project tab. The object names should now appear in blue in the Hierarchy tab. Prefabs are GameObjects that live outside of scenes. More info on Prefabs: http://docs.unity3d.com/Manual/Prefabs.html // short video tutorial: https://unity3d.com/learn/tutorials/modules/beginner/editor/prefabs-concept-usage
+In Unity, instance the floor object into a scene (drag the model from Project > Scene tab) then make it into a prefab by dragging it back into the Project tab. 
+
+The object names should now appear in blue in the Hierarchy tab. 
+
+Remember: Prefabs are GameObjects that live outside of scenes. More info on Prefabs: http://docs.unity3d.com/Manual/Prefabs.html // short video tutorial: https://unity3d.com/learn/tutorials/modules/beginner/editor/prefabs-concept-usage
 
 # STEP 3) make a new script called "Pathmaker.cs", and translate this pseudocode into C# code:
 

@@ -45,3 +45,14 @@ Braden:
 - Muratori chose to use a staggered concentric intersection. He was satisfied with the visual results he could achieve with a sufficiently low number of points.
 
 - I have no real judgement to make here. Muratori spent time on this problem until he was satisfied with his solution. If personal satisfaction is important, then he spent the required, or "right", amount of time.
+
+***
+Rahul:
+
+- Because the empty gaps in the grass were reminiscent of Driving down Nebraska and seeing the corn fields and the lines of gaps in them.
+
+- Picking a title for this feels strange since they are doing very technical stuff but it's all about how the game looks. So all this algorithm stuff to cover a ground with grass with few points to save on resources is "Core Engine Programmer" stuff. They don't want to manually place grass so they make the game engine do it. So this is also "Tools Programmer" territory. But they could also be the "Environment Artist" since they are implementing aesthetic elements of the game. So who knows? If I am to arbitrary chose one, I'd say Core Engine Programmer since all this stuff wouldn't need to be done if they weren't worried about the resources taken up by grass rendering.
+
+- He chose a fundamentally different approach that placed points in a structured pattern instead of a random one. What he wanted was an optimal condition where the ground there were as few individual grass points as possible without creating ugly gaps. Going with randomness, hitting this optimal state was just plain unlikely. Thus it was better to go with something deterministic that successfully fulfilled the criteria.
+
+- By spending a lot more time than necessary, he did learn something really cool and unusual. If you are in a huge company breathing down your neck about a deadline, spending time like this probably isn't wise since you may be fired. But if that's not the case then why not? You gotta exercise them brain muscles. Your sustenance is entirely reliant upon it.

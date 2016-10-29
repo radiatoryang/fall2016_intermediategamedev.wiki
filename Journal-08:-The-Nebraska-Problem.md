@@ -56,3 +56,15 @@ Rahul:
 - He chose a fundamentally different approach that placed points in a structured pattern instead of a random one. What he wanted was an optimal condition where the ground there were as few individual grass points as possible without creating ugly gaps. Going with randomness, hitting this optimal state was just plain unlikely. Thus it was better to go with something deterministic that successfully fulfilled the criteria.
 
 - By spending a lot more time than necessary, he did learn something really cool and unusual. If you are in a huge company breathing down your neck about a deadline, spending time like this probably isn't wise since you may be fired. But if that's not the case then why not? You gotta exercise them brain muscles. Your sustenance is entirely reliant upon it.
+
+***
+
+Max:
+
+- "The Nebraska Problem" was named so because the gaps in space between Nebraskan corn rows reminded Muratori of the gaps in space betweeen his grass patterns."
+
+- I think Muratori would be playing the roles of both an environmental artist and a tools programmer.
+
+- In the end, Muratori places grass on the intersection between concentric ring, staggering every third concentric ring. By placing grass along curves, he assures that linear gaps will no longer occur. By staggering curves, he assures that the non-linear gaps between concentric rings are obscured and the audience cannot perceive the curvature pattern as regular.
+
+- I think that Muratori does not spend too long on this particular issue (assuming that development was not in a dire condition at this point). He not only found a good solution for the specific "Nebraska problem," but also gained insight into the limitations of randomness which will no doubt be useful and save him time in the future.

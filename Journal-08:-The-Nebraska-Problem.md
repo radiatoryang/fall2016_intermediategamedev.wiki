@@ -68,3 +68,15 @@ Max:
 - In the end, Muratori places grass on the intersection between concentric ring, staggering every third concentric ring. By placing grass along curves, he assures that linear gaps will no longer occur. By staggering curves, he assures that the non-linear gaps between concentric rings are obscured and the audience cannot perceive the curvature pattern as regular.
 
 - I think that Muratori does not spend too long on this particular issue (assuming that development was not in a dire condition at this point). He not only found a good solution for the specific "Nebraska problem," but also gained insight into the limitations of randomness which will no doubt be useful and save him time in the future.
+
+*** 
+
+June:  
+
+-It is called the Nebraska Problem because from a certain angle, the spaces between the rows of corn that otherwise looked like perfect rows. It reminded him of his blue noise situation, so he decided to dub it "The Nebraska Problem."
+
+-Due to my reading of this article and its subject, I would probably assign him as an Environment Artist.  
+
+-Muratori decides to use staggered concentric intersection packing to generate decent grass coverage while also making the appearance of the grass not too pattern-like, hence the use of a stagger. In this he decided to pursue a less random algorithm to achieve his goal. By making circles he reduces a lot of straight gaps that were present before.  
+
+-While he may have spent a long time on the this specific issue, I think it is a good thing to overachieve on something rather than underachieve. Muratori had to utilize a variety of trials and was very persistent and approached the solution through multiple angles. I think this is a good thought process that he can apply to future problems, and is a beneficial exercise in problem-solving.

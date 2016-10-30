@@ -31,6 +31,10 @@ Rahul:
 * https://rahuljoshi.itch.io/floor-generator?secret=dadn6bQ43QKOu0uNqd101Cayw
 * https://github.com/RahulJoshi1997/Week8-FloorMaker
 
+Kenrick:
+* https://github.com/tsekenrick/procgenlab
+* https://haemofeliac.itch.io/procedural-gen-lab?secret=Z0jaO226LZFWRphvzDCETsc8U
+
 
 
 

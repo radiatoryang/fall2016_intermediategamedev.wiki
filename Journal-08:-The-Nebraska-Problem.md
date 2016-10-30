@@ -80,3 +80,14 @@ June:
 -Muratori decides to use staggered concentric intersection packing to generate decent grass coverage while also making the appearance of the grass not too pattern-like, hence the use of a stagger. In this he decided to pursue a less random algorithm to achieve his goal. By making circles he reduces a lot of straight gaps that were present before.  
 
 -While he may have spent a long time on the this specific issue, I think it is a good thing to overachieve on something rather than underachieve. Muratori had to utilize a variety of trials and was very persistent and approached the solution through multiple angles. I think this is a good thought process that he can apply to future problems, and is a beneficial exercise in problem-solving.
+
+***
+Kenrick:
+
+- Muratori calls the issue of problematic grass density the "Nebraska Problem" because, though the grass appears dense in most viewing angles, certain perspectives allow the player to see lines of exposed area, which is a property reminiscent of the corn fields by the highways of Nebraska.
+
+- His clear involvement with creating environmental assets would classify him as an environmental artist, but the fact that he also studies algorithms for procedurally generating these assets also makes him a tools programmer in part.
+
+- Muratori eventually settles on using staggered concentric intersection packing. This solution consistently gave satisfactory density, and the staggering technique meant that the pattern wouldn't be too obvious. He settled on this fairly ordered algorithm because he realized that randomized algorithms like the blue noise pattern are chaotic and unoptimizable by nature.
+
+- For the sake of the solution's application in the game alone, the problem was probably not worth his time investment. The solution he eventually settled on was not vastly better (in my opinion) than the original method, and probably only marginally cut the processing budget of grass generation. However, the valuable lessons he learned (that chaotic algorithms cannot be optimized), and will apply in his (and our) future work means that the process had great extrinsic value.

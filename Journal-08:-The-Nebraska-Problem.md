@@ -91,3 +91,14 @@ Kenrick:
 - Muratori eventually settles on using staggered concentric intersection packing. This solution consistently gave satisfactory density, and the staggering technique meant that the pattern wouldn't be too obvious. He settled on this fairly ordered algorithm because he realized that randomized algorithms like the blue noise pattern are chaotic and unoptimizable by nature.
 
 - For the sake of the solution's application in the game alone, the problem was probably not worth his time investment. The solution he eventually settled on was not vastly better (in my opinion) than the original method, and probably only marginally cut the processing budget of grass generation. However, the valuable lessons he learned (that chaotic algorithms cannot be optimized), and will apply in his (and our) future work means that the process had great extrinsic value.
+
+***
+Jack:
+
+- Muratori calls it “The Nebraska Problem” because it reminded him of his drive down a highway in Nebraska. The density of the corn based on the perspective reminded him greatly of the properties of his own ‘grass problem’ in The Witness, which led him to understandably name it after his highway experience. 
+
+- Despite the fact that implementing grass may feel like the job of an Environment Artist, Muratori’s obsession with optimizing the perfect way to place grass reminds me more of a Core Engine Programmer or a Tools Programmer. 
+
+- In order to control the unpredictability of using a randomized algorithm, Muratori settled with using staggered concentric intersection packing. By staggering every third ring, the gaps would be less apparent and the grass would not look as clearly patterned. 
+
+- I feel as though it’s hard to say whether or not he spent the ‘right’ amount of time. In this case, I believe that Muratori is tackling a rather prominent, yet often overlooked problem. It’s easy to dismiss grass or soil as unimportant background noise, but the slightest deviation from reality can cause the player’s immersion to be broken. As long as he is able to solve this problem without going past any deadlines, I believe that any amount of time will suffice. 

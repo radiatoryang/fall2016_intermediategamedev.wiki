@@ -36,8 +36,8 @@ Kenrick:
 * https://haemofeliac.itch.io/procedural-gen-lab?secret=Z0jaO226LZFWRphvzDCETsc8U
 
 June:  
-*https://ides0fjune.itch.io/random-level-generator  
-*https://github.com/IdesOfJune/FloorMaker  
+* https://ides0fjune.itch.io/random-level-generator  
+* https://github.com/IdesOfJune/FloorMaker  
 
 
 

@@ -63,6 +63,10 @@ Braden:
 * https://github.com/bradengammon/pathmaker
 * https://bgammon.itch.io/pathmaker
 
+Aleksei: 
+* GitHub: https://github.com/Pendrill/ProcGen_1
+* Itch.io: https://pendrill.itch.io/algen?secret=99acjz3Uhos9it5Vz2HhpN4tFQ
+
 ***
 ***
 

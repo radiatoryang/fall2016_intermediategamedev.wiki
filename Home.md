@@ -67,6 +67,10 @@ Aleksei:
 * GitHub: https://github.com/Pendrill/ProcGen_1
 * Itch.io: https://pendrill.itch.io/algen?secret=99acjz3Uhos9it5Vz2HhpN4tFQ
 
+Mike:
+*https://github.com/michaelfegreus/week08_islandgenerator
+*https://michaelfegreus.itch.io/island-generator?secret=Z0FBoaELIbP2GQ45l6kFB7higo
+
 ***
 ***
 

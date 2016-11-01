@@ -51,7 +51,9 @@ Justin:
 * https://sensitivegameboy.itch.io/procedural-generation-lab- 
 * https://github.com/JustinHa22/Procedural-Generation-Lab-
 
-
+Max:
+* https://anonm.itch.io/strange-map-generator?secret=u3uJlzA6vtVbWlrq4kcAQY8zyGc
+* https://github.com/anondotm/Floor-Generator
 
 ***
 ***

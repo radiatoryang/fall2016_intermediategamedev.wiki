@@ -55,6 +55,10 @@ Max:
 * https://anonm.itch.io/strange-map-generator?secret=u3uJlzA6vtVbWlrq4kcAQY8zyGc
 * https://github.com/anondotm/Floor-Generator
 
+Michael:
+https://devllapi.itch.io/proc
+https://github.com/devllapi/vlambeer
+
 ***
 ***
 

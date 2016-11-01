@@ -43,7 +43,9 @@ Charles:
 * https://speedboosttorchic.itch.io/procgen?secret=Jiu1iww3NAqn1zVyQFlRMisn2Ps
 * https://github.com/SpeedBoostTorchic/ProceduralGeneration
 
-
+Jack:
+* https://syndesu.itch.io/proc-gen-lab?secret=eB0otLQGlMnnMYiUe4LBzETV2c
+* https://github.com/JakofAllSpaydes/ProcGenLab
 
 
 

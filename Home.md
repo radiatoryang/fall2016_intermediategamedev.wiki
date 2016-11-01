@@ -47,7 +47,9 @@ Jack:
 * https://syndesu.itch.io/proc-gen-lab?secret=eB0otLQGlMnnMYiUe4LBzETV2c
 * https://github.com/JakofAllSpaydes/ProcGenLab
 
-
+Justin: 
+* https://sensitivegameboy.itch.io/procedural-generation-lab- 
+* https://github.com/JustinHa22/Procedural-Generation-Lab-
 
 
 

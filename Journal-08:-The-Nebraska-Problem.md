@@ -119,3 +119,14 @@ Muratori mentions that he is questioned whenever he codes anything from simple f
 He procedurally generated the grass as concentric rings and would offset the rings’ radius to fill in the gaps. He stopped trying to do random generation because there would always be a problem and felt procedural generation was the best for his display.
 
 I believe the Nebraska problem was a very necessary question to answer sooner or later, and that overall it was best for him to have solved it when working on The Witness. In the end he found a better solution that will be used for future development projects to come. 
+
+***
+Mike:
+
+The issue he runs into is referred to as "The Nebraska Problem" because of Muratori found a similar visual phenomenon as he drove cross-state in Nebraska. As he gazed at the corn fields of Nebraska from his position in the vehicle, the crops would line up in patterns from certain viewpoints that would show deep gaps between them. This phenomenon mirrors the issue Muratori faced when using the blue noise to place grass and finding substantial visible gaps from certain angles.
+
+Muratori used programming and procedural generation tools to do the job of an Environment Artist.
+
+Initially, Muratori used a blue noise pattern to perform placement of the grass. Ultimately, however, he opts to use an algorithm that places grass around a radius to give a more even distribution of grass, while maintaining a sense of randomness.
+
+In the circumstance Muratori was working, spending the amount of time and care that he did placing grass was very important. Procedural generation is a core component to The Witness and the experience it offers. In giving time to solving The Nebraska Problem, Muratori focuses on polishing the central "theme" of The Witness.

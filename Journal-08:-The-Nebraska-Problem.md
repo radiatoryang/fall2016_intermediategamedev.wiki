@@ -108,3 +108,13 @@ Michael
 -Based on Muratori's concern with the layout of how the game looked based on all angles the player could potentially be at, I would assume that Muratori is an environment artist. I would be equally convinced that he was a core engine programmer because he spends a lot of time analyzing how many points are possible to be rendered in the confines of the game and how to optimize these points. 
 -Muratori's final algorithm was using a set of three concentric staggering circles. Specifically, every third ring of these circles was slightly staggered to make the arrangements look less regular and geometric. The concentric circles allow for the rows of grass to cover up potential breaks in the pattern as well, so it remedies the central issue of the Nebraska Problem of being able to identify clear openings or elements of parallel lines.
 -I think that the amount of effort and time that went into solving the problem was necessary so long as he had learned something from it in the end. Obviously I would be unable to put an exact limit for how much time he should have spent on it, but the thing that mattered most to me was that through his coding troubles he was able to gain something valuable from the experience. Although the placement of grass will largely go unnoticed by the player, the problem solving stemps that Muratori went through were undoubtedly valuable. 
+
+***
+Justin 
+Muratori’s algorithm caused gaps when the player would move across the grass. This image was similar to Muratori when he was driving by a corn field in Nebraska on the highway. 
+
+Muratori mentions that he is questioned whenever he codes anything from simple functions to intricate algorithms. So I would guess he works a lot with Engine Programming. But in the case of the Nebraska problem, he seems as if he worked as the Environment Artist for the witness. 
+
+He procedurally generated the grass as concentric rings and would offset the rings’ radius to fill in the gaps. He stopped trying to do random generation because there would always be a problem and felt procedural generation was the best for his display.
+
+I believe the Nebraska problem was a very necessary question to answer sooner or later, and that overall it was best for him to have solved it when working on The Witness. In the end he found a better solution that will be used for future development projects to come. 

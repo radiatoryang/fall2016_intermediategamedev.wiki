@@ -111,6 +111,7 @@ Michael
 
 ***
 Justin 
+
 Muratori’s algorithm caused gaps when the player would move across the grass. This image was similar to Muratori when he was driving by a corn field in Nebraska on the highway. 
 
 Muratori mentions that he is questioned whenever he codes anything from simple functions to intricate algorithms. So I would guess he works a lot with Engine Programming. But in the case of the Nebraska problem, he seems as if he worked as the Environment Artist for the witness. 

@@ -1,5 +1,4 @@
-## NYU GAME CENTER HELP DESK
-- outside of class, the department staffs an ART DESK and a CODE DESK to help you with projects... see schedule here http://gcinfo.tumblr.com/helpdesks
+## NYU GAME CENTER HELP DESK SCHEDULE: http://gcinfo.tumblr.com/helpdesks
 
 ### RESOURCES:
 - this [Unity Cheat Sheet](http://radiatoryang.github.io/unity-cheat-sheet/) talks about the 3 most common things you'll be doing in Unity C# code

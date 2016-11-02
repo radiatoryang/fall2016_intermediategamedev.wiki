@@ -5,6 +5,12 @@ Make an "AI simulation" tech demo, consisting of a Cat and a Mouse.
 * If the Cat sees the Mouse, it will run toward the Mouse.
 * If the Cat catches the Mouse, destroy the Mouse object.
 
+## examples from past semesters
+- https://livicole.itch.io/ai-simulation
+- https://vocalsin.itch.io/ufo-chase?secret=inwsg8AxIo1L9SP5yrQVUVBIgI
+
+***
+
 # prepare the scene
 
 1. Make a simple maze using Unity cubes.

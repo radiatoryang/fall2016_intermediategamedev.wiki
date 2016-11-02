@@ -17,21 +17,29 @@ Make an "AI simulation" tech demo, consisting of a Cat and a Mouse.
 
 Both the Cat and the Mouse will use the same basic movement script. Translate this pseudocode into C#:
 
+- TIP: declare a ray variable like "Ray ray = new Ray(...);" see https://docs.unity3d.com/ScriptReference/Ray-ctor.html
+
 <pre>
 // Movement.cs script:
 FIXED UPDATE:
 set rigidbody velocity equal to [current forward direction] * 10f + Physics.gravity
 declare a var of type Ray, called "moveRay" that starts from [current position] and goes [current forward direction]
-// a spherecast is like a thick raycast... google it!
+// a spherecast is like a thick raycast... read https://docs.unity3d.com/ScriptReference/Physics.SphereCast.html
 if Physics.Spherecast with moveRay of radius 1 for distance 3 is TRUE... (if there is an obstacle in front of us...)
-     then randomly turn 90 degrees left or right (around Y axis)
+     then randomly turn 90 degrees left or right (turn left or right around Y axis)
 </pre>
+
+***
+
+### STOP AND TEST
 
 ***
 
 # prototype - AI senses
 
 both Cat and Mouse will have a basic Movement.cs script (above), but the Cat will have a Cat.cs and the Mouse will have a Mouse.cs... these scripts should go AFTER Movement.cs (to adjust order in the Inspector, click on the gear menu for the component, select Move Up or Move Down)
+
+- more info on Tags: https://docs.unity3d.com/Manual/Tags.html
 
 <pre>
 Mouse.cs script:
@@ -40,7 +48,7 @@ declare a public variable, of type Transform, called "cat" (and assign this in t
 
 FIXED UPDATE:
 declare a var of type Vector3, called "directionToCat", set to a vector that goes from [current position] to [cat's current position]
-// to determine angle between two directions, google "Vector3.Angle"
+// to calculate the euler angle between two directions, google "Unity Vector3.Angle" 
 if the angle between [current forward direction] vs. [directionToCat] is less than 180 degrees, then...
 	declare a var of type Ray, called "mouseRay" that starts from [current position] and goes along [directionToCat]
 	declare a var of type RaycastHit, called "mouseRayHitInfo"
@@ -49,6 +57,8 @@ if the angle between [current forward direction] vs. [directionToCat] is less th
 			add force on rigidbody, along [-directionToCat.normalized * 1000f] (run away!)
 </pre>
 
+### STOP AND TEST
+
 <pre>
 Cat.cs script:
 
@@ -56,10 +66,10 @@ declare a public variable, of type Transform, called "mouse" (and assign this in
 
 FIXED UPDATE:
 if mouse is equal to NULL
-       then: return (note: "return;" will end the function early)
+       then: "return;" (note: "return;" will end ANY function, even if it doesn't return anything)
 
 declare a var of type Vector3, called "directionToMouse", set to a vector that goes from [current position] to [mouse's current position]
-// to determine angle between two directions, google "Vector3.Angle"
+// to calculate euler angle between two directions, google "Vector3.Angle"
 if the angle between [current forward direction] vs. [directionToMouse] is less than 90 degrees, then...
 	declare a var of type Ray, called "catRay" that starts from [current position] and goes along [directionToMouse]
 	declare a var of type RaycastHit, called "catRayHitInfo"
@@ -71,7 +81,7 @@ if the angle between [current forward direction] vs. [directionToMouse] is less 
 				add force on rigidbody, along [directionToMouse.normalized * 1000f] (chase it!)
 </pre>
 
-Configure, test, and tune in Unity. Make sure they're working.
+### Configure, test, and tune in Unity. Make sure they're working.
 
 You might have to make the maze simpler or more complex for your tests.
 

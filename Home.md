@@ -18,6 +18,23 @@
 HOMEWORK GOES BELOW HERE
 ***
 
+# WEEK 09: due Nov 8
+
+## journal 09: https://github.com/radiatoryang/fall2016_intermediategamedev/wiki/Journal-09:-What-do-prototypes-prototype%3F
+
+### raycasting sample code from class: https://github.com/radiatoryang/fall2016_intermediategamedev/blob/master/week09/Assets/RaycastCursorDemo.cs
+
+## complete the raycasting "Cat and Mouse" lab https://github.com/radiatoryang/fall2016_intermediategamedev/wiki/Week-09:-Intro-to-AI---raycasting
+
+***
+add links to webGL tech demos AND github repos below
+***
+
+
+
+
+***
+
 # WEEK 08: intro to proc gen, due Tuesday Nov 1
 
 ### complete the proc gen lab: https://github.com/radiatoryang/fall2016_intermediategamedev/wiki/Week-08:-Intro-to-Proc-Gen-Lab,-Vlambeer-style

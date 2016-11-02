@@ -19,6 +19,10 @@ HOMEWORK GOES BELOW HERE
 
 # WEEK 09: due Nov 8
 
+## THURSDAY NOV 3 IS A WORKSHOP DAY
+- please attend and check-in with Rizky / other classmates... work on the lab and get help solving problems
+- you can leave after halfway (3:20 PM) if you don't need anymore help / prefer to work on your assignment at home
+
 ## journal 09: https://github.com/radiatoryang/fall2016_intermediategamedev/wiki/Journal-09:-What-do-prototypes-prototype%3F
 
 ### raycasting sample code from class: https://github.com/radiatoryang/fall2016_intermediategamedev/blob/master/week09/Assets/RaycastCursorDemo.cs

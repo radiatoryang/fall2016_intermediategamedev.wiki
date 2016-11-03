@@ -149,6 +149,7 @@ add links to your WebGL players below here
 * Jack: https://github.com/JakofAllSpaydes/MidTerm2016
 * Mike: https://michaelfegreus.itch.io/terrarium-building?secret=6cSFSXJIRgJ3bf9BEPKukwOXk
 * Charles: https://speedboosttorchic.itch.io/midterm-prototype?secret=g3zx103Fb7AJSswwMxIAwPmG2xc
+*Loren: https://cuteandscary13.itch.io/proc-gen?secret=HPznYFA2QH3DX9eGGuOvyp6fQU
 
 ***
 ***

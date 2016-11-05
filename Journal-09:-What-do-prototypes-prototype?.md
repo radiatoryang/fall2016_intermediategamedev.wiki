@@ -19,4 +19,12 @@ Aleksei:
 
 ***
 
+Rahul:
+
+* Role, Implementation, Look & Feel, and Integration
+* Example 2 was testing if users liked the look and feel of the control scheme they came up with. Example 3 tested what they could actually make with the limited technology, so they saw how complex the objects cold be along with the little hand things that showed what they could do by clicking in different places. This helped guide the design since everything had to fit under these constraints.
+* It is a role prototype. Even the detailed design of the model existed to help people visualize the product in their stores and offices, seeing how they would use it, and whether they would pay for it.
+* It's a look and feel prototype. Even though it looks nothing like a notebook, the shape and weight of the pizza box helps create the feel of carrying this laptop with you all the time, and holding it with a bunch of other stuff an architect carries around.
+
+***
 

@@ -36,7 +36,9 @@ Rahul:
 * https://github.com/RahulJoshi1997/Week9-CatAndMouse
 * https://rahuljoshi.itch.io/ohjeez?secret=wi9aB3c12L398DBuYyxIbLdHmrE
 
-
+Kenrick:
+* https://haemofeliac.itch.io/cat-mouse-lab?secret=WSErAfsskLThvzUedHPuXCEok
+* https://github.com/tsekenrick/catMouseLab
 
 ***
 

@@ -28,3 +28,9 @@ Rahul:
 
 ***
 
+Kenrick:
+
+* Role, implementation, look and feel, and integration.
+* Example 2 is a look and feel prototype, useful for seeing if users like the appearance and tactility of the interface. Example 3 is an integration prototype, which, while still demonstrating the aforementioned properties, also looks at what the software could potentially make (role prototype), and also shows how the various aspects of the software would fit together (implementation prototype).
+* Example 7 is a role prototype, since it demonstrates the abilities of the product, and how it might fit into an office space. It also doesn't attempt to demonstrate the inner workings of the product or the experience of using it, as a implementation or look and feel prototype would.
+* Example 10 is a look and feel prototype. Since the notebook is substituted by a pizza box, it obviously does nothing to show its inner workings (implementation), or the capabilities of the actual product (role). However, since the pizza box and notebook are similar in form, weight and shape, it works as a look and feel prototype.

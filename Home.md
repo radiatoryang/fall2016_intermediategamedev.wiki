@@ -40,6 +40,10 @@ Kenrick:
 * https://haemofeliac.itch.io/cat-mouse-lab?secret=WSErAfsskLThvzUedHPuXCEok
 * https://github.com/tsekenrick/catMouseLab
 
+Jack:
+* https://syndesu.itch.io/ai-raycasting?secret=nveCgWnQyxMwgZherHwZoVVK1Y
+* https://github.com/JakofAllSpaydes/AIraycasting
+
 ***
 
 # WEEK 08: intro to proc gen, due Tuesday Nov 1

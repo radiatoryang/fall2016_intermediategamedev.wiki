@@ -54,6 +54,6 @@ June:
 
 2. Example 2 was designed to get feedback from the user as quickly as possible to see if the results of the prototype were promising or not, just to 'feel' if it was good. Example 3 was more fleshed out implementation prototype that best used the 3d capabilities of the engine. It was used to determine the complexity of scenes.  
 
-3. Example 7 is a role prototype. It tests the function of the prototype. In this case, it is how best the prototype functions as a phone.  
+3. Example 7 is a role prototype. It tests the function of the prototype. In this case, it is how best the prototype functions as a phone, and how its appearance and design work toward the item doing its desired effect. 
 
 4. Example 10 is a look and feel prototype. It tests how someone holding it feels, such as the weight, form factor and shape. A pizza box does not have the same capabilities as a laptop but this prototype can emulate the feeling of holding one. 

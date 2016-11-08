@@ -12,7 +12,7 @@
 
 - Aleksei: research "Drei(i)"
 - Braden: research "Choice Chamber"
-- Charles: research "Witchball"
+- Charles: research "Perspective" (Digipen student project)
 - Evan: research "Shower With Your Dad Simulator"
 - Jack: research "Hot Date"
 - Junege: research "Elbow Room" (by "Deep Dark Hole")

@@ -32,7 +32,8 @@ HOMEWORK GOES BELOW HERE
 ## WEEK 10A homework, due this Thurs Nov 10
 - setup a public Slack channel for your group
 - come up with your general game idea and concept... be able to explain it
-- think of a game idea in terms of 3 prototypes: look and feel (input), implementation (systems), role (content)... write it down... and bring ideas on Thursday
+- DO NOT WORK IN UNITY YET! (WE NEED TO SET UP YOUR PROJECT FOLDERS IN A SPECIFIC WAY)
+- instead, plan out how to prototype your game idea in terms of 3 aspects: look and feel (input), implementation (systems), role (content)... write it down... and bring these ideas on Thursday
 - JOURNAL 10A: https://github.com/radiatoryang/fall2016_intermediategamedev/wiki/Journal-10A:-final-project,-play-research
 
 

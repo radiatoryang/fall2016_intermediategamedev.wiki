@@ -74,10 +74,10 @@ Evan:
 
 Justin:
 
-Role, implementation, integration and look and feel. 
+* Role, implementation, integration and look and feel. 
 
-Example 2 is a look and feel prototype that is meant to get feedback on the quality of the interface. Contrary to that, example 3’s job was to show the complexity of the scene for the design team making it an implementation prototype. 
+* Example 2 is a look and feel prototype that is meant to get feedback on the quality of the interface. Contrary to that, example 3’s job was to show the complexity of the scene for the design team making it an implementation prototype. 
 
-Example 7 is a role prototype that helps the audience understand the usability and design of the product. 
+* Example 7 is a role prototype that helps the audience understand the usability and design of the product. 
 
-Example 10 most closely resembles a look and feel prototype because the pizza box helps designers know how the box functions which will allow the designers to further the product. 
+* Example 10 most closely resembles a look and feel prototype because the pizza box helps designers know how the box functions which will allow the designers to further the product. 

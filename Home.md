@@ -17,6 +17,30 @@
 HOMEWORK GOES BELOW HERE
 ***
 
+# FINAL PROJECT
+- a 2 player local 3D multiplayer game... 
+- 1v1 or co-op? symmetrical or asymmetrical?
+- must use keyboard and/or mouse
+- all 3D art must be made by you in Maya
+- no Terrain Tool (but u could make it in Maya?...)
+- no comics, anime, fantasy, military, sci-fi, zombie, or fan themes
+- *** KEEP THE CONCEPT SIMPLE !!! ***
+
+## FINAL PROJECT GROUPS
+- Charles, Justin, Kenrick
+- Aleksei, June, Max, Spencer
+- Jack, Varsha, Evan, Mike
+- Braden, Loren, Michael, Rahul
+
+## WEEK 10A homework, due this Thurs Nov 10
+- setup a public Slack channel for your group
+- think of a game idea in terms of 3 prototypes: look and feel (input), implementation (systems), role (content)... write it down... and bring ideas on Thursday
+- JOURNAL 10A: https://github.com/radiatoryang/fall2016_intermediategamedev/wiki/Journal-10A:-final-project,-play-research
+
+
+***
+***
+
 # WEEK 09: due Nov 8
 
 ## THURSDAY NOV 3 IS A WORKSHOP DAY

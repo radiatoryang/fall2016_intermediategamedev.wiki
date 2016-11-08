@@ -108,3 +108,14 @@ Anan:
 * Example 2 was used to test how interactions “felt” (look and feel), while 3 was used to explore the rendering capabilities of hardware (implementation).  
 * Example 7 is a role prototype, as audiences who looked at the prototype were evaluating how it might fit into their day-to-day lives. 
 * Example 10 is a look and feel prototype, as the designers were concerned with how aspects of form (such as weight, size, geometry), and how these things factor into the user's interaction.
+
+***
+Mike:
+
+The categories of prototypes are: Role, Implementation, Look & Feel, and Integration.
+
+Example 2 is prototypes the Look and Feel of the 3D manipulation interface. Example 3, on the other hand, tests Implementation to check whether or not the hardware and software is capable of actually rendering and producing the 3D graphics.
+
+Example 7 is a Role prototype. The prototype does not focus on any implementation or functionality, but rather its ability to communicate the purpose of the device. In this case, the device enables home and office communication, and its telephone-like appearance suggests that capability to users.
+
+Example 10 is a Look & Feel prototype. It tests the mobility of a portable computer and its effectiveness as such using a weighted pizza box as a mock-up, without any implemented aspects.

@@ -44,6 +44,10 @@ Jack:
 * https://syndesu.itch.io/ai-raycasting?secret=nveCgWnQyxMwgZherHwZoVVK1Y
 * https://github.com/JakofAllSpaydes/AIraycasting
 
+June: 
+* https://ides0fjune.itch.io/cat-mouse-lab  
+* https://github.com/IdesOfJune/catmouse
+
 ***
 
 # WEEK 08: intro to proc gen, due Tuesday Nov 1

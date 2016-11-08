@@ -95,6 +95,6 @@ Braden:
 
 * Role, Look and feel, Implementation, Integration
 * Example 2: To get quick feedback from users if the look and feel of the prototype is promising.
-* Example 3: To explore the rendering capabilities and performance of the of the prototype.
+* Example 3: To explore the rendering capabilities and performance of the prototype.
 * Example 7 is a role prototype, because it conveys what the prototype does, but not how it feels to use it.
 * Example 10 is a look and feel prototype, because it is testing how it feels to carry a product of a similar size.

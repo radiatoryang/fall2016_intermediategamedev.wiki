@@ -10,7 +10,7 @@
 
 ***
 
-- Aleksei: research "Drei"
+- Aleksei: research "Drei(i)"
 - Braden: research "Choice Chamber"
 - Charles: research "Witchball"
 - Evan: research "Shower With Your Dad Simulator"

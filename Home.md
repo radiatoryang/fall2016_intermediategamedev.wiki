@@ -56,6 +56,11 @@ Evan:
 * https://evanschm1dt.itch.io/raycast
 * https://github.com/evanschm1dt/raycast
 
+Aleksei:
+* https://github.com/Pendrill/Cat-Mouse
+* https://pendrill.itch.io/you-can-run?secret=TxQrTsuRx5p76ZkT8mJ2vWXLXWc
+
+
 ***
 
 # WEEK 08: intro to proc gen, due Tuesday Nov 1

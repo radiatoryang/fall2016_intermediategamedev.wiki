@@ -64,6 +64,10 @@ Braden:
 * https://bgammon.itch.io/cat-and-mouse
 * https://github.com/bradengammon/cat-and-mouse
 
+Justin: 
+* https://sensitivegameboy.itch.io/raycasting-maze
+* https://github.com/JustinHa22/Raycasting-Lab-
+
 ***
 
 # WEEK 08: intro to proc gen, due Tuesday Nov 1

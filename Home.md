@@ -68,6 +68,10 @@ Justin:
 * https://sensitivegameboy.itch.io/raycasting-maze
 * https://github.com/JustinHa22/Raycasting-Lab-
 
+Anan:
+* https://anonm.itch.io/roommates?secret=wx5QGOZIUZT8qdyrFiTE8g4g8
+* https://github.com/anondotm/Cat-and-Mouse
+
 ***
 
 # WEEK 08: intro to proc gen, due Tuesday Nov 1

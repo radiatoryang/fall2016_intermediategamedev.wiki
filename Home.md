@@ -72,6 +72,10 @@ Anan:
 * https://anonm.itch.io/roommates?secret=wx5QGOZIUZT8qdyrFiTE8g4g8
 * https://github.com/anondotm/Cat-and-Mouse
 
+Michael:
+https://devllapi.itch.io/robot-wrestling-belt-chase
+https://github.com/devllapi/catmouse
+
 ***
 
 # WEEK 08: intro to proc gen, due Tuesday Nov 1

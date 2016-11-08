@@ -52,6 +52,10 @@ Charles:
 *https://speedboosttorchic.itch.io/cat-and-mouse?secret=iCz4uJWQXDeB8E8QJSCtHX27JxY
 *https://github.com/SpeedBoostTorchic/CatAndMouse
 
+Evan:
+* https://evanschm1dt.itch.io/raycast
+* https://github.com/evanschm1dt/raycast
+
 ***
 
 # WEEK 08: intro to proc gen, due Tuesday Nov 1

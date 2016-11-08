@@ -57,3 +57,15 @@ June:
 3. Example 7 is a role prototype. It tests the function of the prototype. In this case, it is how best the prototype functions as a phone, and how its appearance and design work toward the item doing its desired effect. 
 
 4. Example 10 is a look and feel prototype. It tests how someone holding it feels, such as the weight, form factor and shape. A pizza box does not have the same capabilities as a laptop but this prototype can emulate the feeling of holding one. 
+
+***
+
+Evan:
+
+* Implementation, integration, role, and look & feel.
+
+* Example 2 is a Look & Feel style prototype, intended to quickly get feedback regarding the use of a specific handle. Example 3 implements that handle as part of a larger 3D scene.
+
+* Example 7 is a Role prototype, which is designed to emulate the look and feel of a telephone. It's meant to enable a basic design strategy to be tested.
+
+* Example 10 is a rough look and feel prototype. It's actually a pizza box, weighted to feel like a laptop. It was designed as part of the process of creating a portable computer for architects; the pizza box was carried around a sight by a tester to emulate what a computer of that size would feel like.

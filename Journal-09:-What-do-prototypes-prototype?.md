@@ -10,6 +10,13 @@
 add responses below here
 ***
 
+Spencer:
+*The four categories are Integration, Implementation, Role, and Look & Feel
+* Example 2 is a Look & Feel prototype used to display a possible UI configuration for a 3d modeling software, and to 
+get feedback on the effectiveness of its design. Example 3, an implementation prototype, is used to convey the scene complexity possible with this software.
+* Example 7 works as a role prototype, since it demonstrates the functionality of this particular phone concept, and whether its appearance conveys these functions.
+* Example 10 is a look and feel prototype, since it's a placeholder for the actual product and meant to exemplify the weight and space that this particular portable computer would occupy.
+
 Aleksei:
 
 * The categories are Implementation, Integration, Role, and Look & Feel.

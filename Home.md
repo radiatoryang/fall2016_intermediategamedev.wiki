@@ -76,6 +76,10 @@ Michael:
 https://devllapi.itch.io/robot-wrestling-belt-chase
 https://github.com/devllapi/catmouse
 
+Mike:
+* https://michaelfegreus.itch.io/ghost-hunt?secret=HjB3reB0gLXNAAK53odlSLpqo
+* https://github.com/michaelfegreus/CatMouseGame
+
 ***
 
 # WEEK 08: intro to proc gen, due Tuesday Nov 1

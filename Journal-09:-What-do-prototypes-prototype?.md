@@ -102,3 +102,9 @@ Braden:
 * Example 3: To explore the rendering capabilities and performance of the prototype.
 * Example 7 is a role prototype, because it conveys what the prototype does, but not how it feels to use it.
 * Example 10 is a look and feel prototype, because it is testing how it feels to carry a product of a similar size.
+
+Anan:
+* The four categories of prototypes are role prototypes, look and feel prototypes, implementation prototypes, and integration prototypes. 
+* Example 2 was used to test how interactions “felt” (look and feel), while 3 was used to explore the rendering capabilities of hardware (implementation).  
+* Example 7 is a role prototype, as audiences who looked at the prototype were evaluating how it might fit into their day-to-day lives. 
+* Example 10 is a look and feel prototype, as the designers were concerned with how aspects of form (such as weight, size, geometry), and how these things factor into the user's interaction.

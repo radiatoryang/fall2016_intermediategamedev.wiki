@@ -88,3 +88,13 @@ Justin:
 * Example 7 is a role prototype that helps the audience understand the usability and design of the product. 
 
 * Example 10 most closely resembles a look and feel prototype because the pizza box helps designers know how the box functions which will allow the designers to further the product. 
+
+***
+
+Braden:
+
+* Role, Look and feel, Implementation, Integration
+* Example 2: To get quick feedback from users if the look and feel of the prototype is promising.
+* Example 3: To explore the rendering capabilities and performance of the of the prototype.
+* Example 7 is a role prototype, because it conveys what the prototype does, but not how it feels to use it.
+* Example 10 is a look and feel prototype, because it is testing how it feels to carry a product of a similar size.

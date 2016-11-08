@@ -18,13 +18,10 @@ HOMEWORK GOES BELOW HERE
 ***
 
 # FINAL PROJECT
-- a 2 player local 3D multiplayer game... 
-- 1v1 or co-op? symmetrical or asymmetrical?
-- must use keyboard and/or mouse
-- all 3D art must be made by you in Maya
-- no Terrain Tool (but u could make it in Maya?...)
-- no comics, anime, fantasy, military, sci-fi, zombie, or fan themes
-- *** KEEP THE CONCEPT SIMPLE !!! ***
+- a 2 player local 3D multiplayer game... 1v1 or co-op? symmetrical or asymmetrical?
+- must use keyboard and/or mouse, and all 3D art must be made by you in Maya
+- no Terrain Tool (but u could make it in Maya?...)... no comics, anime, fantasy, military, sci-fi, zombie, or fan themes
+- KEEP THE CONCEPT SIMPLE !!!
 
 ## FINAL PROJECT GROUPS
 - Charles, Justin, Kenrick

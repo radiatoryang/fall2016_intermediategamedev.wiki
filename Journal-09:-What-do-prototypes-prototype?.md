@@ -90,7 +90,10 @@ Justin:
 * Example 10 most closely resembles a look and feel prototype because the pizza box helps designers know how the box functions which will allow the designers to further the product. 
 
 ***
-
+-The four types of prototypes are look and feel, implementation, role, and integration.
+-Example 2 is look and feel whereas example 3 represents implementation. Example 2 is considered with the sensory properties of the object, yet example 3 can be used in three dimensions for a design team to further understand its potential.
+-Example 7 reflects a role prototype primarily because it deals with the visual design of the object and how it is understood from more of an appearance standpoint.
+-Example 10 is a look and feel prototype because the sensory details of weight and size are put into perspective. 
 Braden:
 
 * Role, Look and feel, Implementation, Integration

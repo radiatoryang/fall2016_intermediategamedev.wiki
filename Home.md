@@ -48,6 +48,10 @@ June:
 * https://ides0fjune.itch.io/cat-mouse-lab  
 * https://github.com/IdesOfJune/catmouse
 
+Charles:
+*https://speedboosttorchic.itch.io/cat-and-mouse?secret=iCz4uJWQXDeB8E8QJSCtHX27JxY
+*https://github.com/SpeedBoostTorchic/CatAndMouse
+
 ***
 
 # WEEK 08: intro to proc gen, due Tuesday Nov 1

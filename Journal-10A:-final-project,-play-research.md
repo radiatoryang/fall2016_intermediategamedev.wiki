@@ -29,3 +29,11 @@
 ***
 add 100-ish word reports below (+ DON'T FORGET A LINK TO VIDEO OR SCREENSHOT)
 ***
+
+Rahul:
+* https://img.itch.io/aW1hZ2UvOTQ1MjMvNDQzMDQ3LmdpZg==/original/LfpObp.gif
+* There are 5 players. 2 are trying to get next to each other within a certain time while the other 3 are trying to keep them apart. To accomplish this, they move around the objects in the room as well as the NPCs. All players can attract or repulse NPCs. While the 3 trying to keep the 2 apart can also send an NPC to one of the 2 opponents.
+* I don't think there's any procedural generation going on. The maps are handmade and the NPCs are randomly spread out. I don't think this was too tough to code.
+* The theming of the game is nice. A coupe who keep breaking and making up vs. a group of friends who always get screwed by this relationship. Also, the game also creates moments where the couple is really close together but the other players and NPCs have really jammed themselves in the way. Gridlock. So there's fast decision making if the couple players should try to regroup somewhere else or just try to wiggle their way to each other.
+
+***

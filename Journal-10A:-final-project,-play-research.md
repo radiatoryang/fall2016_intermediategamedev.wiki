@@ -37,3 +37,14 @@ Rahul:
 * The theming of the game is nice. A coupe who keep breaking and making up vs. a group of friends who always get screwed by this relationship. Also, the game also creates moments where the couple is really close together but the other players and NPCs have really jammed themselves in the way. Gridlock. So there's fast decision making if the couple players should try to regroup somewhere else or just try to wiggle their way to each other.
 
 ***
+
+Jack:
+
+“Hot Date” is a short, humorous game where you are thrown into a speed dating session with a talking pug. The controls are simple and straightforward, using “WASD” or Arrow keys to navigate a set of responses. The pug will ask for the player’s name, then it is up to the player to pick different dialogue choices for an enjoyable round of speed dating. After a set amount of time, the final choices appear, where the player and the pug can share whether they had a positive or negative dating experience. The game loops back to the beginning after this, with the same pug, but slightly different lines. 
+
+I don’t think that there are any procedurally generated parts in this game, and from what I can tell, the programming appears to be rather simple. After playing through “Hot Date” 6-7 times, I found that the pug’s responses are often the same, and how ‘well’ the player does in the end seems to be highly random. Most of the game can be simplified to manipulating a Text UI, and I think the only difficult part would be coming up with enough lines for the pug to cycle through. 
+
+As a general rule of thumb, I think using personified animals to replace human interactions is a great way to attract players. While speed dating may be familiar to some, speed dating with a pug is something that I’m sure people have never experienced before. The cute, stylized demeanor of the pug, paired with some clever writing and simple controls, is an innovative idea that is also easily accessible for a wide audience. 
+
+***
+

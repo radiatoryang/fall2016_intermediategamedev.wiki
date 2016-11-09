@@ -40,6 +40,8 @@ Rahul:
 
 Jack:
 
+https://www.youtube.com/watch?v=R96wCA1Glw4
+
 “Hot Date” is a short, humorous game where you are thrown into a speed dating session with a talking pug. The controls are simple and straightforward, using “WASD” or Arrow keys to navigate a set of responses. The pug will ask for the player’s name, then it is up to the player to pick different dialogue choices for an enjoyable round of speed dating. After a set amount of time, the final choices appear, where the player and the pug can share whether they had a positive or negative dating experience. The game loops back to the beginning after this, with the same pug, but slightly different lines. 
 
 I don’t think that there are any procedurally generated parts in this game, and from what I can tell, the programming appears to be rather simple. After playing through “Hot Date” 6-7 times, I found that the pug’s responses are often the same, and how ‘well’ the player does in the end seems to be highly random. Most of the game can be simplified to manipulating a Text UI, and I think the only difficult part would be coming up with enough lines for the pug to cycle through. 

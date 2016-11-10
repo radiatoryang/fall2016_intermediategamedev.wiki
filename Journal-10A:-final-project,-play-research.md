@@ -58,4 +58,4 @@ Elbow Room by Deep Dark Hole is a party game for up to 2 to infinite people. It 
 
 I'm not sure if there's any procedurally generated aspects of it, the only part that might be random is what key you are assigned (I'm not sure if, not many videos encompassed that aspect). I think the code seems relatively simple because the only commands are tap-and double tap, but since the makers have to code it for every button on the keyboard they have to account for that. 
 
-I think people like this game because it is a game that promotes you to get close to people (literally) which a lot of other games don't do. The fact that it is crowded makes what seems like a simple task more chaotic and fun. It is definitely a social game that facilitates fun with other people. 
+I think people like this game because it is a game that promotes you to get close to people (literally) which a lot of other games don't do. The fact that it is crowded makes what seems like a simple task more chaotic and fun. It is definitely a social game that facilitates fun with other people. Also if you know people know they are going playing this game it also promotes good hygiene. 

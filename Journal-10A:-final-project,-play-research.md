@@ -50,3 +50,12 @@ As a general rule of thumb, I think using personified animals to replace human i
 
 ***
 
+June:  
+
+1. https://www.youtube.com/watch?v=jHbiEsMCIJA
+
+Elbow Room by Deep Dark Hole is a party game for up to 2 to infinite people. It involves getting a party of people around one keyboard where each person is assigned one button on the keyboard. The only controls involve tapping the singular button you are assigned, so having one finger on the button is fine. However, many people are crowded around this one keyboard. All the buttons on-screen are then placed on a wheel, and then a spinner-like icon rotates between them. When the icon is on your section of the wheel, you must tap the button to continue surviving. If you double-tap the icon, it sends the spinner the way it came. Eventually the spinner speeds up rapidly in order to make it more difficult, so your reaction time must be faster. People are eliminated until there is only one winner. 
+
+I'm not sure if there's any procedurally generated aspects of it, the only part that might be random is what key you are assigned (I'm not sure if, not many videos encompassed that aspect). I think the code seems relatively simple because the only commands are tap-and double tap, but since the makers have to code it for every button on the keyboard they have to account for that. 
+
+I think people like this game because it is a game that promotes you to get close to people (literally) which a lot of other games don't do. The fact that it is crowded makes what seems like a simple task more chaotic and fun. It is definitely a social game that facilitates fun with other people. 

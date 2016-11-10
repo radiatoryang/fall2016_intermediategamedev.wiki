@@ -98,3 +98,12 @@ https://www.youtube.com/watch?v=kLHWAqbQvDM&t=138s
 Each canvas you are given at the start of a game is procedurally generated. I feel that this feature was harder to code because each new canvas is consistently boxed in some way with a random type of background. 
 
 The game is very therapeutic, even with the strange music. When messing around with effects, it’s very easy to accidentally make something aesthetically appealing. The game also makes players enter this sort of trance-like state. I found myself holding down a single key a lot of times and being lost in how the effect looked. 
+
+***
+
+Braden:
+
+* https://www.youtube.com/watch?v=pbjHcqxEu_U
+* Choice Chamber is a self-described "real-time, crowdsourced, procedurally generated game". It is a 2D platformer with enemies, bosses and environmental obstacles. One person plays the game on their computer using either a keyboard or a handheld controller. A crowd of other viewers (usually on Twitch) can shape the progression of the game by answering polls (usually through Twitch chat) that popup on the game screen as the game is being played.
+* The procedural aspects include spawning enemies, weapons, helpers, platforms. The procedure in this case is a threshold or majority vote on a time-limited poll, answered by people watching the main player. The game also has an offline mode where the game relies on its own internal decision procedure. I think that the most difficult part of this to code is probably scraping Twitch chat for relevant data to use in the game's logic, because you might need to account for stream latency between the player and the viewer players.
+* It is interesting because of the social aspects of having a crowd of people shape your playthrough experience in a genre that is a usually a solo-player experience. I imagine people like it because not only do you get to watch someone play a fun game, but you can help make their experience more exciting. Meddling is fun.

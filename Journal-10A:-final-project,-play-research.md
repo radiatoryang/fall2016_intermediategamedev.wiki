@@ -168,3 +168,10 @@ Spy Party is an asymmetrical multiplayer game about espionage. Spy Party's contr
 Yes. The placement of the NPCs and the list of objectives can change. I feel that this is easy procedural creation because the code simply selects a from a list of canned objects and events, and places them in the match. That said, it seems to go a long way to keep the action fresh.
 
 A lot of what makes Spy Party interesting is its asymmetrical design. There is a distinct power dynamic between the players. The Spy is the infiltrating mouse that has to slip under the notice of their opponents all powerful rifle. The Sniper is the powerful cat in control of the scenario, but must be careful to use their power wisely to not throw it around recklessly.
+
+***
+Spencer: https://www.youtube.com/watch?v=tOSFiKEUdV4
+
+Social Interaction Trainer is a wonderfully simple narrative game focused on "surviving" different social interactions with other people in a variety of contexts. Each episode represents 1 interaction, wherein you have to successfully hold a conversation without unnerving the other person. Players control their character's eyes with their mouse, and have to balance keeping the right amount of eye contact and looking at whoever's talking, which creates an interesting quick-time event chain where players have to memorize the order of the conversation. While there is no procedural generation in this game, there are certain comical end states that the player can find if they mess up in certain ways.
+
+As for how the game was made, I imagine that some form of dialogue tree was implemented to generate the dialogue in a particular order, and then use Unity colliders and the overlap function to register user input and advance the story. I think people like this game because of it's portrayal of social awkwardness is something not commonly explored in games and it's representation of this through its mechanics is very well done.

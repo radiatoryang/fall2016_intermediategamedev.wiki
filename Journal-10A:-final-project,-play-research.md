@@ -87,3 +87,14 @@ One of the cooler aspects of this game is how other players can seamlessly join 
 Michael:
 https://www.youtube.com/watch?v=C_dNn7aQbmQ
 "Keep Talking and Nobody Explodes" is an asymmetrical cooperative PC game where a team of 2-infinity players are tasked with defusing a bomb. One player (the defuser) is given access to either a VR headset or a monitor and is tasked with the physical interactions with the bomb. They are likewise the only person that can see the device itself. The other portion of the team, conversely, has access to a literal manual that dictates how the bomb can be defused. The mechanisms of the bomb are different in every playthrough, whereas the manual itself accounts for every possible change in mechanics. After all, the manual is a physical copy so it never changes. Instead, it is the role of the person reading to understand just what the defuser is seeing. Part of what makes this game so engaging is the tension between shared and missing information between both halves of the team. There is a constantly shifting degree of agency within the team, and it is from here that hilarity ensues. Assymmetrical communication is most likely why this game is so popular, because it involves trying to express two different methods of visual understanding. As one player has physical access to what the bomb looks like, the other player must piece together the descriptions that their partner is describing and offer them the correct instructions. 
+
+*** 
+Justin: 
+
+https://www.youtube.com/watch?v=kLHWAqbQvDM&t=138s
+
+“Become a Great Artist in 10 Seconds” is a very strange but enjoyable game. You’re given a pixelated image, and your goal is to recreate the image by pressing the letter keys. However, you cannot draw on your canvas and instead must use the letter keys to change your canvas only through effects. Practice mode allows you to practice the levels without the timer, Exam mode test your skills and only allows 10 seconds to play each level, and Sketchpad allows you to freely mess around and create your own art. 
+
+Each canvas you are given at the start of a game is procedurally generated. I feel that this feature was harder to code because each new canvas is consistently boxed in some way with a random type of background. 
+
+The game is very therapeutic, even with the strange music. When messing around with effects, it’s very easy to accidentally make something aesthetically appealing. The game also makes players enter this sort of trance-like state. I found myself holding down a single key a lot of times and being lost in how the effect looked. 

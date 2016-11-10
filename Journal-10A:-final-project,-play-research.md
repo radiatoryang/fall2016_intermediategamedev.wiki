@@ -141,3 +141,16 @@ https://www.youtube.com/watch?v=O8gm9JDgpOw
 Shower With Your Dad Simulator is a game where you shower with your dad.  The basic gameplay loop is that you're presented with 3 dads at random positions on the playing field. However, only one of these dads is YOUR dad (based on which character you selected before starting.) You have only a few seconds to run to your dad without bumping into either of the other two, at which point the 3 dads are sent to new positions. As the game goes on elements like powerups are introduced, but the overall structure remains the same.  It's very, very simple gameplay, and I can't imagine the programming for it was much more complicated than anything we've done this semester. The random positioning represents a procedural aspect, but only on the most basic level.  
 
 I think the main reason for the game's appeal is that it's essentially a joke. The idea of a game all about showering with your dad is uncomfortable in a way that sort of wraps around to being funny, and it's only a dollar on Steam. I think Shower With Your Dad Simulator represents the idea that you can build a game on things other than the raw gameplay of it, such as humor and art style.
+
+***
+Mike:
+
+Spy Party
+
+https://www.youtube.com/watch?v=oUv0D2DPyJs
+
+Spy Party is an asymmetrical multiplayer game about espionage. Spy Party's controls are simple: two players compete over net play. Player one is the Spy, who controls a character in the guise of a party guest with simple WASD and mouse controls, as you would navigate a character in any 3D third person action game. Player two is the Sniper, who moves and aims a laser sight with the mouse. Player two clicks to fire the sniper rifle. The Spy's goal is to navigate the AI NPC-filled party and clear a list of objectives (steal a guest list, bug a public official, seduce). The Spy must imitate the behavior of the NPCs as to not call out their true identity. The Sniper must carefully watch the party goers and discern which one is the Spy. The Sniper must be careful to make their mark and not hit an innocent NPC. The Sniper wins when they shoot and make their mark. The Spy wins when they complete their objectives or when the Sniper shoots and does not hit the Spy.
+
+Yes. The placement of the NPCs and the list of objectives can change. I feel that this is easy procedural creation because the code simply selects a from a list of canned objects and events, and places them in the match. That said, it seems to go a long way to keep the action fresh.
+
+A lot of what makes Spy Party interesting is its asymmetrical design. There is a distinct power dynamic between the players. The Spy is the infiltrating mouse that has to slip under the notice of their opponents all powerful rifle. The Sniper is the powerful cat in control of the scenario, but must be careful to use their power wisely to not throw it around recklessly.

@@ -70,3 +70,17 @@ Kenrick:
 3. After each round, the modules (and their names) are scrambled for each player, in order to keep gameplay unpredictable. This would be the most apparent procedural aspect of the game. It follows of course, that the instructions generated for each player must be coded such that it refers to modules that the other players possess; the game would be impossible otherwise. It seems at a glance that coding such an algorithm wouldn't be too hard, since you're really just pulling from a bank of names and possible modules. More challenging would be coming up with such a novel concept to begin with, and perhaps the networking code involved in implementation.
 
 4. Speaking from personal experience, the game is interesting because there really isn't anything else like it. It is one of a few digital games that has such a heavily *offline* social element, and success is contingent on the good communication skills of all players. The nonsense names of the modules and instructions, the theming of the game, and the hectic scramble to communicate all combine to create a hilarious and exciting experience that is a bit different every time.
+
+***
+
+Aleksei:
+
+https://www.youtube.com/watch?v=qkrWSxGNHN0
+
+The game is available for many different platforms; however, it seems most popular on portable and touch screen based devices. Your objective in the game is to stack different shapes so that they may reach and connect with a pulsating white dot on the screen. To do this you can move your avatar around. Once you touch the shape, your avatar connects to it, letting you lift it up and move it around.  While considering physics, you must now try and stack the shapes like a tower to reach the dot.
+
+There doesn’t seem to be any procedural aspects to the game, unless the shapes and location of the dot is randomly chosen. However, I don’t think that is the case as that could create the possibility of certain puzzles not being completable. What I’m guessing would be hard with a game like this is managing all the physics. Furthermore, the fact that different players can seamlessly join your game online (sort of how Journey works) seems like a complicated thing to accomplish.
+
+One of the cooler aspects of this game is how other players can seamlessly join your game. Due to the purposefully limited amount of communication, having multiple players can be helpful but also a hindrance. Overcoming this “language barrier” and solving a puzzle can feel very rewarding. Furthermore, while the game remains simple it manages to create fun interactions and has a beautiful visual aesthetic. The avatars you control are very expressive. I think that is why people like this game.
+
+***

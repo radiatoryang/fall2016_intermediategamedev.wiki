@@ -59,3 +59,14 @@ Elbow Room by Deep Dark Hole is a party game for up to 2 to infinite people. It 
 I'm not sure if there's any procedurally generated aspects of it, the only part that might be random is what key you are assigned (I'm not sure if, not many videos encompassed that aspect). I think the code seems relatively simple because the only commands are tap-and double tap, but since the makers have to code it for every button on the keyboard they have to account for that. 
 
 I think people like this game because it is a game that promotes you to get close to people (literally) which a lot of other games don't do. The fact that it is crowded makes what seems like a simple task more chaotic and fun. It is definitely a social game that facilitates fun with other people. Also if you know people know they are going playing this game it also promotes good hygiene. 
+
+***
+Kenrick:
+
+1. https://www.youtube.com/watch?v=ymwSbxUDtTw
+
+2. The game is played on a mobile device with a group of players, who can connect to each other via bluetooth. The controls are fairly basic, and simply involve interacting with a user interface consisting of a number of modules, such as switches, buttons and sliders. The difficulty of the game comes in the fact that you must tell other players to do certain things on their device, based on short and often cryptic instructions on your own screen (e.g. enable rimbib). Combined with the chaos of multiple players and a short time limit, the game quickly devolves into communication chaos. It's also worth noting that a card game based on similar concepts has also been developed.
+
+3. After each round, the modules (and their names) are scrambled for each player, in order to keep gameplay unpredictable. This would be the most apparent procedural aspect of the game. It follows of course, that the instructions generated for each player must be coded such that it refers to modules that the other players possess; the game would be impossible otherwise. It seems at a glance that coding such an algorithm wouldn't be too hard, since you're really just pulling from a bank of names and possible modules. More challenging would be coming up with such a novel concept to begin with, and perhaps the networking code involved in implementation.
+
+4. Speaking from personal experience, the game is interesting because there really isn't anything else like it. It is one of a few digital games that has such a heavily *offline* social element, and success is contingent on the good communication skills of all players. The nonsense names of the modules and instructions, the theming of the game, and the hectic scramble to communicate all combine to create a hilarious and exciting experience that is a bit different every time.

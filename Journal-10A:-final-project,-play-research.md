@@ -152,7 +152,8 @@ The easiest way to explain this game is by explaining its similarities/differenc
 Proteus's setting is an island with trees, flowers, an ocean, and various weather patterns. As you move around, you interact with these various things, and as you interact, sounds are triggered. These individual sounds come together to form the game's score. 
 Panoramical is a similar experience when it comes to sound, but has visuals that are of a higher abstraction. Each individual landscape takes one familiar feature, such as a tunnel, forest, or horizon, and based on your controls changes variables such as color, size, position, etc.
 Because the landscape and sounds directly react to player controls, they cannot be described as procedurally generated. However, the controls change variables that are hidden to the player, and therefore the player actions are basically used as a form of randomization. 
-A lot of creative work went in to the production of Panoramical, particularly by sound designer David Kanaga. However, I don't think this game was too stressful to code. once the soundscape and visual theme was decided upon, implementing player interaction is as simple as linking mouse position to various variables.
+A lot of creative work went in to the production of Panoramical, particularly by sound designer David Kanaga. 
+I don't think this game was too stressful to code from a gameplay perspective. Once the soundscape and visual theme was decided upon, implementing player interaction is as simple as linking mouse position to various variables.
 
 
 

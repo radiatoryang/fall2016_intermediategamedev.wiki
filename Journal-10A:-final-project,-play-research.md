@@ -141,6 +141,20 @@ https://www.youtube.com/watch?v=O8gm9JDgpOw
 Shower With Your Dad Simulator is a game where you shower with your dad.  The basic gameplay loop is that you're presented with 3 dads at random positions on the playing field. However, only one of these dads is YOUR dad (based on which character you selected before starting.) You have only a few seconds to run to your dad without bumping into either of the other two, at which point the 3 dads are sent to new positions. As the game goes on elements like powerups are introduced, but the overall structure remains the same.  It's very, very simple gameplay, and I can't imagine the programming for it was much more complicated than anything we've done this semester. The random positioning represents a procedural aspect, but only on the most basic level.  
 
 I think the main reason for the game's appeal is that it's essentially a joke. The idea of a game all about showering with your dad is uncomfortable in a way that sort of wraps around to being funny, and it's only a dollar on Steam. I think Shower With Your Dad Simulator represents the idea that you can build a game on things other than the raw gameplay of it, such as humor and art style.
+***
+Varsha: Panoramical
+
+panoramic.al
+
+Panoramical is an abstract audiovisual exploration game.
+Co-created by David Kanaga, who previously collaborated on Proteus, Panoramical features 15 abstract landscapes that a single player "explores" by moving their mouse/controller around. 
+The easiest way to explain this game is by explaining its similarities/differences to Proteus. 
+Proteus's setting is an island with trees, flowers, an ocean, and various weather patterns. As you move around, you interact with these various things, and as you interact, sounds are triggered. These individual sounds come together to form the game's score. 
+Panoramical is a similar experience when it comes to sound, but has visuals that are of a higher abstraction. Each individual landscape takes one familiar feature, such as a tunnel, forest, or horizon, and based on your controls changes variables such as color, size, position, etc.
+Because the landscape and sounds directly react to player controls, they cannot be described as procedurally generated. However, the controls change variables that are hidden to the player, and therefore the player actions are basically used as a form of randomization. 
+A lot of creative work went in to the production of Panoramical, particularly by sound designer David Kanaga. However, I don't think this game was too stressful to code. once the soundscape and visual theme was decided upon, implementing player interaction is as simple as linking mouse position to various variables.
+
+
 
 ***
 Mike:

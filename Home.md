@@ -24,7 +24,7 @@ HOMEWORK GOES BELOW HERE
 - must use keyboard and/or mouse, and all 3D art must be made by you in Maya
 - no Terrain Tool (but u could make it in Maya?...)... no comics, anime, fantasy, military, sci-fi, zombie, or fan themes
 - KEEP THE CONCEPT SIMPLE !!!
-- everyone must work on everything (each person needs to do at least 1 ART task, a DESIGN task, and a CODE task)
+- everyone must work on a little bit of everything (each person needs to do at least 1 ART task, a DESIGN task, and a CODE task, and you will be asked to document this as part of the deliverable)
 
 ## WEEK 10B homework, due Nov 15
 - setup your group GitHub repo, have everyone clone from it, make their own branch, and then begin working on it in Unity

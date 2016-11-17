@@ -21,6 +21,8 @@ HOMEWORK GOES BELOW HERE
 
 ## WEEK 11 homework, due Nov 22
 - have an integrated prototype ready to playtest for Tuesday
+- add a GitHub integration to your Slack channel, so that your GitHub repo will automatically report changes and updates to your Slack channel... see https://github.com/integrations/slack
+- readings are canceled for this semester, since we don't have time... but I HIGHLY RECOMMEND reading this yourself for fun, get the book here: https://bossfightbooks.com/products/spelunky-by-derek-yu
 
 ***
 

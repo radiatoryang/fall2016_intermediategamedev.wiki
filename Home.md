@@ -19,6 +19,11 @@
 HOMEWORK GOES BELOW HERE
 ***
 
+## WEEK 11 homework, due Nov 22
+- have an integrated prototype ready to playtest for Tuesday
+
+***
+
 # FINAL PROJECT
 - a 2 player local 3D multiplayer game... 1v1 or co-op? symmetrical or asymmetrical?
 - must use keyboard and/or mouse, and all 3D art must be made by you in Maya

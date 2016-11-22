@@ -19,6 +19,17 @@
 HOMEWORK GOES BELOW HERE
 ***
 
+# homework, week 12, due nov 29
+
+## iterate on your final project
+- be ready to playtest next Tuesday
+- ... this version should have win / loss states
+- edit and re-arrange your project task board on your group GitHub repo... if it's not up-to-date, Robert will yell at you
+
+## JOURNAL: read Game Feel ch. 8, get the PDF from the Slack, answer questions
+
+***
+
 ## WEEK 11 homework, due Nov 22
 - have an integrated prototype ready to playtest for Tuesday
 - add a GitHub integration to your Slack channel, so that your GitHub repo will automatically report changes and updates to your Slack channel... see https://github.com/integrations/slack

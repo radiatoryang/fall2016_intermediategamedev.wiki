@@ -26,7 +26,7 @@ HOMEWORK GOES BELOW HERE
 - ... this version should have win / loss states
 - edit and re-arrange your project task board on your group GitHub repo... if it's not up-to-date, Robert will yell at you
 
-## JOURNAL: read Game Feel ch. 9, get the PDF from the Slack, answer questions
+## JOURNAL: read Game Feel ch. 9, get the PDF from the Slack, answer questions https://github.com/radiatoryang/fall2016_intermediategamedev/wiki/Journal-12:-Game-Feel-ch.-9,-Polish-Metrics,-due-Nov-29
 
 ***
 

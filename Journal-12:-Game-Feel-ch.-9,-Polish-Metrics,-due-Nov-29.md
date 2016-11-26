@@ -31,4 +31,23 @@ Estus Flask at 2:57. Over all, it communicates a potion that takes hold quickly 
 - Sound: They coincide with the particle effects. When the orange light appears, we have a shoomp of liquid being quickly turned upside down in a container. This is immediately followed by a wssssh kind of sound. It sounds a bit like plastic bags being crumpled and swished around.
 - Cinematic: None.
 - Tactile: Not sure due to same reasons.
+
+
+Yoshi's Woolly World: https://www.youtube.com/watch?v=khPd7SSptpY. This features multiple boss fights, and what I talk of happen in basically all of them. I'll give time stamps to a specific instance for convenience.
+
+A stomp kind of move you make against a boss once you've knocked them into a vulnerable state (indicated by band aid in x). 0:51.
+- Animation: When Yoshi is in the air, the fall pauses and the yarn coils out. Yoshi's body becomes much bigger. Then he starts falling again. When he hits the band-aid. He squashes as well as the enemy. There's a freeze frame at the point where the squashing is at its maximum. Yoshi then jumps back from the recoil and the enemy shoots up and flips down and off screen.
+- Visual: As soon as Yoshi makes contact with the band-aid, coins shoot up into the air then fall, and touch the ground a bit after the animation ends.
+- Sound: When Yoshi is in the air, and is getting bigger, he goes bar-r-r-r-ring like a slot machine hitting jackpot. Then when Yoshi hits the enemy and is going down, there's a balloon-like sound that also implies bounciness. On the recoil, Yoshi lets out a ha that's like his jumping sound but a bit higher pitched. Also, as the coins shoot out there's a cascading gem/coin sound effect that implies shininess. There's a LOT of sound in that one moment.
+- Cinematic: None.
+- Tactile: Not sure due to same reasons (never played the game. Just watched it. Because I have no consoles).
+
+Yarn Throw. 5:09.
+
+- Animation: 
+- Visual: 
+- Sound: 
+- Cinematic: 
+- Tactile: Not sure.
+
 ***

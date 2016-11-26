@@ -6,3 +6,13 @@ read ch. 9 of Game Feel (get the PDF from the Slack)
 ***
 add responses below here
 ***
+
+Rahul:
+1.) If the heavy object is some huge weapon:
+- When doing swings, I'd have it start out very slow as the character begins to move it. Then it speeds up as the swing gains momentum. And, if I want it to be more massive than the player, I'd have the sword keep going after the hit and force the character to turn with it.
+- Whenever it hits something, I'd make a big crash sound along with some crunching of stone (especially if it hits a wall or the ground).
+- I'd also add some screen shake whenever the weapon hits anything.
+
+2.) 
+
+***

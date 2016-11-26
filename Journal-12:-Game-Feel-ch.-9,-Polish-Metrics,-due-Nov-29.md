@@ -15,7 +15,8 @@ Rahul:
 - I'd also add some screen shake whenever the weapon hits anything.
 
 2.)
-* Dank Souls 2: https://www.youtube.com/watch?v=Q80qPeQNhU0
+
+Dank Souls 2: https://www.youtube.com/watch?v=Q80qPeQNhU0
 
 The giant's hand sweep at 2:09.
 - Animation: The arms are swung and dragged without much control. Seen clearly with the left arm at the end, how it keeps swinging lethargically. But it's not really slow or anything. It seems to be pretty quick, just big. It isn't as if the giant is struggling against its own weight. It's quite comfortable with its body. This animation shows us the back of the giant, emphasizes it, and it's riddled with swords.

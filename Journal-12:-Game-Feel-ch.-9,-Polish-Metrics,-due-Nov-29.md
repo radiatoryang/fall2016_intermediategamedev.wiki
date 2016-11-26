@@ -51,3 +51,20 @@ Yarn Throw. 5:09. Here, the game communicates that the player can aim and thrown
 - Tactile: Not sure.
 
 ***
+
+Aleksei:
+
+(1) If a heavy object would be dropped, the moment it collides with the ground (or some other surface) we should see some smoke and particles flying out from the point of impact. Furthermore, we could also have the camera shake when the collision happens. Adding a sort of crashing sound or loud thump could also help in conveying the weight of the object. If we have the player interacting with the object, it could help to create a contrast in their movement speed. In usual circumstances, the player moves fast and gracefully; however when interacting with the object, their movement slows and becomes more rigid, implying the object is very heavy.
+
+(2) https://www.youtube.com/watch?v=kQUXP4xwdtI
+
+In Downwell, you must avoid and shoot enemies as you fall deeper and deeper into the well. The game was first released on IOS. Considering this, the game has the difficult task of conveying to the player various mechanics and effects with a limited amount of space and controls.
+The game first has to recreate the feeling of falling. In terms of visual effects, the game uses varying animations for the player. When falling the player character is seen extending their arms and bending their knees as if to prepare to regain balance when hitting the floor. There is also a trail effect created that follows the player as they fall.	
+There are also sound effects, however they serve multiple purposes. When the player stops falling and hits the floor (or jumps on an enemy) a clicking sound plays as to indicate that this falling run is over.
+When the player is suddenly stopped (either due to shooting or hitting an enemy) the camera briefly and somewhat subtlety shakes to indicate the impact and the force of the impact. The downward movement of the camera also seems to gradually increase the longer the run/fall lasts.
+This was played with a keyboard, so there aren’t really tactile effects to speak of.
+
+The game also gives you the option to shoot down various enemies. In terms of visual effects, we see the bullets spawning and moving downwards. Regardless of if the bullets hit anything there is still a sort of particle explosion that happens where the bullet is instantiated. The bullets fade out if they don’t hit anything. When the bullets hit an enemy there is a different explosion of particle effects that happen over the enemy. When the player hits a surface, a white square appears by the player’s feet that indicates they have reloaded and they can start shooting again.
+There are different sound effects that play. When the bullets are shot, a firing sound can be heard (and these vary based on the types of ammo is equipped). Furthermore, there is another explosion sound when an enemy is hit. A clicking sound effect can be heard when the player lands on a surface to reinforce this idea that they have reloaded their weapon.
+Every time the player shoots the camera suddenly stops to indicate that the force of shooting the gun has caused the player’s velocity to reach 0 for a brief moment. Furthermore when hitting an enemy, the screen shakes briefly to convey the impact of the collision.
+It’s clear that Downwell uses and combines different techniques of feel to explain and convey different mechanics and situations. 

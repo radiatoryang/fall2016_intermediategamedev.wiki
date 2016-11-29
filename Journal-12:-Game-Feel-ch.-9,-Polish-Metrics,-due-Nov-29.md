@@ -92,3 +92,71 @@ Dark Souls 3: https://youtu.be/cXBn_1GALRs
 - Cinematic: There is a small screen-shake as the player is hit. 
 - Tactile: The controller rumbles when the player is hit. 
 
+***
+
+Mike:
+
+
+1.
+
+There are plenty of options and inspirations to draw from to represent a "heavy" object. Take a bowling ball being dropped. The object could be rendered with a dark, reflective material to imply dense metal makeup of the bowling ball. The object could fall with stretch in its animation to imply a particularly speedy descent from the weight (fictionalizing physics, as it wouldn't actually fall faster). Finally, a character could struggle to carry the bowling ball, shifting with their lower body and emitting sweat particles to suggest how difficult it is to carry such a heavy object.
+
+2.
+
+Super Mario Maker
+
+https://www.youtube.com/watch?v=xSujEFY6NWg
+
+Interesting example, as the game and creation software hybrid has polish the promotes both these elements. The act of creating becomes more fun and game-like through the precisely designed and implemented polish.
+
+a. Placing items in the level editor
+
+Animation - Objects swing along as you drag them from place to place, like they're being dragged by the player's finger tips. Some placeable elements, like Bowser, will wiggle their arms and legs, squirming as if trying to escape the player's grasp. When dropping non-player character enemies in a stack, they squash and stretch in and out, making their stack seem bouncier and more precarious.
+
+Visual - When elements are place, they satisfyingly "snap" to the grid from your analog placement. If something can be placed on a grid in a free space, the grid behind the object has a blue highlight. If it cannot be placed there, the space has a red highlight.
+
+Audio - In the editor, the game plays only the harmony and percussion lines of the level soundtrack. When the player places a game object, the game emits a synthesized voice that speaks the name of the object the player just placed. The voice sings in the pitch in the otherwise unheard the unheard melody of the level track. The can be a surprisingly fun element to play with, "singing" the level's tune while building it out.
+
+Cinematic - None
+
+Tactile - The Gamepad controller vibrates when the player performs certain "bigger" tasks, like placing large enemies and stacking enemies.
+
+b. Switching from editor mode to play mode
+
+Animation - The film clapboard on which the play button resides opens and closes dramatically to indicate the initiation of play testing the level.
+
+Visual - Mario alternates from being visible and invisible, creating a "flashing" effect that indicates brief invulnerability in video game vernacular. This is necessary to suggest the grace-period that the player gets when switching into play mode.
+
+Audio - A satisfying "snap" accompanies the clapboard animation, suggesting your role as the level's "director." Mario calls out a phrase like "let's-a play," indicating that he's ready to be move as the player character.
+
+Cinematic - None
+
+Tactile - None
+
+Crypt of the Necrodancer
+
+https://www.youtube.com/watch?v=x1K_7Fup7n0
+
+a. Making a movement
+
+Animation - The character performs small and cute truncated hops, rather than steps, to suggest moving on the beat more than a traditional walk cycle might.
+
+Visual - A tempo indicator with the beat moving along towards the center of the screen gives a visual communication for the moments you can move on.
+
+Audio - The game's main gimmick. The player can only perform actions to the beat of the soundtrack. The underlying base and percussion of the soundtrack cut through the rest of the sound to make sure the player can follow it.
+
+Cinematic - If the player makes their moves successfully and completes the level, they are rewarded with a story cinematic.
+
+Tactile - The player can actually opt to use a physical dance pad controller to step in time with the beat and control the character that way. This element is very effective at drawing the player into the action with polish interactivity and cues.
+
+b. Getting hit
+
+Animation - The character trembles in place on her grid spot.
+
+Visual - The screen shakes and the visuals gain a brief red filter. A game over replay displays if the player dies from the hit.
+
+Audio - A sharp, digital "scrape" noise emits. The sound is particularly harsh, matching the particularly significant punishment the player takes for losing health in a game with little margin for error.
+
+Cinematic - None
+
+Tacticle - None

@@ -258,4 +258,23 @@ Cinematic: The camera fades to white after you die to the respawn point.
 
 Tactile: I believe the controller rumbles when you die, not sure. 
 
+***
+Justin:
 
+1. To make an object feel heavier, I would have the character using the weapon or object move slower to make the object feel more dense. Heavier attacks with the object should have a longer lag time to make it seem like the attack takes more effort. Then finish the animation with some dusty particle effects on impact. 
+
+2.https://www.youtube.com/watch?v=TWAWCbNgBCA&index=22&list=PLyxwW-5Ey5n7-hITpOxQKP_XFdChaRDa7 "Kingdom Hearts 2.5"
+
+Event 1: (Regular Attacks)
+*Animations: Kingdom Hearts is a very simple game that relies on it's animations for juice. While mashing X, the main character does a different attack each mash. 
+*Visuals: Every hit knocks an enemy back and initiates particle effects to symbolize hits. 
+*Sounds: Every hit creates a clank sound effect. 
+*Cinematic: The camera follows the player with the player in the center of the canvas. 
+*Tactile: Finishing a combo of normal attacks ends with a rumble.
+
+Event 2: (Limit Form - 3:30) 
+*Animation: The main character spreads his body out which gives a feeling of something taking over. 
+*Visuals: A light sphere surrounds the character and everything around the character becomes darker. 
+*Sounds: An ascending sound plays. 
+*Cinematic: Everything begins to slow down on the screen bringing focus on the bright main character. 
+*Tactile: I don't believe anything happens to the controller. 

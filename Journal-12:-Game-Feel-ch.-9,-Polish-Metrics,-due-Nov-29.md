@@ -226,3 +226,36 @@ Event 2: https://youtu.be/xdVtgQdIBOs?t=37s - "It's High Noon"
 * Sound: McCree announces "It's High Noon". A high-pitched bird screech plays. A metallic sound effect plays when McCree locks onto an enemy.
 * Cinematic: The screen is overlayed with a sepia-like color filter.
 * Tactile: None on PC. Uncertain about console (possible controller vibration when ultimate is used).
+
+***
+June:  
+
+1. If I wanted to make something seem heavy in a game, I would add some sound effects whenever it was dropped or a screen shake to indicate the massive weight of the object. If a player picked the object up, they would do it slower than they would with other items. If the item is like a weapon, the player would raise their arms with great effort and the weapon would probably have lots 'end-lag' when the attack is finished. 
+
+2. Electronic Super Joy
+https://www.youtube.com/watch?v=dYXXRWnRno8 (4:30)
+
+Jumping and platforming event. 
+Animation: The player character enters a classic jumping pose. His cape flutters as well in the air. 
+
+Visual: There are trails whenever you jump, indicating the path you take. When you land on certain things, there is also an accompanying visual effect, and when you collect items as well. 
+
+Sound: I do not think there is a sound for jumping, but there are sound effects for jumping onto objects, and they usually fit the beat of the music that is playing in the background, as 
+
+Cinematic: None really, the camera just follows the player. 
+
+Tactile: If you play with a controller, sometimes it rumbles. 
+
+Dying and respawning: 
+
+Animation: When the player falls off the screen, they are in the jumping pose because they ascend into the air. 
+
+Visual: the beam of light appears like the character is ascending to heaven. When you respawn, there is a effect where the respawn point is. 
+
+Sound: When you die the pillar of light has a sound effect, and when you respawn there is a sensual moan (male or female). 
+
+Cinematic: The camera fades to white after you die to the respawn point. 
+
+Tactile: I believe the controller rumbles when you die, not sure. 
+
+

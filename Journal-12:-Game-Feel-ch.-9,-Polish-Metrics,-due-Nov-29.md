@@ -185,4 +185,20 @@ Battlerite Trailer: https://www.youtube.com/watch?v=TRPeWWeuO4c
 - Audio - Ashka maniacally declares "The fire!" before diving below ground, and the floor rumbles as he moves.
 - Cinematic - None.
 - Tactile - None.
+***
+Michael:
+1. To make an object feel heavy the first thing I would do is give it a lot of friction to the floor. This would give it enough drag to make it have a sense of weight as a player is trying to pull or lift it. When dropped onto the floor, I would add smoke particle effects along the bottom edges of the object in order to imply that it is displacing dust upon hitting a surface. A lot of how we see weight and gravity comes from the effect the object has on other objects with understood weight. If the object was usable or even a weapon, another way to establish it being heavy would be showcasing how it affects smaller or lighter objects. If the object in question was a heavy ball, dropping the ball on a crate and seeing the crate splinter and shatter would emphasize the heaviness of the ball. 
 
+2. Braum Champion Spotlight (League of Legends) https://www.youtube.com/watch?v=ajUghBnxZQA
+2:05 "Stand Behind Me" Ability
+- Animation - Braum looks towards the target ally, leaps towards them in a blur of activity, and positions himself between them and the potential oncoming attack.
+- Visual - Braum leaves behind a blue trail as he dashes, indicating his starting position and intended position. A blue shield is formed underneath both himself and the allied champion. Blue particle effects that look relatively like snow are shown falling around the two characters for the duration of the buff. When Braum lands at his intended location, a puff of black smoke forms around him briefly to emphasize his weight. 
+- Audio - Braum yells out a brief call-out at the very start of the ability. The sound of metal clanging together (as if shields being collided) begins once Braum has reached the target ally
+- Cinematic - None.
+- Tactile - None.
+3:58 "Glacial Fissure" Ability
+- Animation - Braum leaps into the air , raising his shield with both hands above him. He arches his arms backwards, bringing the shield directly behind his back in mid-air. He then comes back down, slamming the shield down in front of him. A trail of shattered ice appears in a line in front of him, expanding from his starting point towards a fixed distance. A large chunk of this ice also rises behind him. 
+- Visual - The ground cracks around Braum as he slams his shield into the ground. Shards of ice haphazardly fly around him upon his collision,noticeably more pronounced the closer the shard is to him. 
+- Audio - Braum grunts as he rises into the air, emphasizing not only the force to which is he slamming his shield, but also the amount of effort it takes to jump that high in the first place. As the ice travels in a line, the sound of cracking ground is heard. 
+- Cinematic - None.
+- Tactile - None.

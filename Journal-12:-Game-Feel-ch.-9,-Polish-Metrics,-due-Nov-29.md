@@ -73,12 +73,10 @@ It’s clear that Downwell uses and combines different techniques of feel to exp
 
 Jack: 
 
-1. 
-If I wanted to make an object heavy, I would indicate it by portraying its relationship with its surroundings. For example, if the player attempts to swing it or pick it up, there needs to be sufficient recoil at the weight to make it look real. For weapons, this can be indicated by a slow startup and/or a slight pause after the action before the player can move again. When the object hits or falls on something, there should be some screen-shake to further help indicate its weight. Lastly, it often helps to have particle effects depending on the location. If the player is dragging a heavy sword or box through grass, it should leave a trail by uprooting any grass and mud in its way. If the object is in an icy or rocky area, it can leave cracks or send out shattered pieces on contact.
+- If I wanted to make an object heavy, I would indicate it by portraying its relationship with its surroundings. For example, if the player attempts to swing it or pick it up, there needs to be sufficient recoil at the weight to make it look real. For weapons, this can be indicated by a slow startup and/or a slight pause after the action before the player can move again. When the object hits or falls on something, there should be some screen-shake to further help indicate its weight. Lastly, it often helps to have particle effects depending on the location. If the player is dragging a heavy sword or box through grass, it should leave a trail by uprooting any grass and mud in its way. If the object is in an icy or rocky area, it can leave cracks or send out shattered pieces on contact.
 
-2.
-Dark Souls 3
-https://youtu.be/cXBn_1GALRs
+
+- Dark Souls 3: https://youtu.be/cXBn_1GALRs
 
 0:12
 - Animation: Swing of the Exile Greatsword, the character bends backs at the weight of the weapon, and then swings forward, pausing for a second after to rest.

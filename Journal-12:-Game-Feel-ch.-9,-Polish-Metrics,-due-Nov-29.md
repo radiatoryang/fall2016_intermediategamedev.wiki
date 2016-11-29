@@ -308,3 +308,26 @@ Event 2: Dragon Dies
 
 
 Both events help the dragon feel like a physical presence in the scene by combining camera effects and traditional animations to place more emphasis on the way the dragon affects the world around it. 
+
+***
+Max:
+
+Ways in which one could increase the weight of a projectile (turning a regular sphere into a cannonball)
+- Make the arc of the projectile after firing more pronounced, falling to the ground after a shorter period of time
+- Deepen the pitch of the projectile as it hits the ground, raise the volume 
+- Leave an imprint on the ground after the projectile lands on the ground, using a "dust" particle effect on impact
+
+Thief II: The Metal Age (I thought that this would be interesting since the designers took a very minimalist approach in terms of feedback, wanting to, for the most part, limit feedback to diegetic elements of the world): 
+
+Event 1: Pulling oneself up on a ledge
+* Animation: In this first-person game, the role of animation when pulling oneself up a ledge is mostly played by the "cinematic" dimension.
+* Visuals: There are no visual effects involved in this action 
+* Auditory: Upon first pressing down space, before any change is displayed on screen, you hear Garrett take in a gasp of air. As he comes back to his feet (the player is still holding space down), he takes and expels a shallower breath.
+* Cinematic: After initially pressing down space next to a ledge, the camera moves straight up, signifying Garrett "lifting" himself up. Towards the end of the event (the player is still holding space), the camera moves forward slightly, and then back up, as Garrett comes to his feet.
+* Tactile: While there is no feedback from the keyboard, I think it is worth noting that the player must hold space throughout the duration of this event, helping to convey the continuous and "strenuous" nature of the movement.
+
+Event 2: Swinging a sword
+* Animation: Garrett's right hand crosses the torso with the sword in hand, if the player continues to hold the mouse button, the character will hold their hand over their head, eventually striking down.
+* Visuals: When striking non-player-characters, particle effects representing blood will spatter from the character onto the ground.
+* Cinematic: As Garrett strikes out, the camera lunges forwards slightly, promptly returning to it's previous state.
+* Tactile: None.

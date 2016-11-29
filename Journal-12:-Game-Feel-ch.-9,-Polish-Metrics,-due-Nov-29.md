@@ -286,16 +286,25 @@ Skyrim SE: https://www.youtube.com/watch?v=7Vh93Ch1-dQ
 
 Event 1: Dragon Lands
 *Animation: Dragon flutters its wing before hitting the ground, and towards the end brings its wings to the ground.
+
 *Visuals: Wind from the wings kicks up dust, causes nearby npc's to shield themselves from the wind, more dust is kicked up when it lands.
+
 *Auditory: Wind is given some loud sounds - landing boom is deep with loud base.
+
 *Cinematic: The camera shakes both from the wind and the impact. Landing impact also causes the camera to blur if dragon's nearby.
+
 *Tactile: The controller shakes when the dragon lands.
 
 Event 2: Dragon Dies
 *Animation: The dragon's body ragdolls. If it dies midair a special animation plays as it crashes into the ground.
+
 *Visuals: The dragons skin begins to burn away; a particle effect begins to swirl around the player.
+
 *Auditory: Both the burning sound from the sin and the wind from the particle can be heard.
+
 *Cinematic: The camera flares and blurs as the dragon dies.
+
 *Tactile: Nothing happens with the controller at this time.
+
 
 Both events help the dragon feel like a physical presence in the scene by combining camera effects and traditional animations to place more emphasis on the way the dragon affects the world around it. 

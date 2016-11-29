@@ -68,3 +68,29 @@ The game also gives you the option to shoot down various enemies. In terms of vi
 There are different sound effects that play. When the bullets are shot, a firing sound can be heard (and these vary based on the types of ammo is equipped). Furthermore, there is another explosion sound when an enemy is hit. A clicking sound effect can be heard when the player lands on a surface to reinforce this idea that they have reloaded their weapon.
 Every time the player shoots the camera suddenly stops to indicate that the force of shooting the gun has caused the player’s velocity to reach 0 for a brief moment. Furthermore when hitting an enemy, the screen shakes briefly to convey the impact of the collision.
 It’s clear that Downwell uses and combines different techniques of feel to explain and convey different mechanics and situations. 
+
+***
+
+Jack: 
+
+1. 
+If I wanted to make an object heavy, I would indicate it by portraying its relationship with its surroundings. For example, if the player attempts to swing it or pick it up, there needs to be sufficient recoil at the weight to make it look real. For weapons, this can be indicated by a slow startup and/or a slight pause after the action before the player can move again. When the object hits or falls on something, there should be some screen-shake to further help indicate its weight. Lastly, it often helps to have particle effects depending on the location. If the player is dragging a heavy sword or box through grass, it should leave a trail by uprooting any grass and mud in its way. If the object is in an icy or rocky area, it can leave cracks or send out shattered pieces on contact.
+
+2.
+Dark Souls 3
+https://youtu.be/cXBn_1GALRs
+
+0:12
+Animation: Swing of the Exile Greatsword, the character bends backs at the weight of the weapon, and then swings forward, pausing for a second after to rest.
+Visual: The fiery effect on the sword momentarily glows as the character prepares to swing, then during the swing the sword emits a glowing trail.  
+Sound: The sword makes a cutting sound on contact with an enemy, there’s a follow-up sound when it hits the second one. 
+Cinematic: None
+Tactile: None
+
+0:20
+Animation: The player gets hit by a swing of an enemy’s sword. The player recoils at the damage in the direction that the sword was swung. 
+Visual: A trail of blood is shot out of the player, in the direction that the sword was swung. 
+Sound: The sound is the same as the cutting sound for when the player hits enemies. 
+Cinematic: There is a small screen-shake as the player is hit. 
+Tactile: The controller rumbles when the player is hit. 
+

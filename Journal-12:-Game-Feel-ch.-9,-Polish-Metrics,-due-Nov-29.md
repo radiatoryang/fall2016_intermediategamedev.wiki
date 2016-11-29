@@ -202,3 +202,27 @@ Michael:
 - Audio - Braum grunts as he rises into the air, emphasizing not only the force to which is he slamming his shield, but also the amount of effort it takes to jump that high in the first place. As the ice travels in a line, the sound of cracking ground is heard. 
 - Cinematic - None.
 - Tactile - None.
+
+***
+
+Braden:
+
+If I want to make an object feel heavy, I would:
+* Add a loud thudding or clanging impact sound depending on what the object hits.
+* Shake the screen when the object impacts something, or gently shake the screen if the object is moving slowly.
+* Add dust particle effects if the object hits something, or grinding particles like sparks if the object is dragging across a surface.
+
+Overwatch: https://www.youtube.com/watch?v=xdVtgQdIBOs
+Event 1: https://youtu.be/xdVtgQdIBOs?t=14s - "Play Of The Game Intro"
+* Animation: Each character has a "highlight intro" animation clip that plays before the in-game footage is shown. The highlight text moves slowly to the right.
+* Visual: In this highlight intro, we see smoke coming from the cigar in McCree's mouth
+* Sound: There is a bright metallic sound that plays when McCree twirl's his gun. An announcer says "Play Of The Game". Cinematic background music is playing.
+* Cinematic: The screen fades in from black.
+* Tactile: None on PC. Uncertain about console.
+
+Event 2: https://youtu.be/xdVtgQdIBOs?t=37s - "It's High Noon"
+* Animation: McCree enters his ulting stance, one arm raised. When he fires, his gun whips across the screen firing several rapid shots.
+* Visual: Highlighted enemies get marked with a red circle. When the ultimate will eliminate them, they are marked with a red skull.
+* Sound: McCree announces "It's High Noon". A high-pitched bird screech plays. A metallic sound effect plays when McCree locks onto an enemy.
+* Cinematic: The screen is overlayed with a sepia-like color filter.
+* Tactile: None on PC. Uncertain about console (possible controller vibration when ultimate is used).

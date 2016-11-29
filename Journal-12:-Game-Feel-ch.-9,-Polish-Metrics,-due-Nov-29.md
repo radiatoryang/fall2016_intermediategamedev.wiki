@@ -278,3 +278,24 @@ Event 2: (Limit Form - 3:30)
 *Sounds: An ascending sound plays. 
 *Cinematic: Everything begins to slow down on the screen bringing focus on the bright main character. 
 *Tactile: I don't believe anything happens to the controller. 
+
+***
+Charles: An object feels heavy in interaction in several different ways. In order to convey weight, the first thing you can do is make the object move slowly. If it lumbers around slowly, or if it takes a long time to drag over the ground, it makes it feel like more effort needs to be expended to force the object to move. Similarly, sound can play a big role. Heavier objects need to emit more base sounds when moving, giving a deeper, more resonant feel, as if it is actually conveying force. Finally, camera motion can do a lot as well, particularly when said heavy object impacts something.
+
+Skyrim SE: https://www.youtube.com/watch?v=7Vh93Ch1-dQ
+
+Event 1: Dragon Lands
+*Animation: Dragon flutters its wing before hitting the ground, and towards the end brings its wings to the ground.
+*Visuals: Wind from the wings kicks up dust, causes nearby npc's to shield themselves from the wind, more dust is kicked up when it lands.
+*Auditory: Wind is given some loud sounds - landing boom is deep with loud base.
+*Cinematic: The camera shakes both from the wind and the impact. Landing impact also causes the camera to blur if dragon's nearby.
+*Tactile: The controller shakes when the dragon lands.
+
+Event 2: Dragon Dies
+*Animation: The dragon's body ragdolls. If it dies midair a special animation plays as it crashes into the ground.
+*Visuals: The dragons skin begins to burn away; a particle effect begins to swirl around the player.
+*Auditory: Both the burning sound from the sin and the wind from the particle can be heard.
+*Cinematic: The camera flares and blurs as the dragon dies.
+*Tactile: Nothing happens with the controller at this time.
+
+Both events help the dragon feel like a physical presence in the scene by combining camera effects and traditional animations to place more emphasis on the way the dragon affects the world around it. 

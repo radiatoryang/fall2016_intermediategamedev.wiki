@@ -77,6 +77,7 @@ If I wanted to make an object heavy, I would indicate it by portraying its relat
 
 
 Dark Souls 3: https://youtu.be/cXBn_1GALRs
+
 0:12
 - Animation: Swing of the Exile Greatsword, the character bends backs at the weight of the weapon, and then swings forward, pausing for a second after to rest.
 - Visual: The fiery effect on the sword momentarily glows as the character prepares to swing, then during the swing the sword emits a glowing trail.  

@@ -163,8 +163,6 @@ Tacticle - None
 
 ***
 Kenrick:
-- if you wanted to make an object feel "heavy", what would you make the object do? list 3 different details / behaviors you'd implement to make it feel heavy
-- taking Swink's case studies of Gears of War / Castlevania as an example, **perform your own case study of a video game released within the last 5 years**... (1) link to some YouTube footage of the effects in question, (2) document and analyze at least 2 different "events" in the game, along Swink's 5 dimensions (animation, visual, sound, cinematic, tactile)... _(for example, you might analyze the Soldier76 "Sprint" ability in Overwatch, or the destruction of a tower in DOTA, etc.)
 
 1. For objects not carried by the player, heaviness can only be expressed in relative terms - perhaps the object would fall faster, or create shatter marks on impact, or tip a scale that can't otherwise be swung. For objects carried by the player, such as a weapon, the options are more varied. When wielding a heavy weapon, you could give each attack a substantial windup and/or recovery time. Enemies hit could be flung back or staggered by the force. Showing the player struggle to move/wield an object would also demonstrate its heaviness.
 
@@ -174,17 +172,17 @@ Battlerite Trailer: https://www.youtube.com/watch?v=TRPeWWeuO4c
 
 0:37 - Rook Ultimate Ability
 
-Animation - Rook winds up his weapon and leaps into the air, before slamming it on the ground
-Visual - The ground cracks in a fiery pattern in a line from the impact point of the weapon slam
-Audio - Rook loudly declares "SMASH!" before his weapon thuds loudly on impact.
-Cinematic - None.
-Tactile - None.
+- Animation - Rook winds up his weapon and leaps into the air, before slamming it on the ground
+- Visual - The ground cracks in a fiery pattern in a line from the impact point of the weapon slam
+- Audio - Rook loudly declares "SMASH!" before his weapon thuds loudly on impact.
+- Cinematic - None.
+- Tactile - None.
 
 0:46 - Ashka Ultimate Ability
 
-Animation - Ashka spreads his arms and winds backwards before vanishing underground
-Visual - As Ashka traverses below the arena, the ground above him breaks into molten lava, knocking up all enemies in his path.
-Audio - Ashka maniacally declares "The fire!" before diving below ground, and the floor rumbles as he moves.
-Cinematic - None.
-Tactile - None.
+- Animation - Ashka spreads his arms and winds backwards before vanishing underground
+- Visual - As Ashka traverses below the arena, the ground above him breaks into molten lava, knocking up all enemies in his path.
+- Audio - Ashka maniacally declares "The fire!" before diving below ground, and the floor rumbles as he moves.
+- Cinematic - None.
+- Tactile - None.
 

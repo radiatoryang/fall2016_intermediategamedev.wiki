@@ -81,16 +81,16 @@ Dark Souls 3
 https://youtu.be/cXBn_1GALRs
 
 0:12
-Animation: Swing of the Exile Greatsword, the character bends backs at the weight of the weapon, and then swings forward, pausing for a second after to rest.
-Visual: The fiery effect on the sword momentarily glows as the character prepares to swing, then during the swing the sword emits a glowing trail.  
-Sound: The sword makes a cutting sound on contact with an enemy, there’s a follow-up sound when it hits the second one. 
-Cinematic: None
-Tactile: None
+- Animation: Swing of the Exile Greatsword, the character bends backs at the weight of the weapon, and then swings forward, pausing for a second after to rest.
+- Visual: The fiery effect on the sword momentarily glows as the character prepares to swing, then during the swing the sword emits a glowing trail.  
+- Sound: The sword makes a cutting sound on contact with an enemy, there’s a follow-up sound when it hits the second one. 
+- Cinematic: None
+- Tactile: None
 
 0:20
-Animation: The player gets hit by a swing of an enemy’s sword. The player recoils at the damage in the direction that the sword was swung. 
-Visual: A trail of blood is shot out of the player, in the direction that the sword was swung. 
-Sound: The sound is the same as the cutting sound for when the player hits enemies. 
-Cinematic: There is a small screen-shake as the player is hit. 
-Tactile: The controller rumbles when the player is hit. 
+- Animation: The player gets hit by a swing of an enemy’s sword. The player recoils at the damage in the direction that the sword was swung. 
+- Visual: A trail of blood is shot out of the player, in the direction that the sword was swung. 
+- Sound: The sound is the same as the cutting sound for when the player hits enemies. 
+- Cinematic: There is a small screen-shake as the player is hit. 
+- Tactile: The controller rumbles when the player is hit. 
 

@@ -331,3 +331,28 @@ Event 2: Swinging a sword
 * Visuals: When striking non-player-characters, particle effects representing blood will spatter from the character onto the ground.
 * Cinematic: As Garrett strikes out, the camera lunges forwards slightly, promptly returning to it's previous state.
 * Tactile: None.
+
+***
+
+***
+Spencer
+
+1) If you wanted to make an object feel heavy, especially an object that player frequently interacts with, like a weapon, the feedback on that weapon has to be the most fleshed out of almost any object in the game. Shooting or slashing with this object should be accompanied by a relatively loud sound file, one that is characteristic of the weapon and indicative of its power. Damaging enemies should result in a larger particle effect or feedback than other weapons in the game, such as knocking the enemy back or blowing them to bits. As for character feedback, the character could be slowed by carrying this object, or exhibit sweat beads to show exertion. 
+
+2) Monster Hunter Generations (2015)
+https://www.youtube.com/watch?v=-1caSXCQ6bU
+
+- Great Sword Animation (0:36 - 0:40) 
+   As with all the animations in MH games, each Great Sword attack animation is accompanied by a lot of feedback for the player. The most animated is the level 3 charge smash, which all Great Swords can perform.
+   -Animation: the character heaves the massive weapon over their shoulder, with a speed befitting of the weapons weight. Upon swinging, the character throws their entire body weight into the slash, swinging it overhead and letting the weight carry the sword to the ground. 
+   -Visual: as the character charges the slash, they are surrounded by an aura that changes colors to indicate the charge level. When the swing finally comes down, creates an arc of wind through the air and sprays dirt on both sides at the point of impact.
+   -Audio: there is an audio cue every time the charge level increases, as well as a huge smash sound on impact. The character may also yell when swinging.
+   -Cinematic: there is a slight camera shake on impact.
+   -Tactile: None.
+
+- Gore Magala Roar (9:11)
+   -Animation: the monster rears back, as if taking a big breath. While roaring, the monster shudders with great force.
+   -Visual: the visual is one of the most important assets to this animation, because the sound is accompanied by a massive air blast that erupts from the mouth.
+   -Audio: the creature emits a unique roar sound, which is louder than almost everything else in the scene.
+   -Cinematic: the camera experiences almost a motion blur effect, as if the roar is affecting the character's perception of their surroundings, since the sound is so explosive. 
+   -Tactile: none-unfortunately.

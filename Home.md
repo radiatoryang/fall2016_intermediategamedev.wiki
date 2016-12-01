@@ -19,6 +19,20 @@
 HOMEWORK GOES BELOW HERE
 ***
 
+- https://github.com/bradengammon/heavy-hands/
+- https://github.com/michaelfegreus/Intermediate-Development-Final
+- https://github.com/anondotm/Team-JAMS-Final
+- https://github.com/tsekenrick/kjc_final_project/
+
+# homework, week 13, due dec 6
+- **prepare another iteration to playtest for next Tuesday!!!!**
+- you should begin art passes in your game by this week; no default Unity cubes or spheres or colors anymore!!!
+- update your GitHub project task board with new cards and task assignments
+- part of the final project deliverable involves each person documenting an example of an ASSET task, a CODE task, and a DESIGN task they did, and ideally those tasks were connected... e.g. "I made the 3D model for the powerup in Maya, I coded the trigger functionality for it, and I tuned the point value for the powerup"
+
+***
+***
+
 # homework, week 12, due nov 29
 
 ## iterate on your final project

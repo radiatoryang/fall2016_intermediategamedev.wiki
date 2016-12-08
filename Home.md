@@ -23,6 +23,7 @@ HOMEWORK GOES BELOW HERE
 - no class on Tuesday Dec 13 (Tuesday follows a Monday schedule)
 - Thursday: last day of class, final playtest, reflect on how the semester went
 - final deliverable due on Dec 22 (one week after last class)
+- final project deliverable: make an itch.io page with name of game, authors, 1+ screenshots, 1 paragraph description about what it is, and either a WebGL player or a link to Windows/OSX standalone ZIP files
 - part of the final project deliverable involves each person documenting an example of an ASSET task, a CODE task, and a DESIGN task they did, and ideally those tasks were connected... e.g. "I made the 3D model for the powerup in Maya, I coded the trigger functionality for it, and I tuned the point value for the powerup"
 
 ***

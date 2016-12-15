@@ -21,7 +21,8 @@ HOMEWORK GOES BELOW HERE
 
 # final project deliverable, due on Dec 22 (one week after last class)
 - as a group: make an itch.io page with (1) name of game, (2) authors, (3) 1+ screenshots, (4) 1 paragraph description about what it is, and (5) link to Windows/OSX standalone ZIP files
-- as an individual: document what you did and describe your work... provide at least 1 example of an ASSET task, a CODE task, and a DESIGN task you did, and ideally those tasks were connected... e.g. "I made the 3D model for the powerup in Maya, I coded the trigger functionality for it, and I tuned the point value for the powerup" (you should be able to do this for any group project in any class!)
+- as an individual: document what you did and describe your work in 50-150 words... provide at least 1 example of an ASSET task, a CODE task, and a DESIGN task you did, and ideally those tasks were connected... e.g. "I made the 3D model for the powerup in Maya, I coded the trigger functionality for it, and I tuned the point value for the powerup" (you should be able to do this for any group project in any class!)
+- to turn in: message me on the class Slack with a link + your brief writeup
 
 ***
 

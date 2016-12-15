@@ -19,12 +19,15 @@
 HOMEWORK GOES BELOW HERE
 ***
 
+# final project deliverable, due on Dec 22 (one week after last class)
+- as a group: make an itch.io page with (1) name of game, (2) authors, (3) 1+ screenshots, (4) 1 paragraph description about what it is, and (5) link to Windows/OSX standalone ZIP files
+- as an individual: document what you did and describe your work... provide at least 1 example of an ASSET task, a CODE task, and a DESIGN task you did, and ideally those tasks were connected... e.g. "I made the 3D model for the powerup in Maya, I coded the trigger functionality for it, and I tuned the point value for the powerup" (you should be able to do this for any group project in any class!)
+
+***
+
 # homework, week 14, due dec 15
 - no class on Tuesday Dec 13 (Tuesday follows a Monday schedule)
 - Thursday: last day of class, final playtest, reflect on how the semester went
-- final deliverable due on Dec 22 (one week after last class)
-- final project deliverable: make an itch.io page with name of game, authors, 1+ screenshots, 1 paragraph description about what it is, and either a WebGL player or a link to Windows/OSX standalone ZIP files
-- part of the final project deliverable involves each person documenting an example of an ASSET task, a CODE task, and a DESIGN task they did, and ideally those tasks were connected... e.g. "I made the 3D model for the powerup in Maya, I coded the trigger functionality for it, and I tuned the point value for the powerup"
 
 ***
 
